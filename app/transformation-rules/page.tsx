@@ -98,7 +98,7 @@ export default function TransformationRulesPage() {
           <h1 className="text-2xl font-bold tracking-tight">Historical Transformation Rules</h1>
         </div>
         <p className="text-sm text-muted-foreground">
-          Browse and inspect the mock sound-change rules applied across historical stages.
+          Browse and inspect the formal Indo-Aryan sound-change laws (R1–R5) executed by MOD-02.
         </p>
       </div>
 
@@ -143,9 +143,9 @@ export default function TransformationRulesPage() {
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">All Statuses</SelectItem>
-                <SelectItem value="Verified">Verified</SelectItem>
-                <SelectItem value="Proposed">Proposed</SelectItem>
-                <SelectItem value="Simulated">Simulated</SelectItem>
+                <SelectItem value="Attested">Attested</SelectItem>
+                <SelectItem value="Rule-Derived">Rule-Derived</SelectItem>
+                <SelectItem value="Model-Predicted">Model-Predicted</SelectItem>
               </SelectContent>
             </Select>
           </div>
@@ -159,7 +159,7 @@ export default function TransformationRulesPage() {
             <span className="text-sm text-muted-foreground">
               {filtered.length} rule{filtered.length !== 1 ? 's' : ''} found
             </span>
-            <span className="mock-badge">Mock Rules</span>
+            <span className="provenance-badge">MOD-02 FST Rules</span>
           </div>
           <div className="overflow-x-auto">
             <Table>
@@ -196,7 +196,7 @@ export default function TransformationRulesPage() {
                       <TableCell className="devanagari text-sm">{rule.example}</TableCell>
                       <TableCell>
                         <Badge
-                          variant={rule.status === 'Verified' ? 'default' : 'outline'}
+                          variant={rule.status === 'Attested' ? 'default' : 'outline'}
                           className="text-[10px]"
                         >
                           {rule.status}
@@ -225,7 +225,9 @@ export default function TransformationRulesPage() {
               )}
             </SheetTitle>
             <SheetDescription>
-              <Badge className="bg-amber-100 text-amber-800 border-amber-200 mt-1">Mock Rule</Badge>
+              {selectedRule && (
+                <Badge className="bg-emerald-100 text-emerald-800 border-emerald-200 mt-1">{selectedRule.status}</Badge>
+              )}
             </SheetDescription>
           </SheetHeader>
           {selectedRule && (
@@ -258,7 +260,7 @@ export default function TransformationRulesPage() {
               </div>
               <div className="flex items-center justify-between rounded-lg border border-border px-4 py-2.5">
                 <span className="text-sm text-muted-foreground">Status</span>
-                <Badge variant={selectedRule.status === 'Verified' ? 'default' : 'outline'}>
+                <Badge variant={selectedRule.status === 'Attested' ? 'default' : 'outline'}>
                   {selectedRule.status}
                 </Badge>
               </div>

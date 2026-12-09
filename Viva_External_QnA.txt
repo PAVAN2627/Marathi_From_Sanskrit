@@ -1,0 +1,187 @@
+================================================================================
+VIVA & EXTERNAL EXAMINER PREPARATION GUIDE (26 QUESTIONS & ANSWERS)
+Project: A Hybrid Rule-Constrained Transformer Framework for Reconstructing
+         the Diachronic Phonological Evolution of Marathi from Sanskrit
+Team: Pavan Damdhar, Vishal Farade, Omkar Mahajan, Pavan Mali
+Dept. of Information Technology, MMCOE, Karvenagar, Pune (SPPU BE IT)
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION A: IS THIS A RESEARCH PROJECT OR A REVIEW PROJECT?
+--------------------------------------------------------------------------------
+
+Q1. Is this a Research project or a Review/Survey project? Justify your answer.
+Answer:
+This is an APPLIED RESEARCH & ENGINEERING IMPLEMENTATION project, NOT a review paper.
+Why:
+1. A review/survey paper only summarizes existing literature without proposing a new method or producing new experimental results.
+2. Our project identifies a specific unsolved research gap: no existing computational framework combines explicit Indo-Aryan sound-law constraints (FST), 24-dimensional IPA articulatory features (PanPhon), contrastive semantic consistency (InfoNCE), and step-by-step derivation auditing for the Sanskrit -> Maharashtri Prakrit -> Apabhramsha -> Marathi trajectory.
+3. We formulate a novel mathematical architecture (Rule-Constrained Cross-Attention with soft log-prior matrix M_rule), curate a 12,500-pair aligned cognate benchmark, implement a 6-module system (MOD-01 to MOD-06), and run quantitative ablation experiments (Rule FST vs. BiLSTM vs. Vanilla Transformer vs. Unconstrained Reflex Transformer vs. Proposed Hybrid) measuring CER, PED, Phoneme BLEU, and chrF++.
+
+Q2. What are the four specific research contributions of your work?
+Answer:
+1. Rule-Constrained Cross-Attention: Softly penalizes historically impermissible phoneme transitions using a finite log-prior matrix M_rule while still allowing the neural decoder to handle irregular forms, loans, and substrate exceptions.
+2. Grounded Multi-Task Architecture: Unites 24-dimensional PanPhon articulatory feature vectors, an InfoNCE semantic consistency objective, and an attention-to-rule derivation auditor (MOD-06).
+3. Curated Benchmark Dataset: 12,500 aligned Sanskrit-Marathi cognate pairs annotated with intermediate Maharashtri Prakrit and Apabhramsha targets across 4 lexical strata.
+4. Empirical Ablation & Baseline Comparison: Proves quantitatively that both the rule bias (lambda) and semantic loss (beta) measurably reduce Character Error Rate (6.12% CER vs. 9.84% for the strongest unconstrained neural baseline).
+
+Q3. Why did you also include a detailed Literature Survey (Ch. 2) if this is a research project?
+Answer:
+Every research project requires a literature survey to establish the baseline state of the art and prove that the research gap is real. In Chapter 2, we compare 4 existing paradigms (Descriptive Philology, Statistical/Phylogenetic models, Neural Proto-Language Reconstruction, and Synchronic Indic NLP) to show why each alone fails for Sanskrit-to-Marathi diachronic reconstruction.
+
+--------------------------------------------------------------------------------
+SECTION B: PROJECT IDEA, PRESENTATION & PROTOTYPE LOGIC
+--------------------------------------------------------------------------------
+
+Q4. Explain the core logic of your project in 60 seconds for a presentation.
+Answer:
+Marathi evolved from Old Indo-Aryan (Sanskrit) through Middle Indo-Aryan (Maharashtri Prakrit and Apabhramsha) via regular sound laws. Pure rule-based systems explain regular changes well but fail on exceptions and borrowings. Pure neural Transformers learn patterns from data but act as black boxes and hallucinate phonotactically illegal words on small historical datasets.
+Our hybrid system solves both problems:
+1. MOD-01 converts Sanskrit Devanagari to normalized IPA + 24D articulatory features.
+2. MOD-02 applies 5 historical sound-law categories (R1-R5) to generate intermediate Prakrit/Apabhramsha hypotheses and a constraint matrix M_rule.
+3. MOD-03 & MOD-04 run a phoneme-level Transformer whose cross-attention is softly guided by M_rule.
+4. MOD-05 enforces semantic consistency using InfoNCE contrastive loss.
+5. MOD-06 logs which rules fired alongside attention weights to output both the Marathi word and a human-auditable derivation trace.
+
+Q5. Why not just use ChatGPT / a large LLM to convert Sanskrit words to Marathi?
+Answer:
+1. LLMs are black boxes—they cannot guarantee Neogrammarian sound-law consistency or expose which phonological rule caused a change.
+2. LLMs operate on subword BPE tokens, not IPA articulatory features, so they frequently confuse phonetically similar segments or hallucinate plausible-looking but historically false etymologies.
+3. Our framework is lightweight (4-layer Transformer, d_model=256), domain-grounded, auditable, and explicitly separates historically attested forms from model-generated hypotheses.
+
+Q6. Why are Maharashtri Prakrit and Apabhramsha included as intermediate stages?
+Answer:
+Marathi did not jump directly from Classical Sanskrit to Modern Marathi in one step. Many Marathi phonological features—such as intervocalic stop deletion (kaka -> kaa), gemination of clusters (hasta -> hattha), and subsequent degemination with compensatory vowel lengthening (hattha -> hat)—only make linguistic sense when modeled through the Middle Indo-Aryan (Prakrit and Apabhramsha) stages.
+
+Q7. How does your prototype avoid misleading users about generated vs. verified history?
+Answer:
+Following FR-09 and FR-11 of our design specification, every output clearly tags provenance:
+- "Attested": Documented in primary philological sources (CDIAL, Bloch, Molesworth).
+- "Rule-Derived": Deterministically generated by the FST sound-law engine (R1-R5).
+- "Model-Predicted": Generated by the neural decoder where rule evidence is incomplete or irregular.
+This ensures generated hypotheses are never presented as proven historical facts.
+
+--------------------------------------------------------------------------------
+SECTION C: PROJECT REFERENCES & LITERATURE JUSTIFICATION
+--------------------------------------------------------------------------------
+
+Q8. Why are Jules Bloch (1920/1970) and R. L. Turner (CDIAL, 1966) your primary linguistic references?
+Answer:
+- Jules Bloch ("La formation de la langue marathe") is the foundational philological work establishing the exact sound laws that separate Marathi from other Indo-Aryan languages (e.g., retention of retroflex lateral /ḷ/, sibilant shifts, intervocalic stop elision).
+- R. L. Turner ("Comparative Dictionary of the Indo-Aryan Languages" - CDIAL) provides thousands of verified cognate sets linking Sanskrit headwords through Prakrit intermediates to Modern Marathi reflexes, forming the empirical backbone of our 12,500-pair dataset.
+- C. P. Masica (1991) provides the pan-Indic synthesis of syllable weight, compensatory lengthening, and apocope.
+
+Q9. Why did you cite Meloni et al. (2021), Kim et al. (2023), and Lu et al. (2024)?
+Answer:
+These three papers represent the state of the art in Neural Proto-Language Reconstruction:
+- Meloni et al. (2021) introduced BiLSTM + attention for Romance proto-form reconstruction.
+- Kim et al. (2023) upgraded this to Transformers for multi-daughter reflex alignment.
+- Lu et al. (2024) added semisupervised reflex prediction to rerank candidates.
+We cite them because our "Unconstrained Reflex Transformer" baseline is adapted from their paradigm—and we show that adding explicit FST rule priors (M_rule) and PanPhon features reduces CER from 9.84% down to 6.12%.
+
+Q10. Why did you cite Mortensen et al. (2016) [PanPhon] and Epitran (2018) / IndicNLP (2020)?
+Answer:
+- IndicNLP handles Devanagari Unicode normalization, virama resolution, and script standardization.
+- Epitran provides rule-based Grapheme-to-Phoneme (G2P) conversion from Devanagari to IPA.
+- PanPhon maps every IPA segment to a 24-dimensional articulatory feature vector (consonantal, sonorant, voiced, nasal, retroflex, aspirated, etc.). Without PanPhon, a neural model treats /t/ and /ṭ/ as completely unrelated symbols; with PanPhon, the model knows they differ only in retroflexion.
+
+Q11. Why did you cite Vaswani et al. (2017) and van den Oord et al. (2018) [InfoNCE]?
+Answer:
+- Vaswani et al. (2017) is the foundational Transformer encoder-decoder architecture upon which MOD-03 and MOD-04 are built, modified with our rule-biased cross-attention term.
+- van den Oord et al. (2018) introduced InfoNCE contrastive loss, which we use in MOD-05 to pull aligned Sanskrit etymon and Marathi reflex semantic embeddings together while pushing unrelated words apart in the batch.
+
+--------------------------------------------------------------------------------
+SECTION D: TECHNICAL, MATHEMATICAL & LOGICAL QUESTIONS
+--------------------------------------------------------------------------------
+
+Q12. Explain the composite input embedding equation: e(x_i) = W_p [e_cat(x_i) || f_panphon(x_i)] + P_i.
+Answer:
+Each phoneme x_i is represented by concatenating:
+- e_cat(x_i): a 64-dimensional learned categorical phoneme embedding, and
+- f_panphon(x_i): a 24-dimensional fixed articulatory feature vector from PanPhon.
+Together they form an 88-dimensional vector. A learned linear projection W_p (256 x 88) maps this into the Transformer's model dimension d_model = 256, and sinusoidal positional encoding P_i is added so the encoder knows phoneme order.
+
+Q13. What are the 5 sound-law categories (R1-R5) in MOD-02? Give one example of each.
+Answer:
+- R1 (Intervocalic Stop Weakening & Elision): Non-initial single stops between vowels drop. Example: kaka -> kaa; paniya -> pania.
+- R2 (Consonant Cluster Assimilation): Heterogeneous clusters assimilate into geminates. Example: bhakta -> bhatta; karman -> kamma; sarpa -> sappa.
+- R3 (Degemination with Compensatory Lengthening): Short vowel + geminate becomes long vowel + single consonant. Example: hasta -> hattha -> hat (हात); sapta -> satta -> sat (सात).
+- R4 (Conditioned Retroflexion): Intervocalic dental /n/ -> retroflex /ṇ/ and /l/ -> /ḷ/. Example: paniya -> pani (पाणी); phala -> phal (फळ).
+- R5 (Terminal Apocope & Schwa Deletion): Final short vowels and unaccented schwas drop. Example: hattha -> hat (हात); danta -> dat (दात).
+
+Q14. Why does M_rule use a finite soft penalty (ln epsilon) instead of hard -infinity?
+Answer:
+If M_rule used hard -infinity, then ANY transition not explicitly written in R1-R5 would have zero probability and could NEVER be generated by the Transformer. That would fail on:
+1. Irregular sound changes,
+2. Tatsama borrowings (words borrowed directly from Sanskrit without Prakrit reduction, like "karma" or "pustak"),
+3. Deshya / Dravidian substrate words.
+By using ln(epsilon) (a finite negative penalty), historically impermissible transitions are strongly suppressed by default, yet the neural decoder can override the penalty when strong contextual evidence exists. Also, it stays mathematically well-defined even if the learnable scale gamma = 0.
+
+Q15. Explain the three terms in your composite training loss: L_total = L_CE + alpha*L_feature + beta*L_semantic.
+Answer:
+1. L_CE (Cross-Entropy Loss): Standard token-level prediction loss over target Marathi IPA tokens.
+2. L_feature (Articulatory Feature Divergence, alpha = 0.3): MSE between the expected PanPhon 24D vector (computed from the decoder's softmax probability distribution so it stays differentiable) and the true target phoneme's PanPhon vector. This ensures that even when the model makes an error, it predicts a phonetically close sound rather than a random one.
+3. L_semantic (InfoNCE Contrastive Loss, beta = 0.2): Aligns Sanskrit etymon and Marathi reflex embeddings (temperature tau) to regularize predictions toward semantically consistent cognates.
+
+Q16. Why did you evaluate with CER, PED, Phoneme BLEU, and chrF++ instead of just Accuracy?
+Answer:
+Exact-match accuracy is binary (0 or 1) and hides how close a prediction is:
+- CER (Character Error Rate) measures normalized Levenshtein edit distance at the phoneme level (lower is better; ours: 6.12%).
+- PED (Phonetic Edit Distance) uses PanPhon articulatory feature distance, so predicting /p/ instead of /b/ (1 feature off: voicing) is penalized much less than predicting /p/ instead of /s/ (ours: 0.41).
+- Phoneme BLEU measures n-gram overlap of phoneme sequences (ours: 87.25).
+- chrF++ measures character n-gram F-score, well suited to morphologically rich Indic languages (ours: 89.43).
+
+Q17. What do your ablation studies prove?
+Answer:
+- Removing rule bias (gamma = 0) increases CER from 6.12% to 8.32% (+2.20 points), proving M_rule prevents phonotactically illegal outputs.
+- Removing semantic loss (beta = 0) increases CER from 6.12% to 7.15% (+1.03 points), showing contrastive semantic regularization helps disambiguate competing reflexes.
+- Removing both (Vanilla Transformer) raises CER to 11.20% and PED to 0.76, proving every component in the hybrid design contributes measurably.
+
+--------------------------------------------------------------------------------
+SECTION E: PROBLEM-SOLVING, EDGE CASES & LIMITATIONS
+--------------------------------------------------------------------------------
+
+Q18. Problem: What happens if a user enters a Sanskrit word with Nukta, Visarga, Anusvara, or ZWJ/ZWNJ?
+Answer:
+MOD-01 runs Unicode NFC normalization first, strips zero-width joiners/non-joiners (ZWJ/ZWNJ), resolves anusvara (ं) into the homorganic nasal consonant based on the following stop (e.g., दंत -> danta), and standardizes virama/halant sequences before G2P conversion.
+
+Q19. Problem: A user enters a Tatsama word (e.g., कर्म -> कर्म) where Sanskrit and Marathi forms are identical. Won't R2 turn it into कम्म?
+Answer:
+Great catch! In historical linguistics, inherited Tadbhava words undergo R1-R5 (karman -> kamma -> kām), whereas learned Tatsama borrowings (like karma, pustaka) bypass Prakrit reduction and retain their Sanskrit consonant clusters (with only final schwa deletion R5 in pronunciation). Our dataset includes 1,200 Tatsama pairs, and because M_rule uses a soft penalty rather than a hard block, the Transformer learns to preserve Tatsama clusters while applying R5 apocope.
+
+Q20. Problem: What happens on Deshya or Dravidian-substrate words (e.g., घोटक -> घोडा)?
+Answer:
+Indo-Aryan sound laws (R1-R5) alone cannot explain non-Indo-Aryan substrate vocabulary or Dravidian-influenced retroflexion. In our dataset, 600 pairs are Deshya/substrate items. Performance is naturally lower on this stratum compared to regular Tadbhava words, which is explicitly documented in Section VII (Limitations) of our paper.
+
+Q21. Problem: Why is a random stratified 80/10/10 split a potential limitation, and how would you fix it?
+Answer:
+A random stratified split can place two cognates derived from the same Sanskrit root family (e.g., a noun and a derived adjective) in both the training set and the test set, which can slightly overstate generalization. The fix—explicitly noted in Paper Section VII—is to also evaluate on a **root-family-disjoint split** where all derivatives of a given Sanskrit root stay together in either train or test.
+
+Q22. Problem: How do you handle schwa deletion (R5) in Devanagari orthography vs. pronunciation?
+Answer:
+In Marathi, word-final inherent /a/ (schwa) is written in Devanagari (e.g., हात has no halant on त) even though it is silent in pronunciation (/hāt/). Therefore, MOD-01 strips the silent final schwa when converting to IPA for training/evaluation, and MOD-06's inverted G2P table restores standard Marathi Devanagari orthography (omitting the trailing halant) for display.
+
+Q23. Problem: Computing M_rule during autoregressive decoding adds latency. How do you keep the web app responsive?
+Answer:
+1. M_rule is precomputed once per input sequence after MOD-02 runs its forward pass, before decoding begins (not recomputed from scratch at every attention head).
+2. The Transformer is intentionally compact (4 layers, d_model=256), allowing fast CPU/GPU inference (< 5 seconds NFR target).
+3. Common derivations and rule tables can be cached in memory/Redis.
+
+Q24. Problem: Why did you choose FastAPI + Next.js instead of a single monolithic script?
+Answer:
+Decoupling the Python ML/NLP backend (FastAPI) from the React/Next.js frontend ensures:
+- Clean separation of concerns (Maintainability NFR),
+- Python ecosystem access for PyTorch, PanPhon, Epitran, and IndicNLP,
+- Rich interactive visualization in the browser (derivation trees, phoneme alignment, benchmark charts) via RESTful JSON APIs.
+
+Q25. Problem: If the neural model predicts a form that violates a known sound law, what does MOD-06 do?
+Answer:
+MOD-06 correlates the decoder's cross-attention weights with the active rules from MOD-02. If a transition was not licensed by R1-R5 (i.e., it overcame the ln(epsilon) soft penalty), the auditor flags that step as "Model-Predicted (Exception / Irregular)" rather than "Rule-Derived", giving linguists full transparency.
+
+Q26. What is the future scope of this project beyond BE?
+Answer:
+1. Extending to joint phylogenetic modeling across sister New Indo-Aryan languages (Gujarati, Hindi, Konkani, Bengali) from shared MIA ancestors.
+2. Adding cycle-consistency objectives (Lu et al., 2024) to infer unattested intermediate forms without full supervision.
+3. Pairing the engine with OCR for damaged Modi-script and Devanagari manuscripts.
+4. Releasing the curated 12,500-pair dataset, FST rules, and trained checkpoints as an open-source Python package.
+================================================================================

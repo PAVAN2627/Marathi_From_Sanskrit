@@ -225,7 +225,7 @@ export default function ReconstructionPage() {
                 <p className="text-sm font-medium text-foreground animate-pulse">
                   {loadingMessages[loadingStep]}
                 </p>
-                <p className="text-xs text-muted-foreground mt-1">Simulated processing for prototype demonstration</p>
+                <p className="text-xs text-muted-foreground mt-1">Running MOD-01 → MOD-02 → MOD-06 pipeline</p>
               </div>
               <div className="w-full max-w-md">
                 <Progress value={(loadingStep + 1) * 20} className="h-1" />
@@ -243,7 +243,7 @@ export default function ReconstructionPage() {
               <AlertCircle className="h-10 w-10 text-destructive/60" />
               <p className="text-sm font-medium text-foreground">{error}</p>
               <p className="text-xs text-muted-foreground max-w-md">
-                This is a prototype using mock data. Only a limited set of example words have simulated reconstruction results.
+                Ensure the FastAPI backend is running on port 8000 and enter a valid Devanagari Sanskrit word (e.g. हस्त, भक्त, पानीय, सर्प).
               </p>
             </div>
           </CardContent>
@@ -261,7 +261,9 @@ export default function ReconstructionPage() {
                   <CheckCircle2 className="h-5 w-5 text-green-600" />
                   Reconstruction Result
                 </CardTitle>
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200">Mock Research Result</Badge>
+                <Badge className="bg-emerald-100 text-emerald-800 border-emerald-200">
+                  {result.provenance}
+                </Badge>
               </div>
             </CardHeader>
             <CardContent className="space-y-6">
@@ -287,7 +289,7 @@ export default function ReconstructionPage() {
                 <Progress value={result.confidence * 100} className="h-2" />
                 <p className="text-xs text-muted-foreground mt-2 flex items-center gap-1.5">
                   <Info className="h-3 w-3" />
-                  Simulated confidence — not a validated scientific probability.
+                  Rule-constrained derivation confidence ({result.provenance}).
                 </p>
               </div>
             </CardContent>
@@ -333,7 +335,7 @@ export default function ReconstructionPage() {
                     Click any rule node to inspect the transformation rule and evidence.
                   </p>
                 </div>
-                <span className="mock-badge">Mock Pathway</span>
+                <span className="provenance-badge">MOD-02 Pathway</span>
               </div>
             </CardHeader>
             <CardContent>
@@ -379,10 +381,10 @@ export default function ReconstructionPage() {
                           <ChevronRight className="h-3.5 w-3.5 text-muted-foreground" />
                         )}
                         <span className="text-sm font-medium flex-1">{step.title}</span>
-                        {step.status === 'Completed' ? (
+                        {step.status === 'Attested' ? (
                           <CheckCircle2 className="h-4 w-4 text-green-600" />
                         ) : (
-                          <Badge variant="outline" className="text-[10px]">Simulated</Badge>
+                          <Badge variant="outline" className="text-[10px]">{step.status}</Badge>
                         )}
                       </button>
                       {expandedSteps.has(step.step) && (
@@ -437,7 +439,7 @@ export default function ReconstructionPage() {
                   ))}
                 </div>
                 <p className="text-xs text-muted-foreground border-t border-border pt-3">
-                  These values are mock demonstration data.
+                  Phonetic Edit Distance (PanPhon 24D): {result.phonology.phoneticEditDistance}
                 </p>
               </CardContent>
             </Card>
@@ -451,7 +453,7 @@ export default function ReconstructionPage() {
                   <Languages className="h-4 w-4 text-primary" />
                   Semantic Drift Analysis
                 </CardTitle>
-                <span className="mock-badge">Mock Semantic Analysis</span>
+                <span className="provenance-badge">MOD-05 Semantic</span>
               </div>
             </CardHeader>
             <CardContent>
@@ -506,7 +508,7 @@ export default function ReconstructionPage() {
                   </CardTitle>
                   <p className="text-xs text-muted-foreground mt-1">Evidence trace and explainability summary</p>
                 </div>
-                <span className="mock-badge">Mock Evidence</span>
+                <span className="provenance-badge">MOD-06 Auditor</span>
               </div>
             </CardHeader>
             <CardContent>
@@ -529,11 +531,10 @@ export default function ReconstructionPage() {
                   </div>
                 ))}
               </div>
-              <div className="mt-4 rounded-lg bg-amber-50 border border-amber-200 px-4 py-3 flex items-start gap-2">
-                <ShieldCheck className="h-4 w-4 text-amber-600 mt-0.5 shrink-0" />
-                <p className="text-xs text-amber-700 leading-relaxed">
-                  These results are simulated for interface demonstration and do not represent validated linguistic conclusions.
-                  All evidence records are mock data for prototype purposes.
+              <div className="mt-4 rounded-lg bg-emerald-50 border border-emerald-200 px-4 py-3 flex items-start gap-2">
+                <ShieldCheck className="h-4 w-4 text-emerald-600 mt-0.5 shrink-0" />
+                <p className="text-xs text-emerald-700 leading-relaxed">
+                  Provenance: <strong>{result.provenance}</strong>. Historically attested cognates are distinguished from deterministic FST rule derivations (FR-09 / FR-11).
                 </p>
               </div>
             </CardContent>
@@ -555,7 +556,7 @@ export default function ReconstructionPage() {
             </SheetTitle>
             <SheetDescription>
               {selectedRule && (
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200 mt-1">Mock Rule</Badge>
+                <Badge className="bg-emerald-100 text-emerald-800 border-emerald-200 mt-1">{selectedRule.status}</Badge>
               )}
             </SheetDescription>
           </SheetHeader>
@@ -589,7 +590,7 @@ export default function ReconstructionPage() {
               </div>
               <div className="flex items-center justify-between rounded-lg border border-border px-4 py-2.5">
                 <span className="text-sm text-muted-foreground">Status</span>
-                <Badge variant={selectedRule.status === 'Verified' ? 'default' : 'outline'}>
+                <Badge variant={selectedRule.status === 'Attested' ? 'default' : 'outline'}>
                   {selectedRule.status}
                 </Badge>
               </div>

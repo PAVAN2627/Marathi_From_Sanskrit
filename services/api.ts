@@ -2,67 +2,72 @@ import type {
   ReconstructionResult,
   LexicalEntry,
   TransformationRule,
-  SemanticAnalysis,
+  SemanticDashboardPayload,
   HistoricalStageInfo,
   ModelEvaluation,
-  AnalyticsMetric,
+  AnalyticsPayload,
 } from '@/lib/types';
-import { mockReconstructionResults, mockHistoricalStages } from '@/data/mockReconstruction';
-import { mockLexicalData } from '@/data/mockLexicalData';
-import { mockRules } from '@/data/mockRules';
-import { mockSemanticAnalyses } from '@/data/mockSemanticData';
-import { mockAnalyticsMetrics } from '@/data/mockAnalytics';
-import { mockModels } from '@/data/mockModels';
 
-function delay(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:8000';
+
+async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
+  const res = await fetch(`${API_BASE}${path}`, {
+    ...init,
+    headers: {
+      'Content-Type': 'application/json',
+      ...(init?.headers ?? {}),
+    },
+    cache: 'no-store',
+  });
+  if (!res.ok) {
+    const errText = await res.text().catch(() => res.statusText);
+    throw new Error(errText || `API error ${res.status}`);
+  }
+  return res.json() as Promise<T>;
 }
 
 export async function reconstructWord(
   word: string,
-  _mode: 'forward' | 'reverse' = 'forward'
+  mode: 'forward' | 'reverse' = 'forward'
 ): Promise<ReconstructionResult | null> {
-  await delay(2400);
-  const key = word.trim();
-  return mockReconstructionResults[key] ?? null;
+  const trimmed = word.trim();
+  if (!trimmed) return null;
+  return fetchJson<ReconstructionResult>('/api/v1/reconstruct', {
+    method: 'POST',
+    body: JSON.stringify({ word: trimmed, mode }),
+  });
 }
 
 export async function getLexicalEntries(): Promise<LexicalEntry[]> {
-  await delay(400);
-  return mockLexicalData;
+  return fetchJson<LexicalEntry[]>('/api/v1/dataset');
 }
 
 export async function getTransformationRules(): Promise<TransformationRule[]> {
-  await delay(400);
-  return mockRules;
+  return fetchJson<TransformationRule[]>('/api/v1/rules');
 }
 
-export async function getSemanticAnalyses(): Promise<SemanticAnalysis[]> {
-  await delay(400);
-  return mockSemanticAnalyses;
+export async function getSemanticDashboard(): Promise<SemanticDashboardPayload> {
+  return fetchJson<SemanticDashboardPayload>('/api/v1/semantic-drift');
 }
 
 export async function getHistoricalStages(): Promise<HistoricalStageInfo[]> {
-  await delay(300);
-  return mockHistoricalStages;
+  return fetchJson<HistoricalStageInfo[]>('/api/v1/stages');
 }
 
 export async function getModelMetrics(): Promise<ModelEvaluation[]> {
-  await delay(400);
-  return mockModels;
+  return fetchJson<ModelEvaluation[]>('/api/v1/benchmark');
 }
 
-export async function getAnalyticsMetrics(): Promise<AnalyticsMetric[]> {
-  await delay(300);
-  return mockAnalyticsMetrics;
+export async function getAnalyticsDashboard(): Promise<AnalyticsPayload> {
+  return fetchJson<AnalyticsPayload>('/api/v1/analytics');
 }
 
 export const api = {
   reconstructWord,
   getLexicalEntries,
   getTransformationRules,
-  getSemanticAnalyses,
+  getSemanticDashboard,
   getHistoricalStages,
   getModelMetrics,
-  getAnalyticsMetrics,
+  getAnalyticsDashboard,
 };

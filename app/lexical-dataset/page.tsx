@@ -53,7 +53,7 @@ export default function LexicalDatasetPage() {
       );
     }
     if (sourceFilter !== 'all') {
-      result = result.filter((e) => e.source === sourceFilter);
+      result = result.filter((e) => e.stratum === sourceFilter);
     }
     if (validationFilter !== 'all') {
       result = result.filter((e) => e.validation === validationFilter);
@@ -73,7 +73,7 @@ export default function LexicalDatasetPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'mock_lexical_dataset.csv';
+    a.download = 'sanskrit_marathi_cognate_dataset.csv';
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -94,15 +94,7 @@ export default function LexicalDatasetPage() {
           <h1 className="text-2xl font-bold tracking-tight">Diachronic Lexical Dataset</h1>
         </div>
         <p className="text-sm text-muted-foreground">
-          Explore the mock diachronic lexical dataset tracing words across historical stages.
-        </p>
-      </div>
-
-      {/* Prototype Banner */}
-      <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 flex items-start gap-3">
-        <Database className="h-4 w-4 text-amber-600 mt-0.5 shrink-0" />
-        <p className="text-sm text-amber-700">
-          <span className="font-semibold">Mock Dataset</span> — Real curated linguistic data will be integrated during research.
+          Explore aligned Sanskrit–Prakrit–Apabhramsha–Marathi cognate pairs with philological provenance.
         </p>
       </div>
 
@@ -124,9 +116,11 @@ export default function LexicalDatasetPage() {
                 <SelectValue placeholder="Filter by source" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">All Sources</SelectItem>
-                <SelectItem value="Mock Historical Dictionary">Mock Historical Dictionary</SelectItem>
-                <SelectItem value="Mock Cognate Corpus">Mock Cognate Corpus</SelectItem>
+                <SelectItem value="all">All Strata</SelectItem>
+                <SelectItem value="Tadbhava (regular change)">Tadbhava (regular)</SelectItem>
+                <SelectItem value="Tadbhava (complex clusters)">Tadbhava (clusters)</SelectItem>
+                <SelectItem value="Tatsama (adapted)">Tatsama (adapted)</SelectItem>
+                <SelectItem value="Deshya / substrate">Deshya / substrate</SelectItem>
               </SelectContent>
             </Select>
             <Select value={validationFilter} onValueChange={setValidationFilter}>
@@ -135,9 +129,9 @@ export default function LexicalDatasetPage() {
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">All Validation</SelectItem>
-                <SelectItem value="Verified">Verified</SelectItem>
-                <SelectItem value="Pending">Pending</SelectItem>
-                <SelectItem value="Simulated">Simulated</SelectItem>
+                <SelectItem value="Attested">Attested</SelectItem>
+                <SelectItem value="Rule-Derived">Rule-Derived</SelectItem>
+                <SelectItem value="Model-Predicted">Model-Predicted</SelectItem>
               </SelectContent>
             </Select>
             <Button onClick={handleExport} variant="outline" className="gap-2">
@@ -155,7 +149,7 @@ export default function LexicalDatasetPage() {
             <span className="text-sm text-muted-foreground">
               {filtered.length} of {entries.length} entries
             </span>
-            <span className="mock-badge">Mock Data</span>
+            <span className="provenance-badge">CDIAL &amp; Bloch Corpus</span>
           </div>
           <div className="overflow-x-auto">
             <Table>
@@ -194,8 +188,8 @@ export default function LexicalDatasetPage() {
                       <TableCell>
                         <Badge
                           variant={
-                            entry.validation === 'Verified' ? 'default' :
-                            entry.validation === 'Pending' ? 'outline' : 'secondary'
+                            entry.validation === 'Attested' ? 'default' :
+                            entry.validation === 'Rule-Derived' ? 'outline' : 'secondary'
                           }
                           className="text-[10px]"
                         >

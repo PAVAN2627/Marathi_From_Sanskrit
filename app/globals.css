@@ -99,12 +99,8 @@
     @apply bg-card/80 backdrop-blur-sm border border-border/60;
   }
 
-  .prototype-badge {
-    @apply inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-700 border border-amber-200;
-  }
-
-  .mock-badge {
-    @apply inline-flex items-center gap-1 rounded-full bg-muted px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground;
+  .provenance-badge {
+    @apply inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-emerald-700 border border-emerald-200;
   }
 
   .section-heading {

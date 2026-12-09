@@ -119,16 +119,16 @@ export default function HistoricalExplorerPage() {
 
           <Card>
             <CardHeader>
-              <CardTitle className="text-base">Mock Sources</CardTitle>
+              <CardTitle className="text-base">Philological Sources</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               <div className="rounded-lg border border-border p-3">
-                <div className="text-xs text-muted-foreground mb-1">Primary Source</div>
+                <div className="text-xs text-muted-foreground mb-1">Primary Reference</div>
                 <p className="text-sm font-medium">{stages[selected].source}</p>
               </div>
-              <div className="rounded-lg bg-amber-50 border border-amber-200 px-3 py-2.5">
-                <p className="text-xs text-amber-700">
-                  All historical data in this explorer is simulated for prototype demonstration.
+              <div className="rounded-lg bg-emerald-50 border border-emerald-200 px-3 py-2.5">
+                <p className="text-xs text-emerald-700">
+                  Stage characteristics and exemplars are grounded in CDIAL, Bloch (1920/1970), and Masica (1991).
                 </p>
               </div>
             </CardContent>
