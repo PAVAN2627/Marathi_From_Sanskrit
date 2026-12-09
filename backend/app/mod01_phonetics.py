@@ -133,9 +133,14 @@ ARTICULATORY_MAP: Dict[str, Dict[str, int]] = {
 
 
 def normalize_devanagari(text: str) -> str:
-    """Apply Unicode NFC normalization, strip ZWJ/ZWNJ, and resolve anusvara."""
+    """Apply Unicode NFC normalization, strip ZWJ/ZWNJ, isolate bare root, and resolve anusvara."""
     cleaned = unicodedata.normalize("NFC", text.strip())
     cleaned = cleaned.replace("\u200d", "").replace("\u200c", "")
+    # Strip common Sanskrit nominal inflectional endings (-म्, -ः) per Paper Section V.C
+    if cleaned.endswith("म्") and len(cleaned) > 2:
+        cleaned = cleaned[:-2]
+    elif cleaned.endswith(VISARGA) and len(cleaned) > 1:
+        cleaned = cleaned[:-1]
     chars = list(cleaned)
     resolved: List[str] = []
     for idx, ch in enumerate(chars):
@@ -148,7 +153,7 @@ def normalize_devanagari(text: str) -> str:
     return "".join(resolved)
 
 
-def devanagari_to_ipa(word: str) -> List[str]:
+def devanagari_to_ipa(word: str, strip_final_schwa: bool = False) -> List[str]:
     """Convert normalized Devanagari word into a sequence of IPA phonemes."""
     norm = normalize_devanagari(word)
     phonemes: List[str] = []
@@ -174,6 +179,8 @@ def devanagari_to_ipa(word: str) -> List[str]:
             i += 1
         else:
             i += 1
+    if strip_final_schwa and len(phonemes) >= 2 and phonemes[-1] == "a" and is_consonant(phonemes[-2]):
+        phonemes.pop()
     return phonemes
 
 

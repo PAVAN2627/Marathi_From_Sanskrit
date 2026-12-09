@@ -5,12 +5,12 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from .app.corpus import (
-    ANALYTICS_PAYLOAD,
     BENCHMARK_MODELS,
     COGNATE_CORPUS,
     FORMAL_RULES,
     HISTORICAL_STAGES,
     SEMANTIC_PAYLOAD,
+    get_live_analytics,
 )
 from .app.mod06_auditor import reconstruct_word
 from .app.schemas import (
@@ -24,7 +24,28 @@ from .app.schemas import (
     TransformationRule,
 )
 
-_fastapi_app = FastAPI(
+from fastapi.middleware.asyncexitstack import AsyncExitStackMiddleware
+from starlette.middleware.errors import ServerErrorMiddleware
+from starlette.middleware.exceptions import ExceptionMiddleware
+
+
+class CompatFastAPI(FastAPI):
+    """Compatibility wrapper for fastapi 0.104.x paired with starlette >= 0.40."""
+
+    def build_middleware_stack(self):
+        error_handler = self.exception_handlers.get(500)
+        middleware = [
+            (ServerErrorMiddleware, {"handler": error_handler, "debug": self.debug}),
+            (ExceptionMiddleware, {"handlers": self.exception_handlers, "debug": self.debug}),
+            (AsyncExitStackMiddleware, {}),
+        ]
+        app_instance = self.router
+        for cls, options in reversed(middleware):
+            app_instance = cls(app=app_instance, **options)
+        return app_instance
+
+
+_fastapi_app = CompatFastAPI(
     title="Sanskrit-to-Marathi Hybrid Reconstruction API",
     version="1.0.0",
     description="MOD-01 to MOD-06 Diachronic Phonological Reconstruction Service",
@@ -74,7 +95,7 @@ def api_benchmark():
 
 @_fastapi_app.get("/api/v1/analytics", response_model=AnalyticsPayload)
 def api_analytics():
-    return ANALYTICS_PAYLOAD
+    return get_live_analytics()
 
 
 _cors_origins = [

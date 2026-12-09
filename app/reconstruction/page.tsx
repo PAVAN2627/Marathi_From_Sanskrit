@@ -72,7 +72,7 @@ export default function ReconstructionPage() {
   const [expandedSteps, setExpandedSteps] = useState<Set<number>>(new Set([1]));
 
   React.useEffect(() => {
-    getTransformationRules().then(setRules);
+    getTransformationRules().then(setRules).catch(() => {});
   }, []);
 
   React.useEffect(() => {
@@ -99,8 +99,9 @@ export default function ReconstructionPage() {
       } else {
         setError('No sufficiently strong historical evidence found for this input. Try "धर्म" or "कर्म" as example inputs.');
       }
-    } catch {
-      setError('An error occurred during reconstruction analysis.');
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : 'An error occurred during reconstruction analysis.';
+      setError(msg);
     } finally {
       setLoading(false);
     }

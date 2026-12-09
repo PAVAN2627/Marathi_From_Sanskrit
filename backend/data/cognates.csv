@@ -1,0 +1,16 @@
+id,sanskrit,prakrit,apabhramsha,oldMarathi,modernMarathi,ipa,meaning,stratum,source,validation
+COG-001,हस्त,हत्थ,हत्थ,हात,हात,/ɦaːt̪/,hand,Tadbhava (regular change),CDIAL #14024 / Bloch §112,Attested
+COG-002,भक्त,भत्त,भत्त,भात,भात,/bʱaːt̪/,cooked rice / portion,Tadbhava (regular change),CDIAL #9331 / Paper Table V,Attested
+COG-003,पानीय,पाणिअ,पाणी,पाणी,पाणी,/paːɳiː/,water,Tadbhava (regular change),CDIAL #8082 / Bloch §145,Attested
+COG-004,सर्प,सप्प,सप्प,साप,साप,/saːp/,snake / serpent,Tadbhava (regular change),CDIAL #13271 / Paper Table V,Attested
+COG-005,सप्त,सत्त,सत्त,सात,सात,/saːt̪/,seven,Tadbhava (regular change),CDIAL #13139 / Paper Eq. 5,Attested
+COG-006,कर्म,कम्म,कम्म,काम,काम,/kaːm/,work / deed (tadbhava reflex),Tadbhava (regular change),CDIAL #2892 / Paper Eq. 4,Attested
+COG-007,दन्त,दन्त,दंत,दांत,दात,/d̪aːt̪/,tooth,Tadbhava (regular change),CDIAL #6152 / Plan §3.2,Attested
+COG-008,फल,फल,फळ,फळ,फळ,/pʰaɭ/,fruit,Tadbhava (regular change),CDIAL #9051 / Paper Eq. 7,Attested
+COG-009,अद्य,अज्ज,अज्ज,आज,आज,/aːdʒ/,today,Tadbhava (regular change),CDIAL #242 / Paper §V.B,Attested
+COG-010,कर्पट,कप्पड,कप्पड,कापड,कापड,/kaːpaɖ/,cloth / garment,Tadbhava (regular change),CDIAL #2871 / Paper §V.B,Attested
+COG-011,क्षेत्र,खेत्त,खेत्त,शेत,शेत,/ʃeːt̪/,agricultural field,Tadbhava (complex clusters),CDIAL #3735 / Paper §V.B,Attested
+COG-012,अक्षि,अक्खि,अक्खि,आख,आख,/aːkʰ/,eye (cognate reflex),Tadbhava (complex clusters),CDIAL #43 / Plan §4,Attested
+COG-013,पुस्तक,पुस्तक,पुस्तक,पुस्तक,पुस्तक,/pust̪ak/,book (adapted tatsama),Tatsama (adapted),Molesworth / Plan §4,Attested
+COG-014,घोटक,घोडअ,घोडा,घोडा,घोडा,/ɡʱoːɖaː/,horse,Deshya / substrate,CDIAL #4516 / Paper §V.B,Attested
+COG-015,मर्कट,मक्कड,माकड,माकड,माकड,/maːkaɖ/,monkey,Deshya / substrate,CDIAL #9883 / Plan §4,Attested

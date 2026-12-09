@@ -95,7 +95,7 @@ function TopBar() {
     fetch(`${base}/health`, { cache: 'no-store' })
       .then((res) => setApiOnline(res.ok))
       .catch(() => setApiOnline(false));
-  }, [pathname]);
+  }, []);
 
   return (
     <>

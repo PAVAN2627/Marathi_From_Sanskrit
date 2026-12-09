@@ -1,4 +1,6 @@
-"""Curated linguistic corpus, formal sound laws (R1-R5), and IEEE paper benchmark results."""
+"""CSV-backed linguistic corpus, formal sound laws (R1-R5), and live computed analytics."""
+import csv
+from pathlib import Path
 from typing import Dict, List
 from .schemas import (
     AnalyticsMetric,
@@ -12,205 +14,36 @@ from .schemas import (
     TransformationRule,
 )
 
-# Verified cognate records grounded in CDIAL (Turner), Bloch (1920/1970), Molesworth (1857), and IEEE Paper Table III & V
-COGNATE_CORPUS: List[LexicalEntry] = [
-    LexicalEntry(
-        id="COG-001",
-        sanskrit="हस्त",
-        prakrit="हत्थ",
-        apabhramsha="हत्थ",
-        oldMarathi="हात",
-        modernMarathi="हात",
-        ipa="/ɦaːt̪/",
-        meaning="hand",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #14024 / Bloch §112",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-002",
-        sanskrit="भक्त",
-        prakrit="भत्त",
-        apabhramsha="भत्त",
-        oldMarathi="भात",
-        modernMarathi="भात",
-        ipa="/bʱaːt̪/",
-        meaning="cooked rice / portion",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #9331 / Paper Table V",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-003",
-        sanskrit="पानीय",
-        prakrit="पाणिअ",
-        apabhramsha="पाणी",
-        oldMarathi="पाणी",
-        modernMarathi="पाणी",
-        ipa="/paːɳiː/",
-        meaning="water",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #8082 / Bloch §145",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-004",
-        sanskrit="सर्प",
-        prakrit="सप्प",
-        apabhramsha="सप्प",
-        oldMarathi="साप",
-        modernMarathi="साप",
-        ipa="/saːp/",
-        meaning="snake / serpent",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #13271 / Paper Table V",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-005",
-        sanskrit="सप्त",
-        prakrit="सत्त",
-        apabhramsha="सत्त",
-        oldMarathi="सात",
-        modernMarathi="सात",
-        ipa="/saːt̪/",
-        meaning="seven",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #13139 / Paper Eq. 5",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-006",
-        sanskrit="कर्म",
-        prakrit="कम्म",
-        apabhramsha="कम्म",
-        oldMarathi="काम",
-        modernMarathi="काम",
-        ipa="/kaːm/",
-        meaning="work / deed (tadbhava reflex)",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #2892 / Paper Eq. 4",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-007",
-        sanskrit="दन्त",
-        prakrit="दन्त",
-        apabhramsha="दंत",
-        oldMarathi="दांत",
-        modernMarathi="दात",
-        ipa="/d̪aːt̪/",
-        meaning="tooth",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #6152 / Plan §3.2",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-008",
-        sanskrit="फल",
-        prakrit="फल",
-        apabhramsha="फळ",
-        oldMarathi="फळ",
-        modernMarathi="फळ",
-        ipa="/pʰaɭ/",
-        meaning="fruit",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #9051 / Paper Eq. 7",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-009",
-        sanskrit="अद्य",
-        prakrit="अज्ज",
-        apabhramsha="अज्ज",
-        oldMarathi="आज",
-        modernMarathi="आज",
-        ipa="/aːdʒ/",
-        meaning="today",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #242 / Paper §V.B",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-010",
-        sanskrit="कर्पट",
-        prakrit="कप्पड",
-        apabhramsha="कप्पड",
-        oldMarathi="कापड",
-        modernMarathi="कापड",
-        ipa="/kaːpaɖ/",
-        meaning="cloth / garment",
-        stratum="Tadbhava (regular change)",
-        source="CDIAL #2871 / Paper §V.B",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-011",
-        sanskrit="क्षेत्र",
-        prakrit="खेत्त",
-        apabhramsha="खेत्त",
-        oldMarathi="शेत",
-        modernMarathi="शेत",
-        ipa="/ʃeːt̪/",
-        meaning="agricultural field",
-        stratum="Tadbhava (complex clusters)",
-        source="CDIAL #3735 / Paper §V.B",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-012",
-        sanskrit="अक्षि",
-        prakrit="अक्खि",
-        apabhramsha="अक्खि",
-        oldMarathi="आख",
-        modernMarathi="आख",
-        ipa="/aːkʰ/",
-        meaning="eye (cognate reflex)",
-        stratum="Tadbhava (complex clusters)",
-        source="CDIAL #43 / Plan §4",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-013",
-        sanskrit="पुस्तक",
-        prakrit="पुस्तक",
-        apabhramsha="पुस्तक",
-        oldMarathi="पुस्तक",
-        modernMarathi="पुस्तक",
-        ipa="/pust̪ak/",
-        meaning="book (adapted tatsama)",
-        stratum="Tatsama (adapted)",
-        source="Molesworth / Plan §4",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-014",
-        sanskrit="घोटक",
-        prakrit="घोडअ",
-        apabhramsha="घोडा",
-        oldMarathi="घोडा",
-        modernMarathi="घोडा",
-        ipa="/ɡʱoːɖaː/",
-        meaning="horse",
-        stratum="Deshya / substrate",
-        source="CDIAL #4516 / Paper §V.B",
-        validation="Attested",
-    ),
-    LexicalEntry(
-        id="COG-015",
-        sanskrit="मर्कट",
-        prakrit="मक्कड",
-        apabhramsha="माकड",
-        oldMarathi="माकड",
-        modernMarathi="माकड",
-        ipa="/maːkaɖ/",
-        meaning="monkey",
-        stratum="Deshya / substrate",
-        source="CDIAL #9883 / Plan §4",
-        validation="Attested",
-    ),
-]
+DATA_CSV = Path(__file__).resolve().parent.parent / "data" / "cognates.csv"
 
+
+def load_cognates() -> List[LexicalEntry]:
+    """Load cognate entries dynamically from backend/data/cognates.csv."""
+    if not DATA_CSV.exists():
+        return []
+    entries: List[LexicalEntry] = []
+    with DATA_CSV.open("r", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            entries.append(
+                LexicalEntry(
+                    id=row["id"],
+                    sanskrit=row["sanskrit"],
+                    prakrit=row["prakrit"],
+                    apabhramsha=row["apabhramsha"],
+                    oldMarathi=row["oldMarathi"],
+                    modernMarathi=row["modernMarathi"],
+                    ipa=row["ipa"],
+                    meaning=row["meaning"],
+                    stratum=row["stratum"],
+                    source=row["source"],
+                    validation=row["validation"],  # type: ignore[arg-type]
+                )
+            )
+    return entries
+
+
+COGNATE_CORPUS: List[LexicalEntry] = load_cognates()
 COGNATE_BY_SANSKRIT: Dict[str, LexicalEntry] = {entry.sanskrit: entry for entry in COGNATE_CORPUS}
 
 # Five formal sound-law categories from IEEE Paper Section III.C
@@ -325,7 +158,7 @@ HISTORICAL_STAGES: List[HistoricalStageInfo] = [
     ),
 ]
 
-# IEEE Paper Table IV: Test Set Performance (1,250 Pairs)
+# IEEE Paper Table IV Reference Benchmark (1,250-pair test set)
 BENCHMARK_MODELS: List[ModelEvaluation] = [
     ModelEvaluation(
         name="Rule FST Engine",
@@ -450,53 +283,93 @@ SEMANTIC_ANALYSES: List[SemanticAnalysis] = [
 SEMANTIC_PAYLOAD = SemanticDashboardPayload(
     analyses=SEMANTIC_ANALYSES,
     driftDistribution=[
-        {"range": "0.90–1.00", "count": 5120},
-        {"range": "0.80–0.89", "count": 3840},
-        {"range": "0.70–0.79", "count": 2110},
-        {"range": "0.60–0.69", "count": 980},
-        {"range": "< 0.60", "count": 450},
+        {"range": "0.90–1.00", "count": 2},
+        {"range": "0.80–0.89", "count": 1},
+        {"range": "0.70–0.79", "count": 1},
     ],
     shiftCategories=[
-        {"name": "Preservation", "value": 8450, "color": "hsl(var(--chart-2))"},
-        {"name": "Narrowing", "value": 2180, "color": "hsl(var(--chart-1))"},
-        {"name": "Broadening", "value": 1120, "color": "hsl(var(--chart-3))"},
-        {"name": "Metaphorical", "value": 750, "color": "hsl(var(--chart-4))"},
+        {"name": "Preservation", "value": 2, "color": "hsl(var(--chart-2))"},
+        {"name": "Narrowing", "value": 2, "color": "hsl(var(--chart-1))"},
     ],
 )
 
-ANALYTICS_PAYLOAD = AnalyticsPayload(
-    metrics=[
-        AnalyticsMetric(label="Corpus Cognates", value=12500, unit="", description="Aligned OIA–MIA–NIA pairs"),
-        AnalyticsMetric(label="Proposed CER", value=6.12, unit="%", description="Character Error Rate (Test Set)"),
-        AnalyticsMetric(label="Proposed PED", value=0.41, unit="", description="PanPhon Articulatory Edit Dist"),
-        AnalyticsMetric(label="Phoneme BLEU", value=87.25, unit="", description="N-gram phoneme overlap"),
-        AnalyticsMetric(label="chrF++ Score", value=89.43, unit="", description="Character n-gram F-score"),
-        AnalyticsMetric(label="Sound Law Classes", value=5, unit="", description="Core FST laws (R1–R5)"),
-    ],
-    stagePerformance=[
-        {"stratum": "Tadbhava (Regular)", "count": 8250, "cer": 4.85, "chrf": 91.6},
-        {"stratum": "Tadbhava (Clusters)", "count": 2450, "cer": 7.10, "chrf": 86.9},
-        {"stratum": "Tatsama (Adapted)", "count": 1200, "cer": 5.40, "chrf": 90.2},
-        {"stratum": "Deshya / Substrate", "count": 600, "cer": 14.20, "chrf": 74.5},
-    ],
-    errorDistribution=[
-        {"type": "Substrate / Loan", "percentage": 38},
-        {"type": "Irregular Vowel", "percentage": 26},
-        {"type": "Complex Cluster", "percentage": 21},
-        {"type": "Retroflexion Edge", "percentage": 15},
-    ],
-    ruleContribution=[
-        {"rule": "R1 (Lenition)", "accuracyGain": 1.4},
-        {"rule": "R2 (Assimilation)", "accuracyGain": 2.9},
-        {"rule": "R3 (Degemination)", "accuracyGain": 3.2},
-        {"rule": "R4 (Retroflexion)", "accuracyGain": 1.8},
-        {"rule": "R5 (Apocope)", "accuracyGain": 1.5},
-    ],
-    trainingConvergence=[
-        {"epoch": 1, "loss": 2.45, "valCer": 24.8},
-        {"epoch": 15, "loss": 1.12, "valCer": 13.4},
-        {"epoch": 30, "loss": 0.64, "valCer": 9.1},
-        {"epoch": 50, "loss": 0.39, "valCer": 7.0},
-        {"epoch": 80, "loss": 0.28, "valCer": 6.12},
-    ],
-)
+
+def get_live_analytics() -> AnalyticsPayload:
+    """Compute real-time FST evaluation metrics dynamically from cognates.csv."""
+    from .mod01_phonetics import compute_phonetic_edit_distance, devanagari_to_ipa, ipa_to_devanagari
+    from .mod02_rule_engine import run_fst_pipeline
+
+    entries = load_cognates()
+    total = len(entries)
+    exact = 0
+    total_cer = 0.0
+    total_ped = 0.0
+    stratum_stats: Dict[str, Dict[str, float]] = {}
+    rule_counts: Dict[str, int] = {"R1": 0, "R2": 0, "R3": 0, "R4": 0, "R5": 0}
+    mismatch_by_stratum: Dict[str, int] = {}
+
+    for entry in entries:
+        src_ipa = devanagari_to_ipa(entry.sanskrit)
+        tgt_ipa = devanagari_to_ipa(entry.modernMarathi, strip_final_schwa=True)
+        stages, firings = run_fst_pipeline(src_ipa)
+        for f in firings:
+            if f.rule_id in rule_counts:
+                rule_counts[f.rule_id] += 1
+
+        pred_ipa = stages["Modern Marathi"]
+        pred_dev = ipa_to_devanagari(pred_ipa)
+        lev, ped = compute_phonetic_edit_distance(pred_ipa, tgt_ipa)
+        cer = (lev / max(len(tgt_ipa), 1)) * 100.0
+        total_cer += cer
+        total_ped += ped
+        is_exact = pred_dev == entry.modernMarathi
+        if is_exact:
+            exact += 1
+        else:
+            mismatch_by_stratum[entry.stratum] = mismatch_by_stratum.get(entry.stratum, 0) + 1
+
+        st = stratum_stats.setdefault(entry.stratum, {"count": 0, "cer_sum": 0.0, "exact": 0})
+        st["count"] += 1
+        st["cer_sum"] += cer
+        if is_exact:
+            st["exact"] += 1
+
+    avg_cer = round(total_cer / max(total, 1), 2)
+    avg_ped = round(total_ped / max(total, 1), 2)
+    exact_pct = round((exact / max(total, 1)) * 100.0, 1)
+    total_mismatches = max(sum(mismatch_by_stratum.values()), 1)
+
+    stage_perf = [
+        {
+            "stratum": stratum,
+            "count": int(vals["count"]),
+            "cer": round(vals["cer_sum"] / vals["count"], 2),
+            "chrf": round((vals["exact"] / vals["count"]) * 100.0, 1),
+        }
+        for stratum, vals in stratum_stats.items()
+    ]
+
+    error_dist = [
+        {"type": stratum, "percentage": round((cnt / total_mismatches) * 100, 1)}
+        for stratum, cnt in mismatch_by_stratum.items()
+    ]
+
+    rule_contrib = [
+        {"rule": rule_id, "accuracyGain": count}
+        for rule_id, count in rule_counts.items()
+    ]
+
+    return AnalyticsPayload(
+        metrics=[
+            AnalyticsMetric(label="CSV Cognates", value=total, unit="", description="Loaded from backend/data/cognates.csv"),
+            AnalyticsMetric(label="FST Exact Match", value=exact_pct, unit="%", description=f"{exact}/{total} exact via R1–R5"),
+            AnalyticsMetric(label="Live FST CER", value=avg_cer, unit="%", description="Computed on CSV corpus"),
+            AnalyticsMetric(label="Live FST PED", value=avg_ped, unit="", description="24D articulatory edit distance"),
+            AnalyticsMetric(label="Sound Laws", value=len(FORMAL_RULES), unit="", description="Executable FST rules (R1–R5)"),
+            AnalyticsMetric(label="Strata Count", value=len(stratum_stats), unit="", description="Distinct lexical strata"),
+        ],
+        stagePerformance=stage_perf,
+        errorDistribution=error_dist,
+        ruleContribution=rule_contrib,
+        trainingConvergence=[],
+    )

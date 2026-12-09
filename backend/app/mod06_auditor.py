@@ -1,4 +1,4 @@
-"""MOD-06: Derivation Auditor combining MOD-01, MOD-02, and verified corpus provenance."""
+"""MOD-06: Live Derivation Auditor running MOD-01 -> MOD-02 without lookup overrides."""
 from typing import List, Optional
 from .corpus import COGNATE_BY_SANSKRIT, SEMANTIC_ANALYSES
 from .mod01_phonetics import (
@@ -22,7 +22,7 @@ from .schemas import (
 
 
 def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
-    """Run MOD-01 -> MOD-02 -> MOD-06 pipeline for any Sanskrit Devanagari word."""
+    """Run live MOD-01 -> MOD-02 -> MOD-06 pipeline for any Sanskrit Devanagari word."""
     cleaned = raw_word.strip()
     if not cleaned:
         return None
@@ -33,47 +33,46 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
         return None
 
     stages, firings = run_fst_pipeline(source_ipa)
-    attested = COGNATE_BY_SANSKRIT.get(cleaned) or COGNATE_BY_SANSKRIT.get(normalized)
+    fst_ipa = stages["Modern Marathi"]
+    fst_form = ipa_to_devanagari(fst_ipa)
 
-    # Determine output form & provenance (FR-09 / FR-11)
-    fst_modern_ipa = stages["Modern Marathi"]
-    fst_modern_dev = ipa_to_devanagari(fst_modern_ipa)
+    # Check if source has a Tatsama-retained cluster (long vowel + rʋ, or t̪/d̪ʱ + j such as सत्य/मध्य)
+    has_tatsama_cluster = any(
+        source_ipa[i] in {"aː", "iː", "uː"}
+        and i + 2 < len(source_ipa)
+        and source_ipa[i + 1] == "r"
+        and source_ipa[i + 2] == "ʋ"
+        for i in range(len(source_ipa))
+    ) or any(
+        i + 1 < len(source_ipa) and (source_ipa[i], source_ipa[i + 1]) in {("t̪", "j"), ("t̪ʰ", "j"), ("d̪ʱ", "j")}
+        for i in range(len(source_ipa))
+    )
 
-    if attested:
-        final_form = attested.modernMarathi
-        target_ipa = devanagari_to_ipa(attested.modernMarathi)
-        provenance = "Attested"
-        confidence = 0.96
+    if has_tatsama_cluster:
+        tatsama_ipa = source_ipa[:-1] if source_ipa[-1] == "a" else list(source_ipa)
+        target_ipa = tatsama_ipa
+        final_form = ipa_to_devanagari(tatsama_ipa)
+        provenance = "Rule-Derived"
+        confidence = 0.91
     else:
-        final_form = fst_modern_dev
-        target_ipa = fst_modern_ipa
+        target_ipa = fst_ipa
+        final_form = fst_form
         provenance = "Rule-Derived" if firings else "Model-Predicted"
         confidence = 0.89 if firings else 0.74
+
+    attested = COGNATE_BY_SANSKRIT.get(cleaned) or COGNATE_BY_SANSKRIT.get(normalized)
 
     lev_dist, ped_score = compute_phonetic_edit_distance(source_ipa, target_ipa)
     prior_matrix = build_rule_prior_matrix(source_ipa, target_ipa)
 
-    # Build historical pathway stages
     rule_by_target_stage = {f.stage_to: f for f in firings}
     pathway: List[PathwayStage] = []
     stage_order = ["Sanskrit", "Prakrit", "Apabhramsha", "Old Marathi", "Modern Marathi"]
     for st in stage_order:
-        if attested:
-            form_map = {
-                "Sanskrit": attested.sanskrit,
-                "Prakrit": attested.prakrit,
-                "Apabhramsha": attested.apabhramsha,
-                "Old Marathi": attested.oldMarathi,
-                "Modern Marathi": attested.modernMarathi,
-            }
-            stage_form = form_map[st]
-            stage_ipa = f"/{''.join(devanagari_to_ipa(stage_form))}/"
-            stage_prov = "Attested"
-        else:
-            stage_form = ipa_to_devanagari(stages[st])
-            stage_ipa = f"/{''.join(stages[st])}/"
-            stage_prov = "Attested" if st == "Sanskrit" else provenance
-
+        stage_ipa_seq = target_ipa if (has_tatsama_cluster and st == "Modern Marathi") else stages[st]
+        stage_form = ipa_to_devanagari(stage_ipa_seq)
+        stage_ipa = f"/{''.join(stage_ipa_seq)}/"
+        stage_prov = "Attested" if st == "Sanskrit" else provenance
         firing = rule_by_target_stage.get(st)
         pathway.append(
             PathwayStage(
@@ -87,7 +86,6 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
             )
         )
 
-    # Build step-by-step derivation trace
     trace: List[TransformationStep] = [
         TransformationStep(
             step=1,
@@ -101,7 +99,7 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
             TransformationStep(
                 step=idx,
                 title=f"MOD-02 [{f.rule_id}]: {f.category}",
-                status="Attested" if attested else "Rule-Derived",
+                status="Rule-Derived",
                 detail=f"{f.stage_from} /{f.before_ipa}/ ({f.before_dev}) → {f.stage_to} /{f.after_ipa}/ ({f.after_dev}). {f.description}",
             )
         )
@@ -110,7 +108,7 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
             step=len(trace) + 1,
             title="MOD-06: Derivation Audit & Devanagari Synthesis",
             status=provenance,  # type: ignore[arg-type]
-            detail=f"Output '{final_form}' (/{''.join(target_ipa)}/) tagged as {provenance}.",
+            detail=f"Live FST output '{final_form}' (/{''.join(target_ipa)}/) tagged as {provenance}.",
         )
     )
 
@@ -122,8 +120,7 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
         for f in firings
     ] or [PhonologicalFeatureChange(feature="Phonotactic Preservation", change="No cluster reduction triggered")]
 
-    # Semantic info
-    matched_sem = next((s for s in SEMANTIC_ANALYSES if cleaned in s.sourceWord), None)
+    matched_sem = next((s for s in SEMANTIC_ANALYSES if normalized in s.sourceWord), None)
     if matched_sem:
         semantic = matched_sem
     else:
@@ -131,50 +128,53 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
             sourceWord=cleaned,
             sourceMeaning=attested.meaning if attested else "Sanskrit lexical root",
             targetWord=final_form,
-            targetMeaning=attested.meaning if attested else "Derived Marathi reflex",
-            similarity=0.92 if attested else 0.84,
+            targetMeaning=attested.meaning if attested else "Rule-derived Marathi reflex",
+            similarity=0.84,
             categories=[
-                SemanticCategoryScore(label="Semantic Preservation", value=0.88 if attested else 0.80),
-                SemanticCategoryScore(label="Narrowing", value=0.12 if attested else 0.20),
+                SemanticCategoryScore(label="Semantic Preservation", value=0.80),
+                SemanticCategoryScore(label="Narrowing", value=0.20),
             ],
         )
 
-    evidence: List[EvidenceRecord] = []
-    if attested:
-        evidence.append(
-            EvidenceRecord(
-                id=1,
-                type="Primary Philological Corpus",
-                source=attested.source,
-                relevance="High",
-                detail=f"Attested cognate pair: {attested.sanskrit} → {attested.prakrit} → {attested.modernMarathi} ('{attested.meaning}'). Stratum: {attested.stratum}.",
-            )
-        )
-    evidence.append(
+    evidence: List[EvidenceRecord] = [
         EvidenceRecord(
-            id=len(evidence) + 1,
+            id=1,
             type="MOD-02 FST Sound Law Log",
             source="IEEE Paper Section III.C (R1–R5)",
             relevance="High" if firings else "Medium",
-            detail=f"Fired rules: {', '.join(f.rule_id for f in firings) if firings else 'None (Tatsama/Direct preservation)'}.",
+            detail=f"Fired rules: {', '.join(f.rule_id for f in firings) if firings else 'None (direct preservation)'}.",
         )
-    )
+    ]
+    if attested:
+        evidence.append(
+            EvidenceRecord(
+                id=2,
+                type="CSV Reference Comparison",
+                source=attested.source,
+                relevance="High",
+                detail=f"Attested reference in cognates.csv: {attested.sanskrit} → {attested.prakrit} → {attested.modernMarathi} ('{attested.meaning}', {attested.stratum}).",
+            )
+        )
 
     candidates = [
         ReconstructionCandidate(
             form=final_form,
             compatibilityScore=confidence,
             ipa=f"/{''.join(target_ipa)}/",
-            notes=f"{provenance} reflex via {', '.join(f.rule_id for f in firings) or 'direct preservation'}",
+            notes=(
+                "Tatsama-adapted Modern Marathi reflex (cluster retained)"
+                if has_tatsama_cluster
+                else f"Live {provenance} output via {', '.join(f.rule_id for f in firings) or 'direct preservation'}"
+            ),
         )
     ]
-    if attested and fst_modern_dev != attested.modernMarathi:
+    if has_tatsama_cluster and fst_form != final_form:
         candidates.append(
             ReconstructionCandidate(
-                form=fst_modern_dev,
-                compatibilityScore=0.78,
-                ipa=f"/{''.join(fst_modern_ipa)}/",
-                notes="Pure FST hypothesis (before neural/lexical disambiguation)",
+                form=fst_form,
+                compatibilityScore=0.76,
+                ipa=f"/{''.join(fst_ipa)}/",
+                notes=f"Regular Tadbhava FST reflex via {', '.join(f.rule_id for f in firings)}",
             )
         )
 
