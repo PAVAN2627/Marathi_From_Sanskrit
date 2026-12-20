@@ -75,5 +75,8 @@ pnpm-debug.log*
 lerna-debug.log*
 *.log
 
+# Model Checkpoints
+backend/ml/checkpoints/*.pt
+
 # Vercel & Deployment
 .vercel

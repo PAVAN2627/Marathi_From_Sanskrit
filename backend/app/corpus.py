@@ -18,7 +18,33 @@ DATA_CSV = Path(__file__).resolve().parent.parent / "data" / "cognates.csv"
 
 
 def load_cognates() -> List[LexicalEntry]:
-    """Load cognate entries dynamically from backend/data/cognates.csv."""
+    """Load cognate entries from Neon PostgreSQL if configured, else fallback to cognates.csv."""
+    from .db import CognateRecord, SessionLocal
+
+    if SessionLocal is not None:
+        try:
+            with SessionLocal() as session:
+                rows = session.query(CognateRecord).order_by(CognateRecord.id).all()
+                if rows:
+                    return [
+                        LexicalEntry(
+                            id=r.id,
+                            sanskrit=r.sanskrit,
+                            prakrit=r.prakrit,
+                            apabhramsha=r.apabhramsha,
+                            oldMarathi=r.old_marathi,
+                            modernMarathi=r.modern_marathi,
+                            ipa=r.ipa,
+                            meaning=r.meaning,
+                            stratum=r.stratum,
+                            source=r.source,
+                            validation=r.validation,  # type: ignore[arg-type]
+                        )
+                        for r in rows
+                    ]
+        except Exception:
+            pass
+
     if not DATA_CSV.exists():
         return []
     entries: List[LexicalEntry] = []

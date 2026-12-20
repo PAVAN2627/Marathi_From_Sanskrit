@@ -58,7 +58,7 @@ const loadingMessages = [
 ];
 
 export default function ReconstructionPage() {
-  const [inputWord, setInputWord] = useState('धर्म');
+  const [inputWord, setInputWord] = useState('हस्त');
   const [sourceLang, setSourceLang] = useState('Sanskrit');
   const [targetLang, setTargetLang] = useState('Modern Marathi');
   const [mode, setMode] = useState<'forward' | 'reverse'>('forward');
@@ -97,7 +97,7 @@ export default function ReconstructionPage() {
       if (res) {
         setResult(res);
       } else {
-        setError('No sufficiently strong historical evidence found for this input. Try "धर्म" or "कर्म" as example inputs.');
+        setError('No sufficiently strong historical evidence found for this input. Try "हस्त" or "कर्म" as example inputs.');
       }
     } catch (err) {
       const msg = err instanceof Error ? err.message : 'An error occurred during reconstruction analysis.';
@@ -147,7 +147,7 @@ export default function ReconstructionPage() {
                 value={inputWord}
                 onChange={(e) => setInputWord(e.target.value)}
                 onKeyDown={(e) => e.key === 'Enter' && handleAnalyze()}
-                placeholder="धर्म"
+                placeholder="हस्त"
                 className="devanagari text-lg h-11"
               />
             </div>
@@ -206,8 +206,12 @@ export default function ReconstructionPage() {
           </div>
           <div className="mt-3 flex items-center gap-2 text-xs text-muted-foreground">
             <Info className="h-3.5 w-3.5" />
-            Try: <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('धर्म')}>धर्म</code>,{' '}
-            <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('कर्म')}>कर्म</code>
+            Try: <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('हस्त')}>हस्त</code>,{' '}
+            <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('भक्त')}>भक्त</code>,{' '}
+            <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('कर्म')}>कर्म</code>,{' '}
+            <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('सर्प')}>सर्प</code>,{' '}
+            <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('पूर्वम्')}>पूर्वम्</code>,{' '}
+            <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('सत्यम्')}>सत्यम्</code>
           </div>
         </CardContent>
       </Card>

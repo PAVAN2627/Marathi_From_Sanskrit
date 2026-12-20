@@ -1,5 +1,8 @@
-"""MOD-06: Live Derivation Auditor running MOD-01 -> MOD-02 without lookup overrides."""
-from typing import List, Optional
+"""MOD-06: Live Derivation Auditor combining MOD-01, MOD-02, and trained PyTorch MOD-03/04/05."""
+from pathlib import Path
+from typing import List, Optional, Tuple
+import torch
+
 from .corpus import COGNATE_BY_SANSKRIT, SEMANTIC_ANALYSES
 from .mod01_phonetics import (
     compute_phonetic_edit_distance,
@@ -19,6 +22,45 @@ from .schemas import (
     SemanticCategoryScore,
     TransformationStep,
 )
+
+CKPT_PATH = Path(__file__).resolve().parent.parent / "ml" / "checkpoints" / "hybrid_transformer.pt"
+_NEURAL_CACHE: Optional[Tuple[object, object]] = None
+
+
+def _get_neural_model():
+    """Lazy-load trained HybridDiachronicTransformer checkpoint if available."""
+    global _NEURAL_CACHE
+    if _NEURAL_CACHE is not None:
+        return _NEURAL_CACHE
+    if not CKPT_PATH.exists():
+        return None
+    try:
+        from backend.ml.model import HybridDiachronicTransformer
+        from backend.ml.vocab import PhonemeVocab
+
+        vocab = PhonemeVocab()
+        model = HybridDiachronicTransformer(vocab.feature_matrix)
+        ckpt = torch.load(CKPT_PATH, map_location="cpu", weights_only=True)
+        model.load_state_dict(ckpt["model_state"])
+        model.eval()
+        _NEURAL_CACHE = (model, vocab)
+        return _NEURAL_CACHE
+    except Exception:
+        return None
+
+
+def _predict_neural(source_ipa: List[str]) -> Optional[Tuple[str, List[str]]]:
+    loaded = _get_neural_model()
+    if not loaded:
+        return None
+    from backend.ml.evaluate import greedy_decode
+
+    model, vocab = loaded
+    src_ids = torch.tensor([vocab.encode(source_ipa)], dtype=torch.long)
+    pred_ipa = greedy_decode(model, src_ids, vocab)
+    if not pred_ipa:
+        return None
+    return ipa_to_devanagari(pred_ipa), pred_ipa
 
 
 def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
@@ -178,7 +220,20 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
             )
         )
 
-    return ReconstructionResult(
+    neural_pred = _predict_neural(source_ipa)
+    if neural_pred:
+        n_form, n_ipa = neural_pred
+        if n_form and n_form not in {c.form for c in candidates}:
+            candidates.append(
+                ReconstructionCandidate(
+                    form=n_form,
+                    compatibilityScore=0.72,
+                    ipa=f"/{''.join(n_ipa)}/",
+                    notes="Model-Predicted via trained PyTorch MOD-03/04/05 checkpoint",
+                )
+            )
+
+    result = ReconstructionResult(
         input=cleaned,
         normalizedInput=normalized,
         predictedForm=final_form,
@@ -198,3 +253,22 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
         evidence=evidence,
         rulePriorMatrix=prior_matrix,
     )
+
+    try:
+        from .db import ReconstructionLog, SessionLocal
+
+        if SessionLocal is not None:
+            with SessionLocal() as session:
+                session.add(
+                    ReconstructionLog(
+                        input_word=cleaned,
+                        predicted_form=final_form,
+                        provenance=provenance,
+                        trace_json=[s.model_dump() for s in trace],
+                    )
+                )
+                session.commit()
+    except Exception:
+        pass
+
+    return result

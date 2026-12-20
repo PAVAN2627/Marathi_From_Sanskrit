@@ -31,6 +31,8 @@ export default function LexicalDatasetPage() {
   const [search, setSearch] = useState('');
   const [sourceFilter, setSourceFilter] = useState('all');
   const [validationFilter, setValidationFilter] = useState('all');
+  const [page, setPage] = useState(1);
+  const pageSize = 50;
 
   useEffect(() => {
     getLexicalEntries().then((data) => {
@@ -59,7 +61,11 @@ export default function LexicalDatasetPage() {
       result = result.filter((e) => e.validation === validationFilter);
     }
     setFiltered(result);
+    setPage(1);
   }, [search, sourceFilter, validationFilter, entries]);
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const paged = filtered.slice((page - 1) * pageSize, page * pageSize);
 
   const handleExport = () => {
     const headers = ['ID', 'Sanskrit', 'Prakrit', 'Apabhramsha', 'Old Marathi', 'Modern Marathi', 'IPA', 'Meaning', 'Source', 'Validation'];
@@ -139,6 +145,22 @@ export default function LexicalDatasetPage() {
               Export CSV
             </Button>
           </div>
+          {filtered.length > pageSize && (
+            <div className="flex items-center justify-between pt-4 px-1 border-t border-border mt-2">
+              <span className="text-xs text-muted-foreground">
+                Showing {(page - 1) * pageSize + 1}–{Math.min(page * pageSize, filtered.length)} of {filtered.length}
+              </span>
+              <div className="flex items-center gap-2">
+                <Button variant="outline" size="sm" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={page === 1}>
+                  Previous
+                </Button>
+                <span className="text-xs text-muted-foreground">Page {page} / {totalPages}</span>
+                <Button variant="outline" size="sm" onClick={() => setPage((p) => Math.min(totalPages, p + 1))} disabled={page === totalPages}>
+                  Next
+                </Button>
+              </div>
+            </div>
+          )}
         </CardContent>
       </Card>
 
@@ -175,7 +197,7 @@ export default function LexicalDatasetPage() {
                     </TableCell>
                   </TableRow>
                 ) : (
-                  filtered.map((entry) => (
+                  paged.map((entry) => (
                     <TableRow key={entry.id} className="hover:bg-muted/50">
                       <TableCell className="mono text-xs">{entry.id}</TableCell>
                       <TableCell className="devanagari font-medium">{entry.sanskrit}</TableCell>
@@ -202,6 +224,22 @@ export default function LexicalDatasetPage() {
               </TableBody>
             </Table>
           </div>
+          {filtered.length > pageSize && (
+            <div className="flex items-center justify-between pt-4 px-1 border-t border-border mt-2">
+              <span className="text-xs text-muted-foreground">
+                Showing {(page - 1) * pageSize + 1}–{Math.min(page * pageSize, filtered.length)} of {filtered.length}
+              </span>
+              <div className="flex items-center gap-2">
+                <Button variant="outline" size="sm" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={page === 1}>
+                  Previous
+                </Button>
+                <span className="text-xs text-muted-foreground">Page {page} / {totalPages}</span>
+                <Button variant="outline" size="sm" onClick={() => setPage((p) => Math.min(totalPages, p + 1))} disabled={page === totalPages}>
+                  Next
+                </Button>
+              </div>
+            </div>
+          )}
         </CardContent>
       </Card>
     </div>

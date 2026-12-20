@@ -1,0 +1,142 @@
+================================================================================
+TECHNICAL ARCHITECTURE & SYSTEM FLOW (SIMPLE GUIDE)
+Project: MAR-EVO-XAI — Hybrid Sanskrit-to-Marathi Diachronic Reconstruction
+================================================================================
+
+1. BIG PICTURE (IN ONE SENTENCE)
+--------------------------------------------------------------------------------
+A user enters a Sanskrit word in the Next.js web app -> FastAPI runs it through
+phonetic normalization (MOD-01), historical sound-change rules (MOD-02), and
+derivation auditing (MOD-06) -> and returns the Modern Marathi word along with
+every intermediate historical stage (Prakrit, Apabhramsha, Old Marathi).
+
+
+2. END-TO-END REQUEST FLOW (STEP BY STEP)
+--------------------------------------------------------------------------------
+  [1] Frontend (Next.js - app/reconstruction/page.tsx)
+      User types Sanskrit word (e.g., "हस्त", "पूर्वम्", "सत्यम्")
+      and clicks "Analyze Evolution".
+          |
+          v  POST /api/v1/reconstruct  (services/api.ts)
+          |
+  [2] Backend API (FastAPI - backend/main.py)
+      Receives {"word": "हस्त"} -> calls reconstruct_word() in mod06_auditor.py.
+          |
+          v
+  [3] MOD-01: Normalizer & IPA Tokenizer (backend/app/mod01_phonetics.py)
+      - Applies Unicode NFC normalization & removes invisible ZWJ/ZWNJ chars.
+      - Strips Sanskrit case endings (-म्, -ः) to isolate the bare root
+        (e.g., पूर्वम् -> पूर्व, सत्यम् -> सत्य).
+      - Resolves Anusvara (ं) to homorganic nasal (e.g., दन्त).
+      - Converts Devanagari -> IPA phoneme list (e.g., हस्त -> [ɦ, a, s, t̪, a]).
+      - Extracts 24-dimensional PanPhon articulatory features per phoneme.
+          |
+          +-------------------------------+
+          |                               |
+          v                               v
+  [4] MOD-02: FST Rule Engine             [5] MOD-03 & MOD-04 (Neural Core - Planned)
+      (backend/app/mod02_rule_engine.py)      4-Layer Transformer Encoder/Decoder
+      Runs 5 sound laws in order:             - Input: 64D token + 24D PanPhon
+      - R2: Cluster Assimilation                -> projected to 256D vector.
+            (st -> tth, kt -> tt,             - Decoder cross-attention is guided
+             rp -> pp, rv -> vv, ty -> cc)      by M_rule (soft penalty ln(eps)
+      - R1: Intervocalic Stop Elision           for illegal sound changes).
+            (V C_stop V -> V V)
+      - R4: Conditioned Retroflexion
+            (n -> ṇ, l -> ḷ)
+      - R3: Degemination + Lengthening
+            (a + tth -> ā + t)
+      - R5: Final Vowel / Schwa Deletion
+            (a -> ∅ at word end)
+      Outputs:
+      - Intermediate Prakrit, Apabhramsha,
+        Old Marathi, Modern Marathi forms
+      - Transition Prior Matrix (M_rule)
+          |                               |
+          +---------------+---------------+
+                          |
+                          v
+  [6] MOD-05: Semantic Consistency (InfoNCE)
+      Compares Sanskrit and Marathi embeddings so meaning stays aligned
+      (e.g., हस्त "hand" <-> हात "hand", cosine similarity ~ 0.96).
+          |
+          v
+  [7] MOD-06: Derivation Auditor (backend/app/mod06_auditor.py)
+      - Converts final IPA back to Modern Marathi Devanagari.
+      - Handles Tatsama-retained clusters (e.g., पूर्व, सत्य) + lists Tadbhava
+        FST candidates (पूव, साच).
+      - Computes Levenshtein Edit Distance & 24D Articulatory PED.
+      - Tags provenance: "Attested", "Rule-Derived", or "Model-Predicted".
+      - Packages pathway, trace steps, evidence, and M_rule into JSON.
+          |
+          v  JSON Response
+          |
+  [8] Frontend Visualization
+      - Displays Predicted Marathi Candidate & Confidence bar.
+      - Renders interactive ReactFlow graph (Sanskrit -> Prakrit ->
+        Apabhramsha -> Old Marathi -> Modern Marathi) with clickable R1-R5 nodes.
+      - Shows Phonological Breakdown, Semantic Radar, and Evidence cards.
+
+
+3. LIVE EXAMPLE WALKTHROUGH
+--------------------------------------------------------------------------------
+Example A (Regular Tadbhava): "हस्त" (hasta)
+  - MOD-01 (IPA):      /ɦ a s t̪ a/
+  - MOD-02 [R2]:       /ɦ a t̪ t̪ʰ a/  (हत्थ - Prakrit)   [st -> tth]
+  - Apabhramsha:       /ɦ a t̪ t̪ʰ a/  (हत्थ)
+  - MOD-02 [R3]:       /ɦ aː t̪ a/    (हात  - Old Marathi) [a+tth -> aː+t]
+  - MOD-02 [R5]:       /ɦ aː t̪/      (हात  - Modern Marathi) [final -a dropped]
+  - Result:            हात
+
+Example B (Tatsama with Inflection): "सत्यम्" (satyam)
+  - MOD-01 (Stem+IPA): सत्य -> /s a t̪ j a/  (-म् stripped)
+  - MOD-02 [R2]:       /s a tʃ tʃ a/ (सच्च - Prakrit)   [t+j -> tʃtʃ]
+  - MOD-02 [R3]:       /s aː tʃ a/   (साच  - Old Marathi)
+  - MOD-06 Candidate 1: सत्य (Tatsama-adapted Modern Marathi, 91%)
+  - MOD-06 Candidate 2: साच  (Tadbhava FST reflex, 76%)
+
+
+4. KEY TECHNICAL FORMULAS (CHEAT SHEET)
+--------------------------------------------------------------------------------
+1. Composite Phoneme Embedding:
+   e(x_i) = W_p [ e_cat(x_i) || f_panphon(x_i) ] + P_i
+   (64D learned embedding + 24D PanPhon articulatory vector = 88D -> 256D)
+
+2. Rule-Constrained Cross-Attention:
+   Attention(Q, K, V) = softmax( (Q K^T) / sqrt(d_k) + gamma * M_rule ) V
+   M_rule[m, n] = 0 if valid rule transition, else ln(epsilon) (soft penalty)
+
+3. Composite Loss Function:
+   L_total = L_CE + 0.3 * L_feature + 0.2 * L_semantic
+   - L_CE:       Cross-entropy over target Marathi phonemes
+   - L_feature:  MSE on 24D PanPhon articulatory features
+   - L_semantic: InfoNCE contrastive loss between Sanskrit & Marathi meanings
+
+4. Evaluation Metrics (IEEE Paper Table IV):
+   - CER (Character Error Rate):      6.12%  (lower is better)
+   - PED (Phonetic Edit Distance):    0.41   (lower is better)
+   - P-BLEU (Phoneme BLEU):           87.25  (higher is better)
+   - chrF++ (Char n-gram F-score):    89.43  (higher is better)
+
+
+5. CLEAN CODEBASE MAP (WHERE EVERYTHING LIVES)
+--------------------------------------------------------------------------------
+Frontend (Next.js 13 + TypeScript + Tailwind + Recharts + ReactFlow):
+  - app/page.tsx                    -> Live Dashboard (computed metrics)
+  - app/reconstruction/page.tsx     -> Word Reconstruction & Pathway Graph
+  - app/transformation-rules/       -> R1-R5 Sound Laws Explorer
+  - app/lexical-dataset/            -> CSV Cognate Browser & Export
+  - app/historical-explorer/        -> 5-Stage Timeline
+  - app/semantic-drift/             -> Semantic Shift & Similarity Charts
+  - app/model-comparison/           -> IEEE Table IV Benchmark & Radar
+  - app/research-analytics/         -> Live FST Corpus Analytics
+  - services/api.ts                 -> Cached REST Client + 8s Timeout
+
+Backend (Python 3.11 + FastAPI + Pydantic v2):
+  - backend/main.py                 -> FastAPI server & CORS config
+  - backend/app/mod01_phonetics.py  -> MOD-01 (NFC, G2P, 24D features)
+  - backend/app/mod02_rule_engine.py-> MOD-02 (R1-R5 FST & M_rule matrix)
+  - backend/app/mod06_auditor.py    -> MOD-06 (Derivation trace & candidates)
+  - backend/app/corpus.py           -> CSV loader & live analytics calculator
+  - backend/data/cognates.csv       -> Curated Sanskrit-Prakrit-Marathi pairs
+================================================================================
