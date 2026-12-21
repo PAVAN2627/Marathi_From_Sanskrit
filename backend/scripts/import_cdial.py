@@ -48,17 +48,29 @@ IAST_CONSONANTS: List[Tuple[str, str]] = [
     ("ś", "श"), ("ṣ", "ष"), ("s", "स"), ("h", "ह"),
 ]
 
-ACCENT_MAP = str.maketrans("áéíóúÁÉÍÓÚēōăĭŭ", "aeiouAEIOUeoaiu")
+ACCENT_MAP = str.maketrans("áéíóúÁÉÍÓÚēōăĭŭčšž", "aeiouAEIOUeoaiucsz")
 
 
 def clean_iast(text: str) -> str:
     s = unicodedata.normalize("NFC", text.strip())
     s = s.translate(ACCENT_MAP).lower()
-    s = s.replace("ṁ", "ṃ").replace("ã", "āṃ").replace("ĩ", "īṃ").replace("ũ", "ūṃ")
-    s = s.replace("w", "v").replace("'", "").replace("’", "")
+    s = (
+        s.replace("ṁ", "ṃ")
+        .replace("ã", "āṃ")
+        .replace("ĩ", "īṃ")
+        .replace("ũ", "ūṃ")
+        .replace("ẽ", "eṃ")
+        .replace("õ", "oṃ")
+        .replace("c̣", "c")
+        .replace("j̣", "j")
+        .replace("z", "j")
+        .replace("w", "v")
+        .replace("'", "")
+        .replace("’", "")
+    )
     # Take first variant if comma/slash separated, strip trailing stem hyphen
     s = re.split(r"[,;/]", s)[0].strip().rstrip("-")
-    s = re.sub(r"[¹²³⁴⁵⁶⁷⁸⁹⁰*?()\[\]]", "", s).strip()
+    s = re.sub(r"[¹²³⁴⁵⁶⁷⁸⁹⁰*?()\[\]\s]", "", s).strip()
     return s
 
 
@@ -130,13 +142,13 @@ def import_cdial(local_csv: Path | None, download: bool, max_rows: int) -> None:
     else:
         raise FileNotFoundError("Pass --download or --local-csv path to cdial.csv")
 
-    entries: Dict[str, Dict[str, str]] = {}
+    entries: Dict[str, Dict[str, object]] = {}
     for row in reader:
         if len(row) < 4:
             continue
         lang, eid, form, gloss = row[0].strip(), row[1].strip(), row[2].strip(), row[3].strip()
         note = row[8] if len(row) > 8 else ""
-        bucket = entries.setdefault(eid, {})
+        bucket = entries.setdefault(eid, {"mar_list": []})
         if lang == "Indo-Aryan" and "@variant" not in note and "skt" not in bucket:
             bucket["skt"] = form
             bucket["gloss"] = gloss
@@ -144,10 +156,8 @@ def import_cdial(local_csv: Path | None, download: bool, max_rows: int) -> None:
             bucket["pkt"] = form
         elif lang == "Ap" and "ap" not in bucket:
             bucket["ap"] = form
-        elif lang == "M" and "mar" not in bucket:
-            bucket["mar"] = form
-            if gloss:
-                bucket["gloss"] = gloss
+        elif lang == "M":
+            bucket["mar_list"].append((form, gloss))  # type: ignore[union-attr]
 
     # Keep only the 15 curated starter rows (COG-001..COG-015) and re-import clean CDIAL rows
     existing: List[Dict[str, str]] = []
@@ -164,38 +174,46 @@ def import_cdial(local_csv: Path | None, download: bool, max_rows: int) -> None:
     for eid, b in entries.items():
         if len(existing) >= max_rows:
             break
-        if "skt" not in b or "mar" not in b:
+        if "skt" not in b or not b["mar_list"]:
             continue
-        skt_dev = iast_to_devanagari(b["skt"], strip_final_halant=False)
-        mar_dev = iast_to_devanagari(b["mar"], strip_final_halant=True)
-        if not skt_dev or not mar_dev or len(skt_dev) < 2 or len(mar_dev) < 2:
+        skt_dev = iast_to_devanagari(str(b["skt"]), strip_final_halant=False)
+        if not skt_dev or len(skt_dev) < 2:
             continue
-        if (skt_dev, mar_dev) in seen_pairs:
-            continue
-        seen_pairs.add((skt_dev, mar_dev))
 
-        pkt_dev = iast_to_devanagari(b["pkt"], strip_final_halant=False) if "pkt" in b else ""
-        ap_dev = iast_to_devanagari(b["ap"], strip_final_halant=False) if "ap" in b else ""
-        ipa = "/" + "".join(devanagari_to_ipa(mar_dev, strip_final_schwa=True)) + "/"
-        gloss = re.sub(r"<[^>]+>", "", b.get("gloss", "")).replace("\n", " ").strip() or "CDIAL cognate"
+        pkt_dev = iast_to_devanagari(str(b["pkt"]), strip_final_halant=False) if "pkt" in b else ""
+        ap_dev = iast_to_devanagari(str(b["ap"]), strip_final_halant=False) if "ap" in b else ""
 
-        existing.append(
-            {
-                "id": f"COG-{next_idx:05d}",
-                "sanskrit": skt_dev,
-                "prakrit": pkt_dev or skt_dev,
-                "apabhramsha": ap_dev or pkt_dev or skt_dev,
-                "oldMarathi": mar_dev,
-                "modernMarathi": mar_dev,
-                "ipa": ipa,
-                "meaning": gloss[:120],
-                "stratum": "Tatsama (adapted)" if skt_dev == mar_dev else "Tadbhava (regular change)",
-                "source": f"CDIAL #{eid}",
-                "validation": "Attested",
-            }
-        )
-        next_idx += 1
-        added += 1
+        for mar_form, mar_gloss in b["mar_list"]:  # type: ignore[attr-defined]
+            if len(existing) >= max_rows:
+                break
+            mar_dev = iast_to_devanagari(mar_form, strip_final_halant=True)
+            if not mar_dev or len(mar_dev) < 2:
+                continue
+            if (skt_dev, mar_dev) in seen_pairs:
+                continue
+            seen_pairs.add((skt_dev, mar_dev))
+
+            ipa = "/" + "".join(devanagari_to_ipa(mar_dev, strip_final_schwa=True)) + "/"
+            raw_gloss = mar_gloss or str(b.get("gloss", ""))
+            gloss = re.sub(r"<[^>]+>", "", raw_gloss).replace("\n", " ").strip() or "CDIAL cognate"
+
+            existing.append(
+                {
+                    "id": f"COG-{next_idx:05d}",
+                    "sanskrit": skt_dev,
+                    "prakrit": pkt_dev or skt_dev,
+                    "apabhramsha": ap_dev or pkt_dev or skt_dev,
+                    "oldMarathi": mar_dev,
+                    "modernMarathi": mar_dev,
+                    "ipa": ipa,
+                    "meaning": gloss[:120],
+                    "stratum": "Tatsama (adapted)" if skt_dev == mar_dev else "Tadbhava (regular change)",
+                    "source": f"CDIAL #{eid}",
+                    "validation": "Attested",
+                }
+            )
+            next_idx += 1
+            added += 1
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     fieldnames = [
