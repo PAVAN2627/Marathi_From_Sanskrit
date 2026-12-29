@@ -54,22 +54,44 @@ def collate_cognates(batch, pad_id: int = 0):
     return src_tensor, tgt_in_tensor, tgt_out_tensor, m_rule_tensor
 
 
+def split_by_root_family(
+    rows: List[Dict[str, str]],
+    seed: int = 42,
+) -> Tuple[List[Dict[str, str]], List[Dict[str, str]], List[Dict[str, str]]]:
+    """Leak-free 80/10/10 split grouped by Sanskrit root family (rootId)."""
+    groups: Dict[str, List[Dict[str, str]]] = {}
+    for row in rows:
+        key = (row.get("rootId") or "").strip() or (row.get("sanskrit") or "").strip()
+        groups.setdefault(key, []).append(row)
+
+    group_keys = sorted(groups.keys())
+    rng = random.Random(seed)
+    rng.shuffle(group_keys)
+
+    total = len(rows)
+    train_rows: List[Dict[str, str]] = []
+    val_rows: List[Dict[str, str]] = []
+    test_rows: List[Dict[str, str]] = []
+
+    target_train = int(0.8 * total)
+    target_val = int(0.1 * total)
+
+    for gk in group_keys:
+        bucket = groups[gk]
+        if len(train_rows) < target_train:
+            train_rows.extend(bucket)
+        elif len(val_rows) < target_val:
+            val_rows.extend(bucket)
+        else:
+            test_rows.extend(bucket)
+
+    return train_rows, val_rows, test_rows
+
+
 def load_splits(
     csv_path: Path,
     seed: int = 42,
 ) -> Tuple[List[Dict[str, str]], List[Dict[str, str]], List[Dict[str, str]]]:
     with csv_path.open("r", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
-    rng = random.Random(seed)
-    rng.shuffle(rows)
-
-    n = len(rows)
-    if n < 20:
-        # Small-corpus fallback: keep at least 2 val and 2 test rows
-        n_test = max(2, n // 5)
-        n_val = max(2, n // 5)
-        return rows[: n - n_val - n_test], rows[n - n_val - n_test : n - n_test], rows[n - n_test :]
-
-    n_train = int(0.8 * n)
-    n_val = int(0.1 * n)
-    return rows[:n_train], rows[n_train : n_train + n_val], rows[n_train + n_val :]
+    return split_by_root_family(rows, seed=seed)

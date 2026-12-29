@@ -1,7 +1,8 @@
-"""CSV-backed linguistic corpus, formal sound laws (R1-R5), and live computed analytics."""
+"""CSV/Neon-backed linguistic corpus, formal sound laws (R1-R5), and live computed analytics."""
 import csv
+import json
 from pathlib import Path
-from typing import Dict, List
+from typing import Any, Dict, List, Optional
 from .schemas import (
     AnalyticsMetric,
     AnalyticsPayload,
@@ -17,9 +18,26 @@ from .schemas import (
 DATA_CSV = Path(__file__).resolve().parent.parent / "data" / "cognates.csv"
 
 
+def _load_stage_provenance() -> Dict[str, Dict[str, str]]:
+    """Read per-stage Attested/Rule-Derived provenance columns from cognates.csv."""
+    prov: Dict[str, Dict[str, str]] = {}
+    if not DATA_CSV.exists():
+        return prov
+    with DATA_CSV.open("r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            prov[row["id"]] = {
+                "prakritSource": row.get("prakritSource") or "Attested",
+                "apabhramshaSource": row.get("apabhramshaSource") or "Attested",
+                "oldMarathiSource": row.get("oldMarathiSource") or "Attested",
+            }
+    return prov
+
+
 def load_cognates() -> List[LexicalEntry]:
     """Load cognate entries from Neon PostgreSQL if configured, else fallback to cognates.csv."""
     from .db import CognateRecord, SessionLocal
+
+    stage_prov = _load_stage_provenance()
 
     if SessionLocal is not None:
         try:
@@ -39,6 +57,9 @@ def load_cognates() -> List[LexicalEntry]:
                             stratum=r.stratum,
                             source=r.source,
                             validation=r.validation,  # type: ignore[arg-type]
+                            prakritSource=stage_prov.get(r.id, {}).get("prakritSource"),  # type: ignore[arg-type]
+                            apabhramshaSource=stage_prov.get(r.id, {}).get("apabhramshaSource"),  # type: ignore[arg-type]
+                            oldMarathiSource=stage_prov.get(r.id, {}).get("oldMarathiSource"),  # type: ignore[arg-type]
                         )
                         for r in rows
                     ]
@@ -64,6 +85,9 @@ def load_cognates() -> List[LexicalEntry]:
                     stratum=row["stratum"],
                     source=row["source"],
                     validation=row["validation"],  # type: ignore[arg-type]
+                    prakritSource=row.get("prakritSource") or None,  # type: ignore[arg-type]
+                    apabhramshaSource=row.get("apabhramshaSource") or None,  # type: ignore[arg-type]
+                    oldMarathiSource=row.get("oldMarathiSource") or None,  # type: ignore[arg-type]
                 )
             )
     return entries
@@ -320,12 +344,53 @@ SEMANTIC_PAYLOAD = SemanticDashboardPayload(
 )
 
 
+METRICS_JSON = Path(__file__).resolve().parent.parent / "ml" / "checkpoints" / "metrics.json"
+
+
+def load_training_metrics() -> Optional[Dict[str, Any]]:
+    """Load real training metrics & convergence curve written by backend.ml.train."""
+    if not METRICS_JSON.exists():
+        return None
+    try:
+        return json.loads(METRICS_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def get_benchmark_models() -> List[ModelEvaluation]:
+    """Return benchmark table, overlaying real test metrics from metrics.json when available."""
+    metrics_data = load_training_metrics()
+    if not metrics_data or "test_metrics" not in metrics_data:
+        return BENCHMARK_MODELS
+
+    tm = metrics_data["test_metrics"]
+    epochs = metrics_data.get("epochs", "?")
+    device = metrics_data.get("device", "cpu")
+    updated: List[ModelEvaluation] = []
+    for m in BENCHMARK_MODELS:
+        if m.name == "Proposed Full Hybrid Framework":
+            updated.append(
+                ModelEvaluation(
+                    name=m.name,
+                    cer=float(tm.get("cer", m.cer)),
+                    ped=float(tm.get("ped", m.ped)),
+                    phonemeBleu=float(tm.get("phoneme_bleu", m.phonemeBleu)),
+                    chrfPlusPlus=float(tm.get("chrf_plus_plus", m.chrfPlusPlus)),
+                    explainability=m.explainability,
+                    trainingType=f"Live Trained ({epochs} ep, {device})",
+                )
+            )
+        else:
+            updated.append(m)
+    return updated
+
+
 def get_live_analytics() -> AnalyticsPayload:
-    """Compute real-time FST evaluation metrics dynamically from cognates.csv."""
+    """Compute real-time FST evaluation metrics dynamically using cached COGNATE_CORPUS."""
     from .mod01_phonetics import compute_phonetic_edit_distance, devanagari_to_ipa, ipa_to_devanagari
     from .mod02_rule_engine import run_fst_pipeline
 
-    entries = load_cognates()
+    entries = COGNATE_CORPUS
     total = len(entries)
     exact = 0
     total_cer = 0.0
@@ -385,11 +450,14 @@ def get_live_analytics() -> AnalyticsPayload:
         for rule_id, count in rule_counts.items()
     ]
 
+    metrics_data = load_training_metrics()
+    convergence = metrics_data.get("training_convergence", []) if metrics_data else []
+
     return AnalyticsPayload(
         metrics=[
-            AnalyticsMetric(label="CSV Cognates", value=total, unit="", description="Loaded from backend/data/cognates.csv"),
+            AnalyticsMetric(label="Dataset Cognates", value=total, unit="", description="Loaded from Neon PostgreSQL / cognates.csv"),
             AnalyticsMetric(label="FST Exact Match", value=exact_pct, unit="%", description=f"{exact}/{total} exact via R1–R5"),
-            AnalyticsMetric(label="Live FST CER", value=avg_cer, unit="%", description="Computed on CSV corpus"),
+            AnalyticsMetric(label="Live FST CER", value=avg_cer, unit="%", description="Computed on live corpus"),
             AnalyticsMetric(label="Live FST PED", value=avg_ped, unit="", description="24D articulatory edit distance"),
             AnalyticsMetric(label="Sound Laws", value=len(FORMAL_RULES), unit="", description="Executable FST rules (R1–R5)"),
             AnalyticsMetric(label="Strata Count", value=len(stratum_stats), unit="", description="Distinct lexical strata"),
@@ -397,5 +465,5 @@ def get_live_analytics() -> AnalyticsPayload:
         stagePerformance=stage_perf,
         errorDistribution=error_dist,
         ruleContribution=rule_contrib,
-        trainingConvergence=[],
+        trainingConvergence=convergence,
     )

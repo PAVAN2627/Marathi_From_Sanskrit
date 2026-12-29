@@ -1,0 +1,978 @@
+id,sanskrit,prakrit,apabhramsha,oldMarathi,modernMarathi,ipa,meaning,stratum,source,validation,rootId,stageStatus,prakritSource,apabhramshaSource,oldMarathiSource
+COG-08331,नीलमणि,नीलमणि,नीळमणि,नीळमणि,नीलम,/niːlam/,sapphire,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-नीलमणि,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07362,हडबड,हडअड,हडअड,हडअड,हड्बड,/ɦaɖbaɖ/,hurry,Tadbhava (regular change),CDIAL #13949,Attested,13949,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07363,हडबड,हडअड,हडअड,हडअड,हड्बड्णें,/ɦaɖbaɖɳeːm/,to hurry,Tadbhava (regular change),CDIAL #13949,Attested,13949,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07364,हडबड,हडअड,हडअड,हडअड,हड्बडाविणें,/ɦaɖbaɖaːʋiɳeːm/,confusion,Tadbhava (regular change),CDIAL #13949,Attested,13949,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07652,विज्ञान,विज्ञान,विज्ञान,विज्ञान,विज्ञान,/ʋidʒɲaːn/,science,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-विज्ञान,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05065,बक्क्,बक्कर,बक्क,बाक,बक्णें,/bakɳeːm/,to prattle,Tadbhava (regular change),CDIAL #9117,Attested,9117,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05066,बक्क्,बक्कर,बक्क,बाक,बक्बक,/bakbak/,prattling,Tadbhava (regular change),CDIAL #9117,Attested,9117,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07045,सारयति,सारेइ,सारअइ,सारअइ,सार्णें,/saːrɳeːm/,"to move aside, despatch, finish",Tadbhava (regular change),CDIAL #13358,Attested,13358,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03387,डमरु,डमरुअ,डमरु,डमरु,डौर,/ɖaʊr/,hourglass-tabor,Tadbhava (regular change),CDIAL #5531,Attested,5531,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03388,डमरु,डमरुअ,डमरु,डमरु,डव्रा,/ɖaʋraː/,hourglass-tabor,Tadbhava (regular change),CDIAL #5531,Attested,5531,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03389,डमरु,डमरुअ,डमरु,डमरु,डौरी,/ɖaʊriː/,itinerant musician,Tadbhava (regular change),CDIAL #5531,Attested,5531,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03390,डमरु,डमरुअ,डमरु,डमरु,डम्रु,/ɖamru/,small drum,Tadbhava (regular change),CDIAL #5531,Attested,5531,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07690,गायिका,गायिका,गायिका,गायिका,गायिका,/ɡaːjikaː/,singer,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-गायिका,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05275,भरण,भरण,भरण,भरण,भर्णें,/bʱarɳeːm/,piece of wood filled in between head of post and crosspiece,Tadbhava (regular change),CDIAL #9395,Attested,9395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05276,भरण,भरण,भरण,भरण,भर्णी,/bʱarɳiː/,filling materials,Tadbhava (regular change),CDIAL #9395,Attested,9395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00189,अन्धिका,अन्धिआ,अन्धिआ,अन्धिआ,अंधी,/and̪ʱiː/,duststorm,Tadbhava (complex clusters),CDIAL #390,Attested,390,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00838,उत्तपते,उत्तत्त,उत्तअए,ऊतअए,उतव्णें,/ut̪aʋɳeːm/,to boil (of water),Tadbhava (regular change),CDIAL #1761,Attested,1761,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00839,उत्तपते,उत्तत्त,उत्तअए,ऊतअए,उतत्णें,/ut̪at̪ɳeːm/,to boil over,Tadbhava (regular change),CDIAL #1761,Attested,1761,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00840,उत्तपते,उत्तत्त,उत्तअए,ऊतअए,उतविणें,/ut̪aʋiɳeːm/,"to stretch (taffeta, &amp;c.) over a heated pitcher and mark with lines, to draw wavy lines between the seams with a hot",Tadbhava (complex clusters),CDIAL #1761,Attested,1761,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02429,गोक्षुर,गोक्खुरय,गोक्खुर,गोखुर,गोख्रू,/ɡoːkʰruː/,T. lanuginosus and its fruit,Tadbhava (complex clusters),CDIAL #4261,Attested,4261,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05509,मषति,मसार,मषइ,मषइ,मसंद्णें,/masand̪ɳeːm/,"to knead and squeeze, crush together",Tadbhava (regular change),CDIAL #9919,Attested,9919,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05510,मषति,मसार,मषइ,मषइ,मसंदळ्णें,/masand̪aɭɳeːm/,"to knead and squeeze, crush together",Tadbhava (regular change),CDIAL #9919,Attested,9919,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08776,ईशान्य,ईशान्य,ईशान्य,ईशान्य,ईशान्य,/iːʃaːnj/,"the northeast, north-east",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-ईशान्य,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03775,थल्,थल,थळ,थळ,थल्थल,/t̪ʰalt̪ʰal/,flabbiness,Tadbhava (regular change),CDIAL #6093,Attested,6093,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03776,थल्,थल,थळ,थळ,थल्थल्णें,/t̪ʰalt̪ʰalɳeːm/,to shake flabbily,Tadbhava (regular change),CDIAL #6093,Attested,6093,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08128,भव्य,भव्य,भव्य,भव्य,भव्य,/bʱaʋj/,"grand, magnificent",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-भव्य,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07251,स्थान,थाण,स्थाण,स्थाण,ठाण,/ʈʰaːɳ/,"place, stable",Tadbhava (complex clusters),CDIAL #13753,Attested,13753,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07252,स्थान,थाण,स्थाण,स्थाण,ठाणें,/ʈʰaːɳeːm/,"place, police station",Tadbhava (complex clusters),CDIAL #13753,Attested,13753,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07253,स्थान,थाण,स्थाण,स्थाण,ठाण्माण,/ʈʰaːɳmaːɳ/,posture,Tadbhava (complex clusters),CDIAL #13753,Attested,13753,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07790,स्थान,स्थान,स्थान,स्थान,स्थान,/st̪ʰaːn/,"place, position, location",Tatsama (adapted),Wiktionary (Kaikki),Attested,13753,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01354,कच्च,कच्च,कच्च,काच,काचा,/kaːtʃaː/,"raw, unripe",Tadbhava (complex clusters),CDIAL #2613,Attested,2613,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01355,कच्च,कच्च,कच्च,काच,कच्चा,/katʃtʃaː/,"raw, unbaked",Tadbhava (regular change),CDIAL #2613,Attested,2613,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00984,उद्गाल,उद्गाल,उद्गाळ,उद्गाळ,उगाळा,/uɡaːɭaː/,a levigated mass,Tadbhava (complex clusters),CDIAL #1959,Attested,1959,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08152,दलित,दलित,दलित,दलित,दलित,/d̪alit̪/,Dalit (untouchable),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-दलित,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03156,झिङ्ग,झिङ्ग,झिङ्ग,झिङ्ग,झिंगा,/dʒʱiŋɡaː/,"shrimp, prawn",Tadbhava (complex clusters),CDIAL #5385,Attested,5385,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02734,चलति,चलै,चळइ,चळइ,चळ्णें,/tʃaɭɳeːm/,"to slip aside, err",Tadbhava (regular change),CDIAL #4715,Attested,4715,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08494,चलति,चलइ,चळइ,चळइ,चालणे,/tʃaːlaɳeː/,to walk,Tadbhava (regular change),Wiktionary (Kaikki),Attested,4715,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06735,सोट्ठ,सोट्ठ,सोट्ठ,सोट,सोट,/soːʈ/,long straight piece of wood,Tadbhava (complex clusters),CDIAL #12622,Attested,12622,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06736,सोट्ठ,सोट्ठ,सोट्ठ,सोट,सोटा,/soːʈaː/,staff,Tadbhava (complex clusters),CDIAL #12622,Attested,12622,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06737,सोट्ठ,सोट्ठ,सोट्ठ,सोट,सोंटा,/soːɳʈaː/,staff,Tadbhava (complex clusters),CDIAL #12622,Attested,12622,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07238,स्थरति,थरिअ,स्थरइ,स्थरइ,ठर्णें,/ʈʰarɳeːm/,to be settled,Tadbhava (complex clusters),CDIAL #13742,Attested,13742,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07239,स्थरति,थरिअ,स्थरइ,स्थरइ,थार्णें,/t̪ʰaːrɳeːm/,to stop,Tadbhava (complex clusters),CDIAL #13742,Attested,13742,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07240,स्थरति,थरिअ,स्थरइ,स्थरइ,थाराविणें,/t̪ʰaːraːʋiɳeːm/,is firm,Tadbhava (complex clusters),CDIAL #13742,Attested,13742,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08828,सृत्त,सृत्त,सृत्त,सृत,सटकणे,/saʈakaɳeː/,"to get away, slip away",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-सृत्त,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05969,रोप्य,रोप्य,रोप्य,रोप्य,रोप,/roːp/,"young plant, sapling",Tadbhava (complex clusters),CDIAL #10849,Attested,10849,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04735,पुत्रल,पुत्तली,पुत्रळ,पुत्रळ,पुत्ळा,/put̪ɭaː/,doll,Tadbhava (complex clusters),CDIAL #8269,Attested,8269,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04736,पुत्रल,पुत्तली,पुत्रळ,पुत्रळ,पुत्ळी,/put̪ɭiː/,doll,Tadbhava (complex clusters),CDIAL #8269,Attested,8269,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02925,छल,छल,छळ,छळ,सळ,/saɭ/,teasing,Tadbhava (regular change),CDIAL #5001,Attested,5001,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09549,छल,छल,छळ,छळ,छळ,/tʃʰaɭ/,"torment, harassment, ill-treatment",Tadbhava (regular change),Wiktionary (Kaikki),Attested,5001,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-06065,लल्लक्क,लल्लक्क,लळ्ळक्क,लळ्ळाक,लल्कारी,/lalkaːriː/,"challenge, defiance",Tadbhava (complex clusters),CDIAL #10973,Attested,10973,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06831,संख्याति,संखाइ,सङ्ख्याइ,सङ्ख्याइ,सांग्णें,/saːŋɡɳeːm/,"to declare, bid",Tadbhava (regular change),CDIAL #12842,Attested,12842,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06832,संख्याति,संखाइ,सङ्ख्याइ,सङ्ख्याइ,सांग,/saːŋɡ/,order,Tadbhava (complex clusters),CDIAL #12842,Attested,12842,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07315,स्फुटी,स्फुटी,स्फुटी,स्फुटी,फूट,/pʰuːʈ/,melon,Tadbhava (complex clusters),CDIAL #13844,Attested,13844,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02127,खदखद,खअखअ,खअखअ,खअखअ,खद्खद्णें,/kʰad̪kʰad̪ɳeːm/,bubbling noise,Tadbhava (regular change),CDIAL #3803,Attested,3803,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09498,विधुर,विधुर,विधुर,विधुर,विधुर,/ʋid̪ʱur/,widower,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-विधुर,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01647,कातर,कायर,काअर,काअर,काव्रा,/kaːʋraː/,"overcome by fright, surprise or rage",Tadbhava (regular change),CDIAL #3027,Attested,3027,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09307,कातर,काअर,काअर,काअर,कावरेबावरे,/kaːʋareːbaːʋareː/,scared,Tadbhava (regular change),Wiktionary (Kaikki),Attested,3027,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03598,तालु,तालु,ताळु,ताळु,ताळू,/t̪aːɭuː/,"palate, forepart of head",Tadbhava (regular change),CDIAL #5803,Attested,5803,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03599,तालु,तालु,ताळु,ताळु,टाळू,/ʈaːɭuː/,"palate, forepart of head",Tadbhava (regular change),CDIAL #5803,Attested,5803,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03600,तालु,तालु,ताळु,ताळु,टौंकी,/ʈaʊŋkiː/,forepart of skull,Tadbhava (regular change),CDIAL #5803,Attested,5803,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07665,संख्या,संख्या,संख्या,संख्या,संख्या,/saŋkʰjaː/,number,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-संख्या,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00210,अपवर्तयति,ओवत्तेइ,अअवत्तअइ,अअवातअइ,अवट्णें,/aʋaʈɳeːm/,to take off the produce from a field,Tadbhava (regular change),CDIAL #454,Attested,454,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00211,अपवर्तयति,ओवत्तेइ,अअवत्तअइ,अअवातअइ,ओटा,/oːʈaː/,skirt of dhotī held out to form lap,Tadbhava (complex clusters),CDIAL #454,Attested,454,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05458,मधु,मधु,मधु,मधु,मोह,/moːɦ/,"honeycomb, hive",Tadbhava (regular change),CDIAL #9784,Attested,9784,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05459,मधु,मधु,मधु,मधु,मोहो,/moːɦoː/,"honeycomb, hive",Tadbhava (regular change),CDIAL #9784,Attested,9784,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07727,मधु,मधु,मधु,मधु,मधु,/mad̪ʱu/,honey,Tatsama (adapted),Wiktionary (Kaikki),Attested,9784,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08582,मधु,मधु,मधु,मधु,मध,/mad̪ʱ/,honey,Tatsama (adapted),Wiktionary (Kaikki),Attested,9784,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06177,वंस्य,वम्स्य,वम्स्य,वम्स्य,वांसा,/ʋaːmsaː/,rafter,Tadbhava (complex clusters),CDIAL #11182,Attested,11182,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06178,वंस्य,वम्स्य,वम्स्य,वम्स्य,वासा,/ʋaːsaː/,rafter,Tadbhava (complex clusters),CDIAL #11182,Attested,11182,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00067,अङ्कन,अंकण,अङ्कण,अङ्कण,अंक्णें,/aŋkɳeːm/,sloping divisions of a flat earth roof for water to roll off,Tadbhava (regular change),CDIAL #102,Attested,102,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00068,अङ्कन,अंकण,अङ्कण,अङ्कण,अंक्णी,/aŋkɳiː/,ruler,Tadbhava (regular change),CDIAL #102,Attested,102,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02462,गोरस,गोरस,गोरस,गोरस,गोरस,/ɡoːras/,milk and its products,Tatsama (adapted),CDIAL #4312,Attested,4312,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09426,वैभव,वैभव,वैभव,वैभव,वैभव,/ʋaɪbʱaʋ/,"magnificence, grandeur, splendor",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वैभव,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05832,रक्षाधान,रक्खाधान,रक्खाधाण,राखाधाण,रसाणें,/rasaːɳeːm/,glowing embers,Tadbhava (complex clusters),CDIAL #10554,Attested,10554,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02735,चलन,चलण,चळण,चळण,चळण्वळण,/tʃaɭaɳʋaɭaɳ/,"n. movement, deportment",Tadbhava (regular change),CDIAL #4716,Attested,4716,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02740,चवति,चवै,चवइ,चवइ,चावळ्णें,/tʃaːʋaɭɳeːm/,to talk wildly; to talk,Tadbhava (regular change),CDIAL #4724,Attested,4724,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09065,स्फ्य,स्फ्य,स्फ्य,पाउडें,फावडे,/pʰaːʋaɖeː/,shovel,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-स्फ्य,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-03968,दोल,दोल,दोळ,दोळ,डोल,/ɖoːl/,bucket,Tadbhava (regular change),CDIAL #6583,Attested,6583,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01939,केसर,केसर,केसर,केसर,केंसर,/keːmsar/,"any compound flower, a straw, a hair",Tadbhava (regular change),CDIAL #3474,Attested,3474,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09194,केसर,केसर,केसर,केसर,केशर,/keːʃar/,saffron,Tadbhava (regular change),Wiktionary (Kaikki),Attested,3474,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08496,यान्त्रिक,यान्त्रिअ,यान्त्रिअ,यान्त्रिअ,यांत्रिक,/jaːnt̪rik/,mechanical,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-यान्त्रिक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05288,भल्लात,भल्लाय,भळ्ळाअ,भळ्ळाअ,भिलावा,/bʱilaːʋaː/,the nut (the tree Semecarpus anacardium),Tadbhava (complex clusters),CDIAL #9414,Attested,9414,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04016,द्वासप्तति,बहत्तरि,द्वासत्तइ,द्वासातइ,बाहत्तर,/baːɦat̪t̪ar/,seventy two,Tadbhava (complex clusters),CDIAL #6674,Attested,6674,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04017,द्वासप्तति,बहत्तरि,द्वासत्तइ,द्वासातइ,बहात्तर,/baɦaːt̪t̪ar/,seventy two,Tadbhava (complex clusters),CDIAL #6674,Attested,6674,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07881,रत्न,रत्न,रत्न,रत्न,रत्न,/rat̪n/,"gem, jewel, precious stone",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-रत्न,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02828,चुच्चू,चुच्चू,चुच्चू,चूचू,चुंच,/tʃuɲtʃ/,a medicinal plant,Tadbhava (complex clusters),CDIAL #4856,Attested,4856,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02829,चुच्चू,चुच्चू,चुच्चू,चूचू,चुंचू,/tʃuɲtʃuː/,a species of mulberry,Tadbhava (complex clusters),CDIAL #4856,Attested,4856,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04919,प्रसवति,पसवै,प्रसवइ,प्रसवइ,पसविणें,/pasaʋiɳeːm/,"to bear, to foal (of mares and asses).",Tadbhava (complex clusters),CDIAL #8828,Attested,8828,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04920,प्रसवति,पसवै,प्रसवइ,प्रसवइ,पसव्णें,/pasaʋɳeːm/,(corn) to shoot into ear,Tadbhava (regular change),CDIAL #8828,Attested,8828,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04921,प्रसवति,पसवै,प्रसवइ,प्रसवइ,पोसव्णें,/poːsaʋɳeːm/,(corn) to shoot into ear,Tadbhava (regular change),CDIAL #8828,Attested,8828,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04922,प्रसवति,पसवै,प्रसवइ,प्रसवइ,पोसेणें,/poːseːɳeːm/,(corn) to shoot into ear,Tadbhava (complex clusters),CDIAL #8828,Attested,8828,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02117,खणखणायते,खणखणै,खणखणाअए,खणखणाअए,खणाण्णें,/kʰaɳaːɳɳeːm/,to clank,Tadbhava (regular change),CDIAL #3791,Attested,3791,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02118,खणखणायते,खणखणै,खणखणाअए,खणखणाअए,खणाण,/kʰaɳaːɳ/,loud clanking,Tadbhava (regular change),CDIAL #3791,Attested,3791,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02119,खणखणायते,खणखणै,खणखणाअए,खणखणाअए,खण्खण,/kʰaɳkʰaɳ/,with a clang,Tadbhava (regular change),CDIAL #3791,Attested,3791,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02120,खणखणायते,खणखणै,खणखणाअए,खणखणाअए,खण्खण्णें,/kʰaɳkʰaɳɳeːm/,to clang,Tadbhava (regular change),CDIAL #3791,Attested,3791,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04512,पद्या,पज्जा,पज्जा,पाजा,पाज,/paːdʒ/,mountain pass,Tadbhava (complex clusters),CDIAL #7778,Attested,7778,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00030,अक्षोट,अक्खोड,अक्खोट,आखोट,अखोड,/akʰoːɖ/,the tree; its nut,Tadbhava (complex clusters),CDIAL #48,Attested,48,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00031,अक्षोट,अक्खोड,अक्खोट,आखोट,अक्रोट,/akroːʈ/,"walnut; an oil nut, Croton moluccanum or Aleurites triloba",Tadbhava (complex clusters),CDIAL #48,Attested,48,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00032,अक्षोट,अक्खोड,अक्खोट,आखोट,अक्रोड,/akroːɖ/,"walnut; an oil nut, Croton moluccanum or Aleurites triloba",Tadbhava (complex clusters),CDIAL #48,Attested,48,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03521,तन्द्र,तन्द्र,तन्द्र,तन्द्र,तांडा,/t̪aːɳɖaː/,"line (of cattle, ants, &amp;c.), troop, company",Tadbhava (complex clusters),CDIAL #5668,Attested,5668,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03522,तन्द्र,तन्द्र,तन्द्र,तन्द्र,तांडी,/t̪aːɳɖiː/,"line or string (of clothes, &amp;c.)",Tadbhava (complex clusters),CDIAL #5668,Attested,5668,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04742,पुष्य,पूस,पुष्य,पुष्य,फुस्कट,/pʰuskaʈ/,bits of chaff and grass,Tadbhava (regular change),CDIAL #8306,Attested,8306,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06524,वेष्टन,वेट्ठण,वेट्ठण,वेटण,वेठण,/ʋeːʈʰaɳ/,tierope,Tadbhava (complex clusters),CDIAL #12131,Attested,12131,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00750,ईर्ष्यालु,ईसालु,ईर्ष्याळु,ईर्ष्याळु,इसाळू,/isaːɭuː/,emulous,Tadbhava (complex clusters),CDIAL #1616,Attested,1616,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08647,कालेय,कालेअ,काळेअ,काळज,काळीज,/kaːɭiːdʒ/,the liver,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-कालेय,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02639,चट्ट्,चट्टेइ,चट्ट,चट्ट,चाट्णें,/tʃaːʈɳeːm/,to lick,Tadbhava (regular change),CDIAL #4573,Attested,4573,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05028,फलति,फालेइ,फळइ,फळइ,फाळ्णें,/pʰaːɭɳeːm/,to tear,Tadbhava (regular change),CDIAL #9058,Attested,9058,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09526,वैणिक,वैणिक,वैणिक,वैणिक,वैणिक,/ʋaɪɳik/,anything related to the Veena,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वैणिक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02183,खानि,खाणि,खाणि,खाणि,खाण,/kʰaːɳ/,"mine, source",Tadbhava (regular change),CDIAL #3873,Attested,3873,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02184,खानि,खाणि,खाणि,खाणि,खाणी,/kʰaːɳiː/,"mine, source",Tadbhava (regular change),CDIAL #3873,Attested,3873,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04948,प्राकारवाट,प्राआरवाट,प्राआरवाट,प्राआरवाट,पारव्डा,/paːraʋɖaː/,quarter of a village,Tadbhava (regular change),CDIAL #8915,Attested,8915,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02166,खसति,खसै,खसइ,खसइ,खस्णें,/kʰasɳeːm/,to sink down,Tadbhava (regular change),CDIAL #3856,Attested,3856,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04969,प्राहुण,पहुण,प्राहुण,पाहुणा,पाहुणा,/paːɦuɳaː/,guest,Tadbhava (complex clusters),CDIAL #8973; Wiktionary,Attested,8973,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-04970,प्राहुण,पहुण,प्राहुण,प्राहुण,पाहोणा,/paːɦoːɳaː/,guest,Tadbhava (complex clusters),CDIAL #8973,Attested,8973,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01843,कुल,कुल,कुळ,कुळ,कूळ,/kuːɭ/,"family, tribe",Tadbhava (regular change),CDIAL #3330,Attested,3330,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01844,कुल,कुल,कुळ,कुळ,कूळी,/kuːɭiː/,"family, tribe",Tadbhava (regular change),CDIAL #3330,Attested,3330,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09392,कुल,कुल,कुळ,कुळ,कुळ,/kuɭ/,"community, kinship, clan",Tadbhava (regular change),Wiktionary (Kaikki),Attested,3330,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-07401,हलेषा,हलेषा,हळेषा,हळेषा,हळीस,/ɦaɭiːs/,pole of a plough,Tadbhava (regular change),CDIAL #14014,Attested,14014,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07402,हलेषा,हलेषा,हळेषा,हळेषा,हळस,/ɦaɭas/,pole of a plough,Tadbhava (regular change),CDIAL #14014,Attested,14014,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05468,मन्थति,मंथै,मन्थइ,मन्थइ,मंथ्णें,/mant̪ʰɳeːm/,to churn,Tadbhava (regular change),CDIAL #9839,Attested,9839,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00170,अन्तर्,अंतो,अन्तर,अन्तर,आंत,/aːnt̪/,"inside, in",Tadbhava (complex clusters),CDIAL #356,Attested,356,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00171,अन्तर्,अंतो,अन्तर,अन्तर,आंतील,/aːnt̪iːl/,interior,Tadbhava (complex clusters),CDIAL #356,Attested,356,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00172,अन्तर्,अंतो,अन्तर,अन्तर,आंत्ला,/aːnt̪laː/,interior,Tadbhava (regular change),CDIAL #356,Attested,356,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09405,अन्तर,अन्तर,अन्तर,अन्तर,आत,/aːt̪/,"in, inside",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,356,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09049,वाचन,वाचन,वाचन,वाचन,वाचन,/ʋaːtʃan/,reading,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वाचन,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00549,आभिहारिक,आभिहारिअ,आभिहारिअ,आभिहारिअ,आहेरी,/aːɦeːriː/,"suitable to be given as a marriage present, of little value",Tadbhava (regular change),CDIAL #1231,Attested,1231,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00550,आभिहारिक,आभिहारिअ,आभिहारिअ,आभिहारिअ,अहेरी,/aɦeːriː/,"suitable to be given as a marriage present, of little value",Tadbhava (regular change),CDIAL #1231,Attested,1231,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00551,आभिहारिक,आभिहारिअ,आभिहारिअ,आभिहारिअ,आहिरी,/aːɦiriː/,"suitable to be given as a marriage present, of little value",Tadbhava (regular change),CDIAL #1231,Attested,1231,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00552,आभिहारिक,आभिहारिअ,आभिहारिअ,आभिहारिअ,अहिरी,/aɦiriː/,"suitable to be given as a marriage present, of little value",Tadbhava (regular change),CDIAL #1231,Attested,1231,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00977,उद्गलति,उद्गलइ,उद्गळइ,उद्गळइ,उगाळ्णें,/uɡaːɭɳeːm/,to rub to a powder,Tadbhava (regular change),CDIAL #1953,Attested,1953,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00910,उत्साल,उत्साल,उत्साळ,उत्साळ,उसळी,/usaɭiː/,"splashing, spurting up",Tadbhava (complex clusters),CDIAL #1846,Attested,1846,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00911,उत्साल,उत्साल,उत्साळ,उत्साळ,उसाळी,/usaːɭiː/,"splashing, spurting up",Tadbhava (complex clusters),CDIAL #1846,Attested,1846,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01051,उन्मद,उम्माय,उन्मअ,उन्मअ,उमा,/umaː/,"simple, unlearned",Tadbhava (complex clusters),CDIAL #2114,Attested,2114,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04374,निस्चरति,निस्चरइ,निस्चरइ,निस्चरइ,निचर्णें,/nitʃarɳeːm/,to ooze out,Tadbhava (regular change),CDIAL #7441,Attested,7441,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08700,मौखिक,मौखिक,मौखिक,मौखिक,मौखिक,/maʊkʰik/,"oral, spoken, vocal",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-मौखिक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02042,क्षम्यते,क्खम्यए,क्खम्यए,खम्यए,खम्णें,/kʰamɳeːm/,"to be borne patiently (a fault, injury, etc.)",Tadbhava (complex clusters),CDIAL #3660,Attested,3660,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00669,आलोर्तति,आलोत्तइ,आळोत्तइ,आळोतइ,अलोट्णें,/aloːʈɳeːm/,"to transact, do, be conversant with",Tadbhava (regular change),CDIAL #1407,Attested,1407,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04597,पष्टान,पट्ठान,पट्ठाण,पाटाण,पठाण,/paʈʰaːɳ/,Pathan,Tadbhava (complex clusters),CDIAL #8014,Attested,8014,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03892,दाह,दाह,दाह,दाह,दाह,/d̪aːɦ/,burning,Tatsama (adapted),CDIAL #6321,Attested,6321,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03893,दाह,दाह,दाह,दाह,दहा,/d̪aɦaː/,burning,Tadbhava (regular change),CDIAL #6321,Attested,6321,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03894,दाह,दाह,दाह,दाह,डाहा,/ɖaːɦaː/,envy,Tadbhava (regular change),CDIAL #6321,Attested,6321,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03895,दाह,दाह,दाह,दाह,डाह,/ɖaːɦ/,sensation of burning,Tadbhava (regular change),CDIAL #6321,Attested,6321,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03896,दाह,दाह,दाह,दाह,डाव,/ɖaːʋ/,mark made with a hot iron,Tadbhava (regular change),CDIAL #6321,Attested,6321,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03897,दाह,दाह,दाह,दाह,डाई,/ɖaːiː/,malice,Tadbhava (regular change),CDIAL #6321,Attested,6321,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03692,तृष्णक,तृष्णअ,तृष्णअ,तृष्णअ,तान्हा,/t̪aːnɦaː/,"sucking (of baby or young animal), suckling (of woman or animal)",Tadbhava (regular change),CDIAL #5940,Attested,5940,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02707,चम्प,चंपय,चम्प,चम्प,चंपय,/tʃampaj/,Bauhinia variegata,Tadbhava (complex clusters),CDIAL #4678,Attested,4678,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02708,चम्प,चंपय,चम्प,चम्प,चांप,/tʃaːmp/,name of various kinds of Michelia,Tadbhava (complex clusters),CDIAL #4678,Attested,4678,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02709,चम्प,चंपय,चम्प,चम्प,चम्पा,/tʃampaː/,Bauhinia variegata,Tadbhava (regular change),CDIAL #4678,Attested,4678,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02710,चम्प,चंपय,चम्प,चम्प,चांपुं,/tʃaːmpum/,Bauhinia variegata,Tadbhava (complex clusters),CDIAL #4678,Attested,4678,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02711,चम्प,चंपय,चम्प,चम्प,चांपा,/tʃaːmpaː/,the tree (Bauhinia variegata),Tadbhava (complex clusters),CDIAL #4678,Attested,4678,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02712,चम्प,चंपय,चम्प,चम्प,चांपें,/tʃaːmpeːm/,its flower (Bauhinia variegata),Tadbhava (complex clusters),CDIAL #4678,Attested,4678,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08996,चम्प,चंपय,चम्प,चांपा,चाफा,/tʃaːpʰaː/,"magnolia, champac (Magnolia champaca)",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4678,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-06278,वलय,वलय,वळअ,वळअ,वळें,/ʋaɭeːm/,ring,Tadbhava (regular change),CDIAL #11407,Attested,11407,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06279,वलय,वलय,वळअ,वळअ,वळई,/ʋaɭaiː/,"ring, enclosed space (for keeping chaff, cattle, &amp;c.)",Tadbhava (regular change),CDIAL #11407,Attested,11407,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00237,अभिहार,अभिहार,अभिहार,आहेर,आहेर,/aːɦeːr/,presents from friends and relatives to one in whose family there is a marriage,Tadbhava (regular change),CDIAL #534; Wiktionary,Attested,534,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-00238,अभिहार,अभिहार,अभिहार,अभिहार,अहेर,/aɦeːr/,presents from friends and relatives to one in whose family there is a marriage,Tadbhava (regular change),CDIAL #534,Attested,534,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00497,आणि,आणि,आणि,आणि,आणी,/aːɳiː/,"spike, point",Tadbhava (regular change),CDIAL #1110,Attested,1110,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00498,आणि,आणि,आणि,आणि,अणी,/aɳiː/,"spike, point",Tadbhava (regular change),CDIAL #1110,Attested,1110,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09429,स्थाप्य,स्थाप्य,स्थाप्य,थाटणे,थाटणे,/t̪ʰaːʈaɳeː/,"to place, arrange",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-स्थाप्य,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02786,चित्थ्,चित्थ,चित्थ,चीत,चिथ्णें,/tʃit̪ʰɳeːm/,to take offence,Tadbhava (regular change),CDIAL #4802,Attested,4802,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07640,शिक्षक,शिक्षक,शिक्षक,शिक्षक,शिक्षक,/ʃikʂak/,"teacher, educator",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-शिक्षक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04762,पृष्टपर्णी,पृट्ठअर्णी,पृट्ठअर्णी,पृटअर्णी,पिठ्वण,/piʈʰʋaɳ/,the plant Hedysarum lagopoides,Tadbhava (complex clusters),CDIAL #8369,Attested,8369,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09352,परिहार,परिहार,परिहार,परिहार,परिहार,/pariɦaːr/,"removal (of difficulties, troubles, accusations etc.)",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-परिहार,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09409,शूरण,सूरण,शूरण,शूरण,सुरण,/suraɳ/,elephant foot yam (Amorphophallus paeoniifolius),Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-शूरण,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04640,पारसिक,पारस,पारसिअ,पारसिअ,पार्सी,/paːrsiː/,a Parsee,Tadbhava (regular change),CDIAL #8108,Attested,8108,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09652,पारसिक,पारस,पारसिअ,पारसिअ,पारशी,/paːraʃiː/,Parsi,Tadbhava (regular change),Wiktionary (Kaikki),Attested,8108,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06739,सोध्य,सोज्झ,सोज्झ,सोझ,सोजी,/soːdʒiː/,dish of rice pure enough to be eaten,Tadbhava (complex clusters),CDIAL #12632,Attested,12632,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08161,परिवर्तन,परिवर्तन,परिवर्तन,परिवर्तन,परिवर्तन,/pariʋart̪an/,"change, transformation, or alteration (especially a significant or fundamental one).",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-परिवर्तन,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02634,चट,चडचड,चट,चट,चड्चड,/tʃaɖtʃaɖ/,with a slap,Tadbhava (regular change),CDIAL #4570,Attested,4570,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02635,चट,चडचड,चट,चट,चडक,/tʃaɖak/,slap,Tadbhava (regular change),CDIAL #4570,Attested,4570,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02636,चट,चडचड,चट,चट,चट,/tʃaʈ/,suddenly,Tatsama (adapted),CDIAL #4570,Attested,4570,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02637,चट,चडचड,चट,चट,चट्का,/tʃaʈkaː/,glow,Tadbhava (regular change),CDIAL #4570,Attested,4570,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01900,कूर्च,कुच्च,कूर्च,कूर्च,कुंचा,/kuɲtʃaː/,brush,Tadbhava (complex clusters),CDIAL #3408,Attested,3408,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01901,कूर्च,कुच्च,कूर्च,कूर्च,कुंची,/kuɲtʃiː/,brush,Tadbhava (complex clusters),CDIAL #3408,Attested,3408,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01902,कूर्च,कुच्च,कूर्च,कूर्च,कुंच्णें,/kuɲtʃɳeːm/,to brush,Tadbhava (regular change),CDIAL #3408,Attested,3408,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01903,कूर्च,कुच्च,कूर्च,कूर्च,कुंच्णी,/kuɲtʃɳiː/,weaver's brush,Tadbhava (regular change),CDIAL #3408,Attested,3408,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00533,आपतति,आवयंत,आअअइ,आअअइ,अवड्णें,/aʋaɖɳeːm/,to be pleasing,Tadbhava (regular change),CDIAL #1193,Attested,1193,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06008,लज्जा,लज्जा,लज्जा,लाजा,लाज,/laːdʒ/,"shame, modesty",Tadbhava (complex clusters),CDIAL #10910,Attested,10910,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09270,औद्योगिकीकरण,औद्योगिकीकरण,औद्योगिकीकरण,औद्योगिकीकरण,औद्योगिकीकरण,/aʊd̪joːɡikiːkaraɳ/,industrialization,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-औद्योगिकीकरण,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05335,भुट्ट,भुट्ट,भुट्ट,भुट्ट,भुंडा,/bʱuɳɖaː/,"hornless, bare",Tadbhava (complex clusters),CDIAL #9530,Attested,9530,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05336,भुट्ट,भुट्ट,भुट्ट,भुट्ट,भोंडा,/bʱoːɳɖaː/,decrepit,Tadbhava (complex clusters),CDIAL #9530,Attested,9530,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03023,जानन्त्,जाण,जाणन्त,जाणन्त,जाण,/dʒaːɳ/,knowing,Tadbhava (complex clusters),CDIAL #5191,Attested,5191,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07927,सौन्दर्य,सौन्दज्ज,सौन्दज्ज,सौंदरिए,सौंदर्य,/saʊnd̪arj/,beauty,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-सौन्दर्य,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-07799,उदय,उदय,उदय,उदयां,उदय,/ud̪aj/,"going up, rising",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-उदय,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-08712,उदय,उअअ,उअअ,उदयां,उद्या,/ud̪jaː/,tomorrow,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-उदय,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-03177,झूर,झूर,झूर,झूर,झूर,/dʒʱuːr/,small particles of rice (when husking),Tatsama (adapted),CDIAL #5408,Attested,5408,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06602,सल्मलि,संबलि,सळ्मळि,सळ्मळि,सांवर,/saːmʋar/,Bombax heptaphyllum,Tadbhava (complex clusters),CDIAL #12351,Attested,12351,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06603,सल्मलि,संबलि,सळ्मळि,सळ्मळि,सांव्री,/saːmʋriː/,Bombax heptaphyllum,Tadbhava (regular change),CDIAL #12351,Attested,12351,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06604,सल्मलि,संबलि,सळ्मळि,सळ्मळि,सेंव्री,/seːmʋriː/,the silk cotton tree Bombax heptaphyllum,Tadbhava (regular change),CDIAL #12351,Attested,12351,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04204,नभ्य,नभ्य,नभ्य,नभ्य,नाभा,/naːbʱaː/,nave,Tadbhava (complex clusters),CDIAL #6955e,Attested,6955e,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03384,डब्बर,डब्बर,डब्बर,डब्बर,डबुरा,/ɖaburaː/,hole dug for water,Tadbhava (complex clusters),CDIAL #5530,Attested,5530,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03385,डब्बर,डब्बर,डब्बर,डब्बर,डब्रा,/ɖabraː/,hole dug for water,Tadbhava (regular change),CDIAL #5530,Attested,5530,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03386,डब्बर,डब्बर,डब्बर,डब्बर,डव्रा,/ɖaʋraː/,hole dug for water,Tadbhava (regular change),CDIAL #5530,Attested,5530,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07874,संवेदना,संवेदना,संवेदना,संवेदना,संवेदना,/samʋeːd̪anaː/,sensation,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-संवेदना,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05082,बन्धन,बंधण,बन्धण,बन्धण,बांधण,/baːnd̪ʱaɳ/,dammed-up rice-field,Tadbhava (complex clusters),CDIAL #9140,Attested,9140,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05083,बन्धन,बंधण,बन्धण,बन्धण,बांध्णें,/baːnd̪ʱɳeːm/,dammed-up part of a stream,Tadbhava (complex clusters),CDIAL #9140,Attested,9140,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05084,बन्धन,बंधण,बन्धण,बन्धण,बांध्णी,/baːnd̪ʱɳiː/,"embankment, dam",Tadbhava (complex clusters),CDIAL #9140,Attested,9140,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06534,व्यस्यति,व्यस्यइ,व्यस्यइ,व्यस्यइ,वास्णें,/ʋaːsɳeːm/,"to open, expand (eyes, mouth, any slit)",Tadbhava (complex clusters),CDIAL #12181,Attested,12181,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00699,आसते,आसै,आसए,आसए,अस्णें,/asɳeːm/,"to wait, exist",Tadbhava (regular change),CDIAL #1480,Attested,1480,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00700,आसते,आसै,आसए,आसए,आह्णें,/aːɦɳeːm/,to be,Tadbhava (regular change),CDIAL #1480,Attested,1480,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04348,निर्मौल्य,णिम्मोल्ल,निम्मौळ्य,नीमौळ्य,निमोला,/nimoːlaː/,valueless,Tadbhava (complex clusters),CDIAL #7380,Attested,7380,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07418,हस्तकूट,हत्थऊट,हत्थऊट,हातऊट,हतोडा,/ɦat̪oːɖaː/,small hammer,Tadbhava (complex clusters),CDIAL #14028,Attested,14028,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07419,हस्तकूट,हत्थऊट,हत्थऊट,हातऊट,हतोडी,/ɦat̪oːɖiː/,small hammer,Tadbhava (complex clusters),CDIAL #14028,Attested,14028,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08822,हस्तकूट,हत्थऊट,हत्थऊट,हातवडा,हातोडा,/ɦaːt̪oːɖaː/,hammer,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,14028,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-05723,यक्ष,जक्ख,यक्ख,याख,जखीण,/dʒakʰiːɳ/,ghost of a woman who died in childbirth or drowned herself,Tadbhava (complex clusters),CDIAL #10395,Attested,10395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05724,यक्ष,जक्ख,यक्ख,याख,जंकीण,/dʒaŋkiːɳ/,ghost of a woman who died in childbirth or drowned herself,Tadbhava (complex clusters),CDIAL #10395,Attested,10395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05725,यक्ष,जक्ख,यक्ख,याख,जाखीण,/dʒaːkʰiːɳ/,old and ugly woman,Tadbhava (complex clusters),CDIAL #10395,Attested,10395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05726,यक्ष,जक्ख,यक्ख,याख,जांखीण,/dʒaːŋkʰiːɳ/,old and ugly woman,Tadbhava (complex clusters),CDIAL #10395,Attested,10395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05727,यक्ष,जक्ख,यक्ख,याख,जखाईजुखाई,/dʒakʰaːiːdʒukʰaːiː/,"two female fiends, minor deities and demons in general",Tadbhava (complex clusters),CDIAL #10395,Attested,10395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04923,प्रसाद,पसाय,प्रसाअ,प्रसाअ,पसाय,/pasaːj/,"favour, riches",Tadbhava (complex clusters),CDIAL #8831,Attested,8831,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07807,प्रसाद,प्रसाद,प्रसाद,प्रसाद,प्रसाद,/prasaːd̪/,prasada; food that is served as a religious offering to devotees,Tatsama (adapted),Wiktionary (Kaikki),Attested,8831,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-08312,आभार,आभार,आभार,आभार,आभार,/aːbʱaːr/,obligation,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-आभार,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06866,संध्यायति,संझायै,सन्ज्झाअइ,सन्झाअइ,सांजव्णें,/saːɲdʒaʋɳeːm/,to draw in towards evening,Tadbhava (regular change),CDIAL #12920,Attested,12920,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06867,संध्यायति,संझायै,सन्ज्झाअइ,सन्झाअइ,सांजाव्णें,/saːɲdʒaːʋɳeːm/,to draw in towards evening,Tadbhava (regular change),CDIAL #12920,Attested,12920,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04722,पुञ्ज,पुंज,पुञ्ज,पुञ्ज,पुंजा,/puɲdʒaː/,quantity of thread,Tadbhava (complex clusters),CDIAL #8251,Attested,8251,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04723,पुञ्ज,पुंज,पुञ्ज,पुञ्ज,पुंजी,/puɲdʒiː/,little heap,Tadbhava (complex clusters),CDIAL #8251,Attested,8251,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04724,पुञ्ज,पुंज,पुञ्ज,पुञ्ज,पुजाविणें,/pudʒaːʋiɳeːm/,to gather in a heap,Tadbhava (complex clusters),CDIAL #8251,Attested,8251,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04725,पुञ्ज,पुंज,पुञ्ज,पुञ्ज,पांजी,/paːɲdʒiː/,offering of food to a ghost,Tadbhava (complex clusters),CDIAL #8251,Attested,8251,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00594,आर,आर,आर,आर,आर्पार,/aːrpaːr/,through and through,Tadbhava (regular change),CDIAL #1295,Attested,1295,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03264,टाड,टाड,टाड,टाड,टाळी,/ʈaːɭiː/,open terrace,Tadbhava (regular change),CDIAL #5455,Attested,5455,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05515,मस्तु,मत्थु,मत्थु,मातु,मठा,/maʈʰaː/,thick milk,Tadbhava (complex clusters),CDIAL #9931,Attested,9931,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08703,परमार,परमार,परमार,परमार,पवार,/paʋaːr/,"a surname, Pawar",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-परमार,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06036,लड्डु,लड्डु,लड्डु,लड्डु,लाडू,/laːɖuː/,a sweetmeat of sweetened meal in a ball,Tadbhava (complex clusters),CDIAL #10926,Attested,10926,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05440,मत्कुण,मक्कुण,मत्कुण,मत्कुण,भिकूण,/bʱikuːɳ/,bug,Tadbhava (complex clusters),CDIAL #9747,Attested,9747,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07512,अवकड्ढति,ओकड्ढ,अवअड्ढइ,अवअड्ढइ,ओढ्णें,/oːɖʱɳeːm/,"to pull, drag",Tadbhava (regular change),CDIAL #14245,Attested,14245,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07513,अवकड्ढति,ओकड्ढ,अवअड्ढइ,अवअड्ढइ,ओढ,/oːɖʱ/,tension,Tadbhava (complex clusters),CDIAL #14245,Attested,14245,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04034,धग्ग्,धगधगै,धग्ग,धग्ग,धग्धग्णें,/d̪ʱaɡd̪ʱaɡɳeːm/,"to burn fiercely, to beat (of heart)",Tadbhava (regular change),CDIAL #6704,Attested,6704,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04035,धग्ग्,धगधगै,धग्ग,धग्ग,धक्धक्णें,/d̪ʱakd̪ʱakɳeːm/,to palpitate,Tadbhava (regular change),CDIAL #6704,Attested,6704,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03965,दोल,डोल,दोळ,दोळ,डोळा,/ɖoːɭaː/,eye,Tadbhava (regular change),CDIAL #6582,Attested,6582,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03966,दोल,डोल,दोळ,दोळ,डोळी,/ɖoːɭiː/,litter,Tadbhava (regular change),CDIAL #6582,Attested,6582,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03967,दोल,डोल,दोळ,दोळ,डोली,/ɖoːliː/,litter,Tadbhava (regular change),CDIAL #6582,Attested,6582,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09420,श्रद्धालु,श्रद्धालु,श्रद्धाळु,श्रद्धाळु,श्रद्धाळू,/ʃrad̪d̪ʱaːɭuː/,religious,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-श्रद्धालु,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-03042,जीरक,जीरय,जीरअ,जीरअ,जिरीं,/dʒiriːm/,cummin-seed,Tadbhava (regular change),CDIAL #5234,Attested,5234,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03043,जीरक,जीरय,जीरअ,जीरअ,जिरें,/dʒireːm/,cummin-seed,Tadbhava (regular change),CDIAL #5234,Attested,5234,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09515,जीरक,जीरय,जीरअ,जीरअ,जिरे,/dʒireː/,cumin seed,Tadbhava (regular change),Wiktionary (Kaikki),Attested,5234,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06117,लिद्द,लिद्द,लिद्द,लीद,लीद,/liːd̪/,dung of horses and elephants,Tadbhava (complex clusters),CDIAL #11057,Attested,11057,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04358,निर्वहति,णिव्वहै,निव्वहइ,नीवहइ,निभ्णें,/nibʱɳeːm/,"to be accomplished, get through, come well out of",Tadbhava (regular change),CDIAL #7397,Attested,7397,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04359,निर्वहति,णिव्वहै,निव्वहइ,नीवहइ,निभाविणें,/nibʱaːʋiɳeːm/,"to accomplish, bring safely through",Tadbhava (complex clusters),CDIAL #7397,Attested,7397,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01868,कुष्माण्ड,कुम्हंड,कुष्माण्ड,कुष्माण्ड,कोह्ळें,/koːɦɭeːm/,the fruit of Cucurbita pepo,Tadbhava (complex clusters),CDIAL #3374,Attested,3374,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01869,कुष्माण्ड,कुम्हंड,कुष्माण्ड,कुष्माण्ड,कोहोळें,/koːɦoːɭeːm/,the fruit of Cucurbita pepo,Tadbhava (complex clusters),CDIAL #3374,Attested,3374,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01870,कुष्माण्ड,कुम्हंड,कुष्माण्ड,कुष्माण्ड,कोहाळें,/koːɦaːɭeːm/,the fruit of Cucurbita pepo,Tadbhava (complex clusters),CDIAL #3374,Attested,3374,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01871,कुष्माण्ड,कुम्हंड,कुष्माण्ड,कुष्माण्ड,कोव्हाळा,/koːʋɦaːɭaː/,pumpion,Tadbhava (complex clusters),CDIAL #3374,Attested,3374,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01872,कुष्माण्ड,कुम्हंड,कुष्माण्ड,कुष्माण्ड,कोव्हाळें,/koːʋɦaːɭeːm/,pumpion,Tadbhava (complex clusters),CDIAL #3374,Attested,3374,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01873,कुष्माण्ड,कुम्हंड,कुष्माण्ड,कुष्माण्ड,कोव्हाळी,/koːʋɦaːɭiː/,the plant (the pumpkin-gourd Beninkasa cerifera),Tadbhava (complex clusters),CDIAL #3374,Attested,3374,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08379,माप,माप,माप,माप,माप,/maːp/,"measure, measurement, amount",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-माप,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01964,कोब्ब्,कोब्ब,कोब्ब,कोब्ब,कुबल्णें,/kubalɳeːm/,to beat,Tadbhava (regular change),CDIAL #3522,Attested,3522,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01965,कोब्ब्,कोब्ब,कोब्ब,कोब्ब,कोंब्णें,/koːmbɳeːm/,"to thump, thrust, force in, cram in",Tadbhava (regular change),CDIAL #3522,Attested,3522,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01966,कोब्ब्,कोब्ब,कोब्ब,कोब्ब,कोम्णें,/koːmɳeːm/,"to thump, thrust, force in, cram in",Tadbhava (regular change),CDIAL #3522,Attested,3522,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01185,उम्मड्,उम्मड,उम्मड,ऊमड,उमाडा,/umaːɖaː/,"overflow, gushing forth",Tadbhava (complex clusters),CDIAL #2344,Attested,2344,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03082,ज्वलति,जलै,ज्वळइ,ज्वळइ,जळ्णें,/dʒaɭɳeːm/,burns brightly,Tadbhava (regular change),CDIAL #5306,Attested,5306,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03083,ज्वलति,जलै,ज्वळइ,ज्वळइ,जळ्जळ्णें,/dʒaɭdʒaɭɳeːm/,burns brightly,Tadbhava (regular change),CDIAL #5306,Attested,5306,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08735,ज्वलति,जलइ,जलइ,जळणे,जळणे,/dʒaɭaɳeː/,"to burn, to be on fire",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,5306,OIA+MIA+AP+OM+NIA,Attested,Attested,Attested
+COG-08246,रक्षिका,रक्खिआ,रक्खिआ,राखिआ,राखी,/raːkʰiː/,a rakhi (thread tied to a brother's hand by his sister),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-रक्षिका,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03926,दुतीय,दुल,दुईअ,दुईअ,दुजा,/d̪udʒaː/,second,Tadbhava (regular change),CDIAL #6402,Attested,6402,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09238,कर्कश,कर्कश,कर्कश,कर्कश,कर्कश,/karkaʃ/,"harsh, grating (especially of a noise or sound)",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-कर्कश,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09674,निरागस,निरागस,निरागस,निरागस,निरागस,/niraːɡas/,"innocent; guileless, naive; simple and sincere in nature.",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-निरागस,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03272,टिक्क,टिक्क,टिक्क,टीक,टिक्ली,/ʈikliː/,cake,Tadbhava (regular change),CDIAL #5459,Attested,5459,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03517,तनोति,तणै,तणोइ,तणोइ,तण्णें,/t̪aɳɳeːm/,to draw tight,Tadbhava (regular change),CDIAL #5659,Attested,5659,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03518,तनोति,तणै,तणोइ,तणोइ,तान्णें,/t̪aːnɳeːm/,to stretch,Tadbhava (regular change),CDIAL #5659,Attested,5659,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05300,भाण्डागार,भंडागार,भाण्डाआर,भाण्डाआर,भांडार,/bʱaːɳɖaːr/,storehouse,Tadbhava (complex clusters),CDIAL #9442,Attested,9442,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09158,एकदा,एकदा,एकदा,एकदा,एकदा,/eːkad̪aː/,once,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-एकदा,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04811,पोष्य,पोसिअ,पोष्य,पोष्य,पोसा,/poːsaː/,"fostered, bred as one's own (of a child)",Tadbhava (complex clusters),CDIAL #8412,Attested,8412,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07480,हुं,हुं,हुं,हुं,हुं,/ɦum/,exclamation of assent,Tatsama (adapted),CDIAL #14132,Attested,14132,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07481,हुं,हुं,हुम,हुम,हुंऊं,/ɦumuːm/,exclamation of assent,Tadbhava (regular change),CDIAL #14132,Attested,14132,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05355,भृज्यते,भृज्यए,भृज्यए,भृज्यए,भाज्णें,/bʱaːdʒɳeːm/,"to catch in the fire, be burnt, be singed",Tadbhava (regular change),CDIAL #9585,Attested,9585,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02775,चिक्कण,चिक्कण,चिक्कण,चीकण,चिकण,/tʃikaɳ/,sticky,Tadbhava (complex clusters),CDIAL #4782,Attested,4782,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09047,चिक्कण,चिक्कण,चिक्कण,चीकण,चीक,/tʃiːk/,sap or gum of plants,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4782,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09070,चिक्कण,चिक्कण,चिक्कण,चीकण,चिकणे,/tʃikaɳeː/,"oily, shiny, smooth",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4782,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09546,चिक्कण,चिक्कण,चिक्कण,चीकण,चिकट,/tʃikaʈ/,sticky,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4782,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02576,घास,घास,घास,घास,घास,/ɡʱaːs/,"grass, hay, mouthful",Tatsama (adapted),CDIAL #4471; Wiktionary,Attested,4471,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-08294,स्वर्गीय,स्वर्गीय,स्वर्गीय,स्वर्गीय,स्वर्गीय,/sʋarɡiːj/,"deceased, late",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-स्वर्गीय,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02346,गातु,गाउ,गाउ,गाउ,गाऊ,/ɡaːuː/,cradle song,Tadbhava (regular change),CDIAL #4123,Attested,4123,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08670,अत्याचार,अत्याचार,अत्याचार,अत्याचार,अत्याचार,/at̪jaːtʃaːr/,"atrocity, torment, misdeed inflicted on someone",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अत्याचार,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03414,डाल,डाल,डाळ,डाळ,डाहळ,/ɖaːɦaɭ/,loppings of trees,Tadbhava (regular change),CDIAL #5546,Attested,5546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03415,डाल,डाल,डाळ,डाळ,डाह्ळा,/ɖaːɦɭaː/,leafy branch,Tadbhava (regular change),CDIAL #5546,Attested,5546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03416,डाल,डाल,डाळ,डाळ,डाह्ळी,/ɖaːɦɭiː/,twig,Tadbhava (regular change),CDIAL #5546,Attested,5546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03417,डाल,डाल,डाळ,डाळ,ढाळा,/ɖʱaːɭaː/,sprig,Tadbhava (regular change),CDIAL #5546,Attested,5546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03418,डाल,डाल,डाळ,डाळ,ढाळी,/ɖʱaːɭiː/,branch,Tadbhava (regular change),CDIAL #5546,Attested,5546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04399,निष्फल,णिप्फल,निष्फळ,निष्फळ,निफळ,/nipʰaɭ/,fruitless (esp. in figurative sense),Tadbhava (complex clusters),CDIAL #7522,Attested,7522,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07654,पृथ्वी,पृथ्वी,पृथ्वी,पृथ्वी,पृथ्वी,/pr̩t̪ʰʋiː/,Earth (the third planet from the Sun),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-पृथ्वी,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06451,विष्टि,विट्ठि,विट्ठि,वीटि,वेठ,/ʋeːʈʰ/,forced labour,Tadbhava (complex clusters),CDIAL #11989,Attested,11989,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07312,स्फार,फार,स्फार,फार,फार,/pʰaːr/,numerous; very,Tadbhava (complex clusters),CDIAL #13833; Wiktionary,Attested,13833,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-07868,अद्भुत,अद्भुत,अद्भुत,अद्भुत,अद्भुत,/ad̪bʱut̪/,"marvelous, wonderful, extraordinary",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अद्भुत,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01225,उष्ण,उण्ह,उष्ण,उष्ण,ऊन्ह,/uːnɦ/,hot; heat of sun,Tadbhava (regular change),CDIAL #2389,Attested,2389,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01226,उष्ण,उण्ह,उष्ण,उन्ह,ऊन,/uːn/,hot; heat of sun,Tadbhava (complex clusters),CDIAL #2389; Wiktionary,Attested,2389,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-01227,उष्ण,उण्ह,उष्ण,उष्ण,ऊन्हून्ह,/uːnɦuːnɦ/,burning hot,Tadbhava (regular change),CDIAL #2389,Attested,2389,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01228,उष्ण,उण्ह,उष्ण,उष्ण,उन्हन,/unɦan/,burning hot,Tadbhava (regular change),CDIAL #2389,Attested,2389,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08050,उष्ण,उष्ण,उष्ण,उष्ण,उष्ण,/uʂɳ/,"hot, warm",Tatsama (adapted),Wiktionary (Kaikki),Attested,2389,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04000,द्वात्रिंसत्,बत्तिस,बतीस,द्वात्रिम्सत,बत्तीस,/bat̪t̪iːs/,thirty two,Tadbhava (complex clusters),CDIAL #6657,Attested,6657,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-07426,हा,हा,हा,हा,हा,/ɦaː/,exclamation of sorrow or pain,Tatsama (adapted),CDIAL #14049,Attested,14049,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09544,कौटुम्बिक,कौटुम्बिअ,कौटुम्बिअ,कौटुम्बिअ,कौटुंबिक,/kaʊʈumbik/,familial,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-कौटुम्बिक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04918,प्रसरति,पसरै,प्रसरइ,प्रसरइ,पसर्णें,/pasarɳeːm/,to spread out,Tadbhava (regular change),CDIAL #8825,Attested,8825,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08640,प्रसरति,पसरइ,प्रसरइ,पसरणे,पसरणे,/pasaraɳeː/,"to spread out, scatter, disperse, dissipate",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,8825,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02036,क्षण,खण,क्खण,खण,सण,/saɳ/,"festival, holiday",Tadbhava (complex clusters),CDIAL #3642,Attested,3642,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02037,क्षण,खण,क्खण,खण,खण,/kʰaɳ/,"division between cross seats of a boat, apartment of a house, drawer",Tadbhava (complex clusters),CDIAL #3642,Attested,3642,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02038,क्षण,खण,क्खण,खण,सणी,/saɳiː/,a measure of land,Tadbhava (complex clusters),CDIAL #3642,Attested,3642,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08214,क्षण,क्षण,क्षण,क्षण,क्षण,/kʂaɳ/,"moment, instant (a short amount of time)",Tatsama (adapted),Wiktionary (Kaikki),Attested,3642,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05117,बाप्प,बप्प,बाप्प,बाप,बाप,/baːp/,father,Tadbhava (complex clusters),CDIAL #9209,Attested,9209,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05118,बाप्प,बप्प,बाप्प,बाप,बाबू,/baːbuː/,term of respect,Tadbhava (complex clusters),CDIAL #9209,Attested,9209,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05119,बाप्प,बप्प,बाप्प,बाप,बाब्डा,/baːbɖaː/,term of endearment to a child,Tadbhava (regular change),CDIAL #9209,Attested,9209,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05282,भर्जित,भज्जिअ,भर्जिअ,भर्जिक,भाजी,/bʱaːdʒiː/,vegetables,Tadbhava (complex clusters),CDIAL #9401; Wiktionary,Attested,9401,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-04406,निस्ताप,नित्थाअ,नित्थाअ,नीताअ,निताव,/nit̪aːʋ/,unassayed by fire,Tadbhava (complex clusters),CDIAL #7530,Attested,7530,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02441,गोदण्ड,गोअण्ड,गोअण्ड,गोअण्ड,गोवंड,/ɡoːʋaɳɖ/,"cow path (esp. over hill pasture), gathering spot of pasturing herds in the morning, cleft through a hill, lane in villa",Tadbhava (complex clusters),CDIAL #4283,Attested,4283,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02442,गोदण्ड,गोअण्ड,गोअण्ड,गोअण्ड,गोवंडी,/ɡoːʋaɳɖiː/,"cow path (esp. over hill pasture), gathering spot of pasturing herds in the morning, cleft through a hill, lane in villa",Tadbhava (complex clusters),CDIAL #4283,Attested,4283,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02443,गोदण्ड,गोअण्ड,गोअण्ड,गोअण्ड,गोंव्डी,/ɡoːmʋɖiː/,"cow path (esp. over hill pasture), gathering spot of pasturing herds in the morning, cleft through a hill, lane in villa",Tadbhava (regular change),CDIAL #4283,Attested,4283,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02444,गोदण्ड,गोअण्ड,गोअण्ड,गोअण्ड,गोंड,/ɡoːɳɖ/,"cow path (esp. over hill pasture), gathering spot of pasturing herds in the morning, cleft through a hill, lane in villa",Tadbhava (complex clusters),CDIAL #4283,Attested,4283,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02445,गोदण्ड,गोअण्ड,गोअण्ड,गोअण्ड,गोंडी,/ɡoːɳɖiː/,"cow path (esp. over hill pasture), gathering spot of pasturing herds in the morning, cleft through a hill, lane in villa",Tadbhava (complex clusters),CDIAL #4283,Attested,4283,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08813,अधिकृत,अधिकृत,अधिकृत,अधिकृत,अधिकृत,/ad̪ʱikr̩t̪/,official,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अधिकृत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02687,चतुस्ताल,चउत्थाल,चउत्थाळ,चऊताळ,चौताल,/tʃaʊt̪aːl/,a measure in music marked by 4 claps of the hands,Tadbhava (complex clusters),CDIAL #4650,Attested,4650,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09079,चतुस्ताल,चउत्थाल,चउत्थाळ,चौताळणे,चवताळणे,/tʃaʋat̪aːɭaɳeː/,"to be enraged, get wild",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4650,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-05474,मन्दुरा,मन्दुरा,मन्दुरा,मन्दुरा,मांद्री,/maːnd̪riː/,matting,Tadbhava (regular change),CDIAL #9854,Attested,9854,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00698,आस्वास,आसास,आस्वास,आस्वास,असासाउसासा,/asaːsaːusaːsaː/,panting,Tadbhava (complex clusters),CDIAL #1471,Attested,1471,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07067,सिद्ध,सिद्ध,सिद्ध,सीध,सिधा,/sid̪ʱaː/,undressed rice or corn and fuel to cook it,Tadbhava (complex clusters),CDIAL #13401,Attested,13401,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04975,प्रियङ्गु,पिअंगु,प्रिअङ्गु,प्रिअङ्गु,पिंग्वी,/piŋɡʋiː/,"heart-pea, Cardiospermum halicacabum",Tadbhava (complex clusters),CDIAL #8976,Attested,8976,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04976,प्रियङ्गु,पिअंगु,प्रिअङ्गु,प्रिअङ्गु,पिंगी,/piŋɡiː/,"heart-pea, Cardiospermum halicacabum",Tadbhava (complex clusters),CDIAL #8976,Attested,8976,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04977,प्रियङ्गु,पिअंगु,प्रिअङ्गु,प्रिअङ्गु,पीग्वें,/piːɡʋeːm/,its seed (heart-pea),Tadbhava (complex clusters),CDIAL #8976,Attested,8976,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04978,प्रियङ्गु,पिअंगु,प्रिअङ्गु,प्रिअङ्गु,पीगें,/piːɡeːm/,its seed (heart-pea),Tadbhava (complex clusters),CDIAL #8976,Attested,8976,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07026,सव्य,सव्व,सव्य,सव्य,सव,/saʋ/,the north,Tadbhava (complex clusters),CDIAL #13292,Attested,13292,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07755,रथ,रथ,रथ,रथ,रथ,/rat̪ʰ/,chariot,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-रथ,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06776,स्वस्रू,सस्सू,स्वस्रू,स्वस्रू,सासू,/saːsuː/,husband's or wife's mother,Tadbhava (complex clusters),CDIAL #12759,Attested,12759,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04327,निर्घार,निर्घार,निर्घार,निर्घार,निघळ,/niɡʱaɭ/,grist which adheres to pin of mill (and is afterwards let down to ground),Tadbhava (complex clusters),CDIAL #7317,Attested,7317,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09639,क्षति,क्खइ,क्खइ,खइ,क्षती,/kʂat̪iː/,"loss, damage, harm, injury, detriment.",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-क्षति,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05709,मैष्य,मैष्य,मैष्य,मैष्य,मेसी,/meːsiː/,sheep-faced,Tadbhava (complex clusters),CDIAL #10343,Attested,10343,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09063,कोठ,कोढ,कोठ,कोढ,कोड,/koːɖ/,"vitiligo, leucoderma",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-कोठ,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02943,छिट्,छिट,छिट,छिट,सिडक्णें,/siɖakɳeːm/,"sudden movement, flash, splash, scatter",Tadbhava (regular change),CDIAL #5035,Attested,5035,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02944,छिट्,छिट,छिट,छिट,सिटा,/siʈaː/,drop of spray,Tadbhava (regular change),CDIAL #5035,Attested,5035,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02945,छिट्,छिट,छिट,छिट,सीट,/siːʈ/,excrement of birds,Tadbhava (regular change),CDIAL #5035,Attested,5035,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02946,छिट्,छिट,छिट,छिट,सिंट,/siɳʈ/,drop of rain,Tadbhava (regular change),CDIAL #5035,Attested,5035,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00752,ईषादण्ड,ईषाअण्ड,ईषाअण्ड,ईषाअण्ड,ईसाड,/iːsaːɖ/,pole of a plough,Tadbhava (complex clusters),CDIAL #1621,Attested,1621,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01980,कोर,कोर,कोर,कोर,कोरा,/koːraː/,"new, just made, unused",Tadbhava (regular change),CDIAL #3526,Attested,3526,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05908,रिघति,रिहै,रिघइ,रिघइ,रिघ्णें,/riɡʱɳeːm/,to enter,Tadbhava (regular change),CDIAL #10733,Attested,10733,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09756,यदा,यआ,यआ,यआ,जेव्हा,/dʒeːʋɦaː/,when (relative),Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-यदा,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05303,भाद्रपद,भद्दवय,भाद्रअअ,भाद्रअअ,भाद्वा,/bʱaːd̪ʋaː/,the month,Tadbhava (regular change),CDIAL #9447,Attested,9447,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09340,भाद्रपद,भाद्रअअ,भाद्रअअ,भाद्रअअ,भादवा,/bʱaːd̪aʋaː/,"Bhadrapada, the sixth month of the Hindu lunar calendar",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,9447,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09330,वृत्त,वट्ट,वृत्त,वाटी,वाटी,/ʋaːʈiː/,"a small bowl or cup used for serving food, condiments, or liquids.",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-वृत्त,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09700,वृत्त,वट्ट,वृत्त,वटका,वाडगा,/ʋaːɖaɡaː/,a large bowl,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-वृत्त,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02643,चढति,चडै,चढइ,चढइ,चढ्णें,/tʃaɖʱɳeːm/,to climb,Tadbhava (regular change),CDIAL #4578,Attested,4578,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02644,चढति,चडै,चढइ,चढइ,चढविणें,/tʃaɖʱaʋiɳeːm/,to climb,Tadbhava (regular change),CDIAL #4578,Attested,4578,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07234,स्त्याय,त्थ्याअ,त्थ्याअ,त्याअ,थाया,/t̪ʰaːjaː/,"little pool (of milk, blood, spilt water, &amp;c.)",Tadbhava (complex clusters),CDIAL #13733,Attested,13733,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08839,कृत,कअल्लअ,कृअ,केलें,केले,/keːleː/,"perfective of करणे (karṇe, “to do”)",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-कृत,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09494,सुवासिनी,सुवासिनी,सुवासिनी,सोवासीनी,सुवासिनी,/suʋaːsiniː/,a woman whose husband is alive,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सुवासिनी,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-09242,विवरम्,विवर,विवर,विहीर,विहीर,/ʋiɦiːr/,a well,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-विवरम,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-06221,वनति,वणेइ,वणइ,वणइ,बन्णें,/banɳeːm/,"to suit, be made",Tadbhava (regular change),CDIAL #11260,Attested,11260,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06222,वनति,वणेइ,वणइ,वणइ,वर्णयति,/ʋarɳajat̪i/,"to suit, be made",Tadbhava (regular change),CDIAL #11260,Attested,11260,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08929,वनति,वनइ,वणइ,वणइ,बनणे,/banaɳeː/,to become,Tadbhava (regular change),Wiktionary (Kaikki),Attested,11260,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04748,पूगफल,पूअप्फली,पूअफळ,पूअफळ,पोफळ,/poːpʰaɭ/,the tree; the nut,Tadbhava (regular change),CDIAL #8314,Attested,8314,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05475,मन्यते,मण्णै,मणे,माणए,मान्णें,/maːnɳeːm/,"to respect, obey",Tadbhava (regular change),CDIAL #9857,Attested,9857,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-05476,मन्यते,मण्णै,मणे,माणए,मानविणें,/maːnaʋiɳeːm/,to persuade,Tadbhava (complex clusters),CDIAL #9857,Attested,9857,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-08932,मन्यते,मण्णइ,मण्णए,मानणे,मानणे,/maːnaɳeː/,"to honour, respect",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,9857,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-03726,त्रयोनवति,तेणवैं,त्रओणवइ,त्रओणवइ,तिर्याण्णव,/t̪irjaːɳɳaʋ/,ninety three,Tadbhava (complex clusters),CDIAL #6003,Attested,6003,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07679,अवकाश,अवकाश,अवकाश,अवकाश,अवकाश,/aʋakaːʃ/,time remaining (for something); space of time,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अवकाश,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01166,उप्त,उत्त,उत्त,ऊत,उतें,/ut̪eːm/,rice raised on unburned ground,Tadbhava (complex clusters),CDIAL #2329,Attested,2329,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06259,वर्तुल,वट्टुल,वत्तुळ,वातुळ,वाटोळा,/ʋaːʈoːɭaː/,round,Tadbhava (complex clusters),CDIAL #11365,Attested,11365,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09309,वर्तुल,वत्तुल,वत्तुळ,वातुळ,वर्तुळ,/ʋart̪uɭ/,circle (forms),Tatsama (adapted),Wiktionary (Kaikki),Attested,11365,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00311,अवघट्टति,ओहट्ट,अवघट्टइ,अवघट्टइ,ओहट्णें,/oːɦaʈɳeːm/,"to abate, ebb, flow down",Tadbhava (regular change),CDIAL #748,Attested,748,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00312,अवघट्टति,ओहट्ट,अवघट्टइ,अवघट्टइ,औठ्णें,/aʊʈʰɳeːm/,"to abate, ebb, flow down",Tadbhava (regular change),CDIAL #748,Attested,748,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00389,अवेला,अवेला,अवेळा,अवेळा,अवेळ,/aʋeːɭ/,lateness,Tadbhava (regular change),CDIAL #900,Attested,900,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08560,कदाचित्,कआचित,कआचित,कदाचीत,कदाचित,/kad̪aːtʃit̪/,"maybe, perhaps",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-कदाचित,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-05553,माद्यति,मज्जै,माज्जइ,माजइ,माज्णें,/maːdʒɳeːm/,"to be drunk, grow arrogant",Tadbhava (complex clusters),CDIAL #10032,Attested,10032,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08555,अपेक्षया,अएक्खआ,अएक्खआ,अएखआ,पेक्षा,/peːkʂaː/,"more than, than",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-अपेक्षया,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04285,निड्ढलति,निड्ढलइ,निड्ढळइ,निड्ढळइ,निढळ्णें,/niɖʱaɭɳeːm/,to fall down,Tadbhava (regular change),CDIAL #7186,Attested,7186,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00620,आर्त,अत्त,आत्त,आत,अट्णें,/aʈɳeːm/,to torment,Tadbhava (regular change),CDIAL #1337,Attested,1337,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03110,झडी,झडी,झडी,झडी,झड,/dʒʱaɖ/,long continued rain,Tadbhava (regular change),CDIAL #5329,Attested,5329,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03111,झडी,झडी,झडी,झडी,झडी,/dʒʱaɖiː/,long continued rain,Tatsama (adapted),CDIAL #5329,Attested,5329,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02146,खर्जूर,खज्जूर,खर्जूर,खर्जूर,खजुरी,/kʰadʒuriː/,the date-palm Phoenix sylvestris; its fruit,Tadbhava (complex clusters),CDIAL #3828,Attested,3828,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02147,खर्जूर,खज्जूर,खर्जूर,खर्जूर,खजूर,/kʰadʒuːr/,the date-palm Phoenix sylvestris; its fruit,Tadbhava (complex clusters),CDIAL #3828,Attested,3828,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03001,जयकार,जओक्कार,जअआर,जअआर,जोहार,/dʒoːɦaːr/,salutation to a superior,Tadbhava (regular change),CDIAL #5142,Attested,5142,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06706,सुष्कपत्त्र,सुष्कअत्त्र,सुष्कअत्त्र,सुष्कआत्र,सुख्वत,/sukʰʋat̪/,dried plaintain leaf or part of one,Tadbhava (complex clusters),CDIAL #12553,Attested,12553,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06707,सुष्कपत्त्र,सुष्कअत्त्र,सुष्कअत्त्र,सुष्कआत्र,सुक्वत,/sukʋat̪/,dried plaintain leaf or part of one,Tadbhava (complex clusters),CDIAL #12553,Attested,12553,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04898,प्रभङ्ग,प्रभङ्ग,प्रभङ्ग,प्रभङ्ग,पांग्णें,/paːŋɡɳeːm/,"to disperse, separate in various directions",Tadbhava (complex clusters),CDIAL #8703,Attested,8703,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09094,प्रभङ्ग,प्रभङ्ग,प्रभङ्ग,पांगणे,पांगणे,/paːŋɡaɳeː/,"to disperse, scatter",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,8703,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-06032,लड्,लड,लड,लड,लढ्णें,/laɖʱɳeːm/,fight,Tadbhava (regular change),CDIAL #10920,Attested,10920,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09480,कृते,कृए,कृए,कृए,करिता,/karit̪aː/,for,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-कृते,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04244,नाणक,णाणक,नाणअ,नाणअ,नाणें,/naːɳeːm/,a coin,Tadbhava (regular change),CDIAL #7050,Attested,7050,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08714,नाणक,णाणक,नाणअ,नाणें,नाणे,/naːɳeː/,coin,Tadbhava (regular change),Wiktionary (Kaikki),Attested,7050,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02646,चणपानीय,चणआनीअ,चणआणीअ,चणआणीअ,चण्वणी,/tʃaɳʋaɳiː/,chickpea gruel,Tadbhava (regular change),CDIAL #4582,Attested,4582,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05441,मत्कुण,मत्कुण,मत्कुण,मत्कुण,मुक्णा,/mukɳaː/,tuskless (of an elephant),Tadbhava (regular change),CDIAL #9748,Attested,9748,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07765,वात,वात,वात,वात,वात,/ʋaːt̪/,"wind, air",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वात,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09281,वात,वाअ,वाअ,वाअ,वातूळ,/ʋaːt̪uːɭ/,flatulent,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-वात,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03211,टङ्क,टंक,टङ्क,टङ्क,टांक,/ʈaːŋk/,a partic. weight,Tadbhava (complex clusters),CDIAL #5426,Attested,5426,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03212,टङ्क,टंक,टङ्क,टङ्क,टका,/ʈakaː/,two paisā coin,Tadbhava (complex clusters),CDIAL #5426,Attested,5426,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00791,उट्टुङ्गल,उट्टुङ्गल,उट्टुङ्गळ,उट्टुङ्गळ,उटंगळ,/uʈaŋɡaɭ/,mound; unevenly,Tadbhava (complex clusters),CDIAL #1691,Attested,1691,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06927,सखि,सहि,सखि,सखि,सय,/saj/,woman's female friend,Tadbhava (regular change),CDIAL #13074,Attested,13074,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06928,सखि,सहि,सखि,सखि,सई,/saiː/,woman's female friend,Tadbhava (regular change),CDIAL #13074,Attested,13074,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06929,सखि,सहि,सखि,सखि,सहेली,/saɦeːliː/,woman's female friend,Tadbhava (regular change),CDIAL #13074,Attested,13074,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03075,ज्यैष्ठ,जेट्ठ,ज्यैष्ठ,ज्यैष्ठ,जेठ्वड,/dʒeːʈʰʋaɖ/,the period of May-June,Tadbhava (complex clusters),CDIAL #5293,Attested,5293,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03076,ज्यैष्ठ,जेट्ठ,ज्यैष्ठ,ज्यैष्ठ,जेठोडी,/dʒeːʈʰoːɖiː/,the period of May-June,Tadbhava (complex clusters),CDIAL #5293,Attested,5293,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03289,टुल्ल,टुल्ल,टुळ्ळ,टुळ्ळ,टुल्लू,/ʈulluː/,"dwarfish, short and thickset; childish penis",Tadbhava (regular change),CDIAL #5470,Attested,5470,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07608,सुन्दर,सुन्दर,सुन्दर,सुन्दर,सुंदर,/sund̪ar/,"beautiful, good-looking, handsome, pretty",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सुन्दर,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03549,तर्प,तप्प,तप्प,ताप,टापर,/ʈaːpar/,muffler,Tadbhava (complex clusters),CDIAL #5725,Attested,5725,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05092,बम्ब,बम्ब,बम्ब,बम्ब,बंब,/bamb/,"vast, full",Tadbhava (complex clusters),CDIAL #9150,Attested,9150,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06751,स्येन,सेण,स्येण,स्येण,सेन,/seːn/,"falcon, hawk",Tadbhava (complex clusters),CDIAL #12674,Attested,12674,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06752,स्येन,सेण,स्येण,स्येण,सेनी,/seːniː/,"falcon, hawk",Tadbhava (complex clusters),CDIAL #12674,Attested,12674,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09162,पञ्चदश,पण्णरस,पञ्चअश,पञ्चअश,पंधरा,/pand̪ʱaraː/,fifteen,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-पञ्चदश,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07612,मनस्,मण,मण,मणस,मन,/man/,"mind, intellect",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-मनस,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-01073,उन्मृष्ट,उन्मृट्ठ,उन्मृट्ठ,उन्मृट,उमाठ,/umaːʈʰ/,elevated,Tadbhava (complex clusters),CDIAL #2134,Attested,2134,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07964,स्वर्ग,स्वर्ग,स्वर्ग,सर्ग,स्वर्ग,/sʋarɡ/,heaven; svarga,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-स्वर्ग,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-08144,राजकुमारी,राजकुमारी,राजकुमारी,राजकुमारी,राजकुमारी,/raːdʒakumaːriː/,a princess,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-राजकुमारी,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09410,अवलम्बनम्,अवलम्बन,अवळम्बण,अवळम्बण,अवलंबन,/aʋalamban/,"dependence, reliance",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अवलम्बनम,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05098,बल,बल,बळ,बळ,बळ,/baɭ/,"strength, ability",Tadbhava (regular change),CDIAL #9161,Attested,9161,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05099,बल,बल,बळ,बळ,बळें,/baɭeːm/,forcibly,Tadbhava (regular change),CDIAL #9161,Attested,9161,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07650,बल,बल,बल,बल,बल,/bal/,force,Tatsama (adapted),Wiktionary (Kaikki),Attested,9161,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00978,उद्गामयति,उद्गामअइ,उद्गामअइ,उद्गामअइ,उगविणें,/uɡaʋiɳeːm/,"to gather in monies due, disentangle",Tadbhava (complex clusters),CDIAL #1956,Attested,1956,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00979,उद्गामयति,उद्गामअइ,उद्गामअइ,उद्गामअइ,उगावा,/uɡaːʋaː/,monies gathered in,Tadbhava (complex clusters),CDIAL #1956,Attested,1956,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00980,उद्गामयति,उद्गामअइ,उद्गामअइ,उद्गामअइ,उगाणा,/uɡaːɳaː/,gathering in,Tadbhava (complex clusters),CDIAL #1956,Attested,1956,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00981,उद्गामयति,उद्गामअइ,उद्गामअइ,उद्गामअइ,उगाण्णें,/uɡaːɳɳeːm/,to gather in,Tadbhava (regular change),CDIAL #1956,Attested,1956,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08746,भरवश्य,भरवस्स,भरवश्य,भरवसा,भरवसा,/bʱaraʋasaː/,"trust, faith, confidence, reliance",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-भरवश्य,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-08853,श्रावण,श्रावण,श्रावण,श्रावण,श्रावण,/ʃraːʋaɳ/,Shraavana; the fifth month of the Hindu lunar calendar,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-श्रावण,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02378,गुञ्जा,गुंजा,गुञ्जा,गुञ्जा,गुंज,/ɡuɲdʒ/,Abrus precatorius (of which the berry was used as a weight),Tadbhava (complex clusters),CDIAL #4176,Attested,4176,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09315,गुञ्जा,गुञ्जा,गुञ्जा,गुञ्जा,गुंजडा,/ɡuɲdʒaɖaː/,a ball of wax studded with seeds of rosary pea,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4176,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05815,रक्त,रत्त,रत्त,रात,रात,/raːt̪/,bloodshot state of eyes,Tadbhava (complex clusters),CDIAL #10539,Attested,10539,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05816,रक्त,रत्त,रत्त,रात,राता,/raːt̪aː/,red,Tadbhava (complex clusters),CDIAL #10539,Attested,10539,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07827,रक्त,रक्त,रक्त,रक्त,रक्त,/rakt̪/,red (rare),Tatsama (adapted),Wiktionary (Kaikki),Attested,10539,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-09037,दशम,दसम,दशम,दसव,दहावे,/d̪aɦaːʋeː/,tenth,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-दशम,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09185,षट्चत्वारिंशत्,षट्चत्वारिम्शत,षट्चत्वारिम्शत,षट्चत्वारिम्शत,शेहेचाळीस,/ʃeːɦeːtʃaːɭiːs/,forty-six,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-षट्चत्वारिंशत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00571,आम्र,अंब,आम्र,आंबा,आंबा,/aːmbaː/,fruit and tree,Tadbhava (complex clusters),CDIAL #1268; Wiktionary,Attested,1268,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-00572,आम्र,अंब,आम्र,आम्र,अंबा,/ambaː/,fruit and tree,Tadbhava (complex clusters),CDIAL #1268,Attested,1268,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05878,रस,रस,रस,रस,रस,/ras/,juice,Tatsama (adapted),CDIAL #10650; Wiktionary,Attested,10650,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-05879,रस,रस,रस,रस,रसा,/rasaː/,sauce of pounded spices with water,Tadbhava (regular change),CDIAL #10650,Attested,10650,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02124,खण्डते,खंडै,खण्डए,खण्डए,खांड्णें,/kʰaːɳɖɳeːm/,"to break, pound",Tadbhava (regular change),CDIAL #3795,Attested,3795,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02125,खण्डते,खंडै,खण्डए,खण्डए,खण्ड्णें,/kʰaɳɖɳeːm/,"to break, pound",Tadbhava (regular change),CDIAL #3795,Attested,3795,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07787,प्रथम,प्रथम,प्रथम,प्रथम,प्रथम,/prat̪ʰam/,"first, prior, initial, chief, principal",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-प्रथम,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04614,पात्र,पत्त,पात्र,पात्र,परात,/paraːt̪/,circular edged metal dish,Tadbhava (complex clusters),CDIAL #8055,Attested,8055,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08360,विंशति,वीसइ,विम्शइ,विम्शइ,वीस,/ʋiːs/,twenty,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-विंशति,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06605,सल्य,सल्ल,सळ्य,सळ्य,साल,/saːl/,"splinter remaining in flesh, dead foetus in womb; piercing pain",Tadbhava (complex clusters),CDIAL #12352,Attested,12352,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04691,पिप्पलक,पिप्पल,पिप्पळअ,पीपळअ,पिंपिळा,/pimpiɭaː/,instrument for cutting plaintain leaves (sometimes fastened to a stick),Tadbhava (complex clusters),CDIAL #8206,Attested,8206,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05420,मठ,मढ,मठ,मठ,मढ,/maɖʱ/,"hut, cottage, esp. cell of an ascetic",Tadbhava (regular change),CDIAL #9727,Attested,9727,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05421,मठ,मढ,मठ,मठ,मढी,/maɖʱiː/,"hut, cottage, esp. cell of an ascetic",Tadbhava (regular change),CDIAL #9727,Attested,9727,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08574,एलीका,एलीआ,एळीआ,एळीआ,वेलची,/ʋeːlatʃiː/,cardamom,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-एलीका,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05497,मर्कट,मक्कड,मक्कल,माकट,मक्डी,/makɖiː/,female monkey,Tadbhava (regular change),CDIAL #9882,Attested,9882,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-02427,गेन्दुक,गेंदुअ,गेन्दुअ,गेन्दुअ,गेंद,/ɡeːnd̪/,"knob of silk, tufted or tuberous head of a flower",Tadbhava (complex clusters),CDIAL #4248,Attested,4248,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04269,निःक्षुरति,निह्क्खुरइ,निह्क्खुरइ,निह्खुरइ,निखर्णें,/nikʰarɳeːm/,to scrape off,Tadbhava (complex clusters),CDIAL #7102,Attested,7102,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02856,चूड,चूडा,चूड,चूड,चूड,/tʃuːɖ/,tuft of rice plants,Tatsama (adapted),CDIAL #4883,Attested,4883,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02857,चूड,चूडा,चूड,चूड,चुळेत,/tʃuɭeːt̪/,peg of a rowlock,Tadbhava (regular change),CDIAL #4883,Attested,4883,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02858,चूड,चूडा,चूड,चूड,चुळत,/tʃuɭat̪/,peg of a rowlock,Tadbhava (regular change),CDIAL #4883,Attested,4883,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05069,बण्ड,बण्ड,बण्ड,बण्ड,बांड,/baːɳɖ/,"shrunken or diminished from blight, stout and lusty (of person), coarse (of cloth), seditious; stalk of blasted corn; fi",Tadbhava (complex clusters),CDIAL #9124,Attested,9124,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07152,सृति,सृइ,सृइ,सृइ,सडक,/saɖak/,road,Tadbhava (regular change),CDIAL #13577,Attested,13577,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04712,पीतमृदिका,पीअमृइआ,पीअमृइआ,पीअमृइआ,पिव्डी,/piʋɖiː/,a yellow pigment,Tadbhava (regular change),CDIAL #8232,Attested,8232,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04713,पीतमृदिका,पीअमृइआ,पीअमृइआ,पीअमृइआ,पेव्डी,/peːʋɖiː/,a yellow pigment,Tadbhava (regular change),CDIAL #8232,Attested,8232,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02649,चतुःसर,चउह्सर,चउह्सर,चउह्सर,चौसार,/tʃaʊsaːr/,square,Tadbhava (regular change),CDIAL #4592,Attested,4592,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02650,चतुःसर,चउह्सर,चउह्सर,चउह्सर,चौसर्णें,/tʃaʊsarɳeːm/,to do for the fourth time,Tadbhava (regular change),CDIAL #4592,Attested,4592,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02651,चतुःसर,चउह्सर,चउह्सर,चउह्सर,चौसार्णें,/tʃaʊsaːrɳeːm/,to do for the fourth time,Tadbhava (regular change),CDIAL #4592,Attested,4592,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09150,राष्ट्रपति,राट्ठ्रअइ,राट्ठ्रअइ,राट्रअइ,राष्ट्रपती,/raːʂʈrapat̪iː/,the president of a country,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-राष्ट्रपति,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09375,सतत,सतत,सतत,सतत,सतत,/sat̪at̪/,"continual, perpetual, eternal",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सतत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00855,उत्ताप्य,उत्ताप्य,उत्ताप्य,ऊताप्य,उत्ताप,/ut̪t̪aːp/,an open or sunny place,Tadbhava (complex clusters),CDIAL #1789,Attested,1789,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00856,उत्ताप्य,उत्ताप्य,उत्ताप्य,ऊताप्य,उत्तप,/ut̪t̪ap/,an open or sunny place,Tadbhava (complex clusters),CDIAL #1789,Attested,1789,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00857,उत्ताप्य,उत्ताप्य,उत्ताप्य,ऊताप्य,उताप,/ut̪aːp/,"sunny, not shaded",Tadbhava (complex clusters),CDIAL #1789,Attested,1789,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00858,उत्ताप्य,उत्ताप्य,उत्ताप्य,ऊताप्य,उतप,/ut̪ap/,"sunny, not shaded",Tadbhava (complex clusters),CDIAL #1789,Attested,1789,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06317,वापी,वावी,वाई,वाई,बाव्डी,/baːʋɖiː/,well with steps,Tadbhava (regular change),CDIAL #11529,Attested,11529,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07967,सुरक्षा,सुरक्षा,सुरक्षा,सुरक्षा,सुरक्षा,/surakʂaː/,security,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सुरक्षा,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07389,हरिण,हरिण,हरिण,हरिण,हरण,/ɦaraɳ/,deer,Tadbhava (regular change),CDIAL #13982,Attested,13982,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07390,हरिण,हरिण,हरिण,हरिण,हर्णी,/ɦarɳiː/,deer,Tadbhava (regular change),CDIAL #13982,Attested,13982,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02329,गल,गल,गळ,गळा,गळा,/ɡaɭaː/,throat,Tadbhava (regular change),CDIAL #4070; Wiktionary,Attested,4070,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-00675,आवरति,आवरै,आवरइ,आवरइ,आवर्णें,/aːʋarɳeːm/,"to cover, restrain, gather together",Tadbhava (regular change),CDIAL #1414,Attested,1414,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01729,किल,किल,किळ,किळ,कीळ,/kiːɭ/,lustre (of gems),Tadbhava (regular change),CDIAL #3179,Attested,3179,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09333,कल्पक,कल्पक,कल्पक,कल्पक,कल्पक,/kalpak/,"ingenious, inventive, imaginative, contriving, devising",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-कल्पक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07040,सार,सार,सारु,सार,सार,/saːr/,"pith, sap, marrow, cream",Tatsama (adapted),CDIAL #13355,Attested,13355,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-07041,सार,सार,सारु,सार,सारा,/saːraː/,crust on curds gone bad,Tadbhava (regular change),CDIAL #13355,Attested,13355,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-08063,यान,यान,यान,यान,यान,/jaːn/,vehicle,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-यान,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01307,ओट्टा,ओट्टा,ओट्टा,ओट्टा,ओटी,/oːʈiː/,veranda or unwalled space in front of or behind central space,Tadbhava (complex clusters),CDIAL #2544,Attested,2544,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01308,ओट्टा,ओट्टा,ओट्टा,ओट्टा,ओटा,/oːʈaː/,"parapet along terrace, raised mass of earth or bricks",Tadbhava (complex clusters),CDIAL #2544,Attested,2544,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07997,निर्णय,निर्णय,निर्णय,निर्णय,निर्णय,/nirɳaj/,decision,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-निर्णय,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01867,कुष्ठिन्,कुट्ठि,कुष्ठिन,कुष्ठिन,कोडी,/koːɖiː/,leprous,Tadbhava (complex clusters),CDIAL #3373,Attested,3373,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06472,वीजन,वीजण,वीजण,वीजण,व्ज्झण्वारा,/ʋdʒdʒʱaɳʋaːraː/,air stirred by a fan,Tadbhava (regular change),CDIAL #12043,Attested,12043,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06473,वीजन,वीजण,वीजण,वीजण,विंझ्णा,/ʋiɲdʒʱɳaː/,fan,Tadbhava (regular change),CDIAL #12043,Attested,12043,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06474,वीजन,वीजण,वीजण,वीजण,विझ्णा,/ʋidʒʱɳaː/,fan,Tadbhava (regular change),CDIAL #12043,Attested,12043,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06475,वीजन,वीजण,वीजण,वीजण,विज्णा,/ʋidʒɳaː/,fan,Tadbhava (regular change),CDIAL #12043,Attested,12043,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04893,प्रथिल,पहिल,प्रथिळ,प्रथिळ,पहिला,/paɦilaː/,first,Tadbhava (complex clusters),CDIAL #8652,Attested,8652,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08255,प्रथिल,पहिल,प्रथिळ,प्रथिळ,पहिले,/paɦileː/,first,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,8652,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02574,घारयति,घारै,घारअइ,घारअइ,घाळ्णें,/ɡʱaːɭɳeːm/,"to lose, misplace, forget",Tadbhava (regular change),CDIAL #4469,Attested,4469,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02575,घारयति,घारै,घारअइ,घारअइ,घाळण,/ɡʱaːɭaɳ/,breach in dam,Tadbhava (regular change),CDIAL #4469,Attested,4469,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02645,चण,चण,चण,चण,चणा,/tʃaɳaː/,the chickpea Cicer arietenum,Tadbhava (regular change),CDIAL #4579,Attested,4579,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01832,कुम्भकारी,कुम्भआरी,कुम्भआरी,कुम्भआरी,कुंभार,/kumbʱaːr/,Vespa solitaria,Tadbhava (complex clusters),CDIAL #3312,Attested,3312,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01833,कुम्भकारी,कुम्भआरी,कुम्भआरी,कुम्भआरी,कुंभारी,/kumbʱaːriː/,Vespa solitaria,Tadbhava (complex clusters),CDIAL #3312,Attested,3312,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01834,कुम्भकारी,कुम्भआरी,कुम्भआरी,कुम्भआरी,कुंभारीण,/kumbʱaːriːɳ/,Vespa solitaria,Tadbhava (complex clusters),CDIAL #3312,Attested,3312,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01835,कुम्भकारी,कुम्भआरी,कुम्भआरी,कुम्भआरी,कुंभेरी,/kumbʱeːriː/,Vespa solitaria,Tadbhava (complex clusters),CDIAL #3312,Attested,3312,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05960,रेवड,रेवड,रेवड,रेवड,रेव्डी,/reːʋɖiː/,small cake covered with sesamum seeds,Tadbhava (regular change),CDIAL #10822,Attested,10822,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02682,चतुष्पञ्चासत्,चौण्ण,चउष्पञ्चासत,चउष्पञ्चासत,चौपन्न,/tʃaʊpann/,54,Tadbhava (complex clusters),CDIAL #4638,Attested,4638,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05089,बब्बूल,बब्बूल,बब्बूळ,बब्बूळ,बाभूळ,/baːbʱuːɭ/,Acacia arabica,Tadbhava (complex clusters),CDIAL #9148,Attested,9148,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05090,बब्बूल,बब्बूल,बब्बूळ,बब्बूळ,बाभळ,/baːbʱaɭ/,Acacia arabica,Tadbhava (complex clusters),CDIAL #9148,Attested,9148,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05091,बब्बूल,बब्बूल,बब्बूळ,बब्बूळ,बाभ्ळी,/baːbʱɭiː/,Acacia arabica,Tadbhava (regular change),CDIAL #9148,Attested,9148,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09370,निष्पत्ति,निष्पत्ति,निष्पत्ति,निष्पाति,निष्पत्ती,/niʂpat̪t̪iː/,"outcome, conclusion, accomplishment",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-निष्पत्ति,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04331,निर्झूर,णिज्झूर,निर्झूर,निर्झूर,निझूर,/nidʒʱuːr/,"poor, lean, meagre",Tadbhava (complex clusters),CDIAL #7330,Attested,7330,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05567,मायु,माउ,माउ,माउ,माजा,/maːdʒaː/,gall-nut,Tadbhava (regular change),CDIAL #10062,Attested,10062,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00734,इङ्गुद,इंगुदी,इङ्गुअ,इङ्गुअ,हिंगण,/ɦiŋɡaɳ/,the thorny tree Balanites aegyptiaca,Tadbhava (complex clusters),CDIAL #1554,Attested,1554,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06536,व्याक्षेप,वक्खेव,व्याक्खेअ,व्याखेअ,बखेऋआ,/bakʰeːr̩aː/,brawl,Tadbhava (complex clusters),CDIAL #12186,Attested,12186,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09365,क्लिष्ट,क्लिष्ट,क्लिष्ट,क्लिष्ट,क्लिष्ट,/kliʂʈ/,"difficult, abstruse, complicated",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-क्लिष्ट,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00956,उत्स्फार,उत्स्फार,उत्स्फार,उत्स्फार,उफर,/upʰar/,"annual crop (of a tree, vegetable or fruit)",Tadbhava (complex clusters),CDIAL #1913,Attested,1913,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00957,उत्स्फार,उत्स्फार,उत्स्फार,उत्स्फार,उफ्रा,/upʰraː/,"annual crop (of a tree, vegetable or fruit)",Tadbhava (complex clusters),CDIAL #1913,Attested,1913,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01984,कोलाहल,कोलाहल,कोळाहळ,कोळाहळ,कोल्हाळ,/koːlɦaːɭ/,"uproar, abuse",Tadbhava (regular change),CDIAL #3534,Attested,3534,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08035,कोलाहल,कोलाहल,कोलाहल,कोलाहल,कोलाहल,/koːlaːɦal/,"uproar, charivari, commotion, tumult",Tatsama (adapted),Wiktionary (Kaikki),Attested,3534,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00739,इदानीम्,इदाणिं,इआणी,इआणी,दाणिं,/d̪aːɳim/,now,Tadbhava (regular change),CDIAL #1567,Attested,1567,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06615,साकर,साअर,साअर,साअर,सारविणें,/saːraʋiɳeːm/,to smear with cowdung,Tadbhava (regular change),CDIAL #12372,Attested,12372,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02313,गरु,गरु,गरु,गरु,गरा,/ɡaraː/,lump of the pulp of jackfruit,Tadbhava (regular change),CDIAL #4040,Attested,4040,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07843,सुलभ,सुलभ,सुलभ,सुलभ,सुलभ,/sulabʱ/,easy,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सुलभ,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01476,कम्बल,कंबल,कम्बळ,कम्बळ,कांबळ,/kaːmbaɭ/,dewlap,Tadbhava (complex clusters),CDIAL #2772,Attested,2772,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06854,संदेह,संदेह,सन्देह,सन्देह,संधेवीं,/sand̪ʱeːʋiːm/,in doubt,Tadbhava (regular change),CDIAL #12905,Attested,12905,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06326,वारयते,वारेइ,वारअए,वारअए,वार्णें,/ʋaːrɳeːm/,"to ward off, prevent",Tadbhava (regular change),CDIAL #11554,Attested,11554,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08988,वारयते,वारेइ,वारअए,वारणे,वारणे,/ʋaːraɳeː/,"to pass away, die",Tadbhava (regular change),Wiktionary (Kaikki),Attested,11554,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09530,टालयति,टालदि,टाळअइ,टाळअइ,टाळणे,/ʈaːɭaɳeː/,"to avoid, elude",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-टालयति,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00223,अपूप,अपूव,अऊअ,अऊअ,पुवा,/puʋaː/,cake,Tadbhava (regular change),CDIAL #491,Attested,491,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04566,पलाल,पलाल,पळाळ,पळाळ,पराळ,/paraːɭ/,straw,Tadbhava (regular change),CDIAL #7958,Attested,7958,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08202,नियन्त्रण,निअन्त्रण,निअन्त्रण,निअन्त्रण,नियंत्रण,/nijant̪raɳ/,"control, regulation",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-नियन्त्रण,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02757,चारयति,चारअइ,चारअइ,चारअइ,चार्णें,/tʃaːrɳeːm/,to herd cattle,Tadbhava (regular change),CDIAL #4760,Attested,4760,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04753,पूर,पूर,पूर,पूर,पुरी,/puriː/,fried cake,Tadbhava (regular change),CDIAL #8331,Attested,8331,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04848,प्रणप्तृ,प्रणत्तृ,प्रणत्तृ,प्रणातृ,पण्तू,/paɳt̪uː/,great-grandson,Tadbhava (complex clusters),CDIAL #8523,Attested,8523,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04849,प्रणप्तृ,प्रणत्तृ,प्रणत्तृ,प्रणातृ,निपण्तू,/nipaɳt̪uː/,grandson's grandson,Tadbhava (complex clusters),CDIAL #8523,Attested,8523,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08040,महाभारत,महाभारत,महाभारत,महाभारत,महाभारत,/maɦaːbʱaːrat̪/,"Mahabharata, an ancient Sanskrit epic",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-महाभारत,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-07797,असुर,असुर,असुर,असुर,असुर,/asur/,"asura; a class of powerful deities or demigods in Hindu mythology, involved in constant conflict with the devas",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-असुर,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01743,कीदृक्,कीऋक,कीऋक,कीऋक,काय,/kaːj/,what?,Tadbhava (regular change),CDIAL #3196,Attested,3196,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04413,नीरस,णीरस,नीरस,नीरस,निरस,/niras/,of inferior quality,Tadbhava (regular change),CDIAL #7556,Attested,7556,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04414,नीरस,णीरस,नीरस,नीरस,नरस,/naras/,of inferior quality,Tadbhava (regular change),CDIAL #7556,Attested,7556,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04415,नीरस,णीरस,नीरस,नीरस,निर्सा,/nirsaː/,of inferior quality,Tadbhava (regular change),CDIAL #7556,Attested,7556,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07537,गृह,गृह,गृह,ग्रीह,गृह,/ɡr̩ɦ/,"house, dwelling, habitation",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-गृह,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-07084,सिरति,सिरइ,सिरइ,सिरइ,सिर्णें,/sirɳeːm/,"to enter, go in (usu. forcibly or smartly)",Tadbhava (regular change),CDIAL #13420,Attested,13420,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07085,सिरति,सिरइ,सिरइ,सिरइ,सिरविणें,/siraʋiɳeːm/,to insert,Tadbhava (regular change),CDIAL #13420,Attested,13420,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07086,सिरति,सिरइ,सिरइ,सिरइ,सिरक्णें,/sirakɳeːm/,to enter,Tadbhava (regular change),CDIAL #13420,Attested,13420,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07087,सिरति,सिरइ,सिरइ,सिरइ,सिर्कविणें,/sirkaʋiɳeːm/,"to thrust, pierce",Tadbhava (regular change),CDIAL #13420,Attested,13420,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02093,खच्च्,खच्च,खच्च,खाच,खच्णें,/kʰatʃɳeːm/,to sink down,Tadbhava (regular change),CDIAL #3764,Attested,3764,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06670,सीपाल,सेवाल,सीआळ,सीआळ,सेवाळ,/seːʋaːɭ/,"V. octandra, moss on ponds and rocks &amp;c.",Tadbhava (regular change),CDIAL #12493,Attested,12493,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06671,सीपाल,सेवाल,सीआळ,सीआळ,सेवळ,/seːʋaɭ/,"V. octandra, moss on ponds and rocks &amp;c.",Tadbhava (regular change),CDIAL #12493,Attested,12493,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09522,रामफल,रामफल,रामफळ,रामफळ,रामफळ,/raːmapʰaɭ/,bullock's heart (Annona reticulata),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-रामफल,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08716,चमत्कार,चमत्कार,चमत्कार,चमत्कार,चमत्कार,/tʃamat̪kaːr/,"miracle, wonder, marvel",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-चमत्कार,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07486,हुल्ल,हुल्ल,हुळ्ळ,हुळ्ळ,हुला,/ɦulaː/,silly,Tadbhava (complex clusters),CDIAL #14142,Attested,14142,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00678,आवर्तयति,आवत्तेइ,आवत्तअइ,आवातअइ,अट्णें,/aʈɳeːm/,"to thicken by boiling, fuse metals",Tadbhava (regular change),CDIAL #1420,Attested,1420,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06252,वर्णयति,वण्णेइ,वर्णअइ,वर्णअइ,वानिणें,/ʋaːniɳeːm/,to praise,Tadbhava (complex clusters),CDIAL #11342,Attested,11342,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06253,वर्णयति,वण्णेइ,वर्णअइ,वर्णअइ,वान्णें,/ʋaːnɳeːm/,to praise,Tadbhava (regular change),CDIAL #11342,Attested,11342,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06254,वर्णयति,वण्णेइ,वर्णअइ,वर्णअइ,वाण्णें,/ʋaːɳɳeːm/,to praise,Tadbhava (regular change),CDIAL #11342,Attested,11342,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09418,दुर्बोध,दुर्बोध,दुर्बोध,दुर्बोध,दुर्बोध,/d̪urboːd̪ʱ/,"abstruse, impalpable, unintelligible",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-दुर्बोध,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06525,वेष्टयति,वेट्ठिद,वेट्ठअइ,वेटअइ,वेठ्णें,/ʋeːʈʰɳeːm/,to tie,Tadbhava (complex clusters),CDIAL #12132,Attested,12132,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06526,वेष्टयति,वेट्ठिद,वेट्ठअइ,वेटअइ,वेढ्णें,/ʋeːɖʱɳeːm/,"to twist, surround",Tadbhava (complex clusters),CDIAL #12132,Attested,12132,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05385,भ्रातृ,भाआ,भ्राऋ,भाऊ,भाऊ,/bʱaːuː/,brother,Tadbhava (complex clusters),CDIAL #9661; Wiktionary,Attested,9661,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-05386,भ्रातृ,भाआ,भ्राऋ,भ्राऋ,भाई,/bʱaːiː/,brother,Tadbhava (complex clusters),CDIAL #9661,Attested,9661,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04246,नान्द,णंद,नान्द,नान्द,नांदी,/naːnd̪iː/,large open earthen waterpot,Tadbhava (complex clusters),CDIAL #7055,Attested,7055,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04247,नान्द,णंद,नान्द,नान्द,नांद,/naːnd̪/,large open earthen waterpot,Tadbhava (complex clusters),CDIAL #7055,Attested,7055,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06387,विद्युल्लता,विज्जुल्लया,विज्जुळ्ळआ,वीजुळ्ळआ,बिज्ली,/bidʒliː/,forked lightning,Tadbhava (complex clusters),CDIAL #11745,Attested,11745,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07030,सांप्रतम्,संपयं,साम्प्रअ,साम्प्रअ,सांपें,/saːmpeːm/,now,Tadbhava (complex clusters),CDIAL #13316,Attested,13316,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05226,बेडा,बेड,बेडा,बेडा,बेडा,/beːɖaː/,"boat, raft",Tatsama (adapted),CDIAL #9308,Attested,9308,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02148,खर्जूरक,खर्जूरअ,खर्जूरअ,खर्जूरअ,खजुरा,/kʰadʒuraː/,twisted (of thread),Tadbhava (complex clusters),CDIAL #3829,Attested,3829,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06218,वध्यते,वज्झए,वज्झए,वाझए,वज्णें,/ʋadʒɳeːm/,"to be felt (of cold), snap or crack lightly (of a rafter, stick, &amp;c.)",Tadbhava (regular change),CDIAL #11254,Attested,11254,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06219,वध्यते,वज्झए,वज्झए,वाझए,वाज्णें,/ʋaːdʒɳeːm/,"to be felt (of cold), snap or crack lightly (of a rafter, stick, &amp;c.)",Tadbhava (regular change),CDIAL #11254,Attested,11254,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01124,उपवसथ,पोसह,उअवसथ,उअवसथ,ओंव्सा,/oːmʋsaː/,self-imposed obligation to hold any religious ceremony (among women),Tadbhava (regular change),CDIAL #2242,Attested,2242,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01125,उपवसथ,पोसह,उअवसथ,उअवसथ,वसा,/ʋasaː/,self-imposed obligation to hold any religious ceremony (among women),Tadbhava (regular change),CDIAL #2242,Attested,2242,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03428,डेर,डेर,डेर,डेर,डेरा,/ɖeːraː/,"tent, shelter, temporary restingplace",Tadbhava (regular change),CDIAL #5564,Attested,5564,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04729,पुण्ड्र,पुंड,पुण्ड्र,पुण्ड्र,पुंडा,/puɳɖaː/,white (of cattle),Tadbhava (complex clusters),CDIAL #8259,Attested,8259,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04730,पुण्ड्र,पुंड,पुण्ड्र,पुण्ड्र,पुडा,/puɖaː/,a variety of sugarcane,Tadbhava (complex clusters),CDIAL #8259,Attested,8259,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04731,पुण्ड्र,पुंड,पुण्ड्र,पुण्ड्र,पुंडाऊस,/puɳɖaːuːs/,a variety of sugarcane,Tadbhava (complex clusters),CDIAL #8259,Attested,8259,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04732,पुण्ड्र,पुंड,पुण्ड्र,पुण्ड्र,पुंड्या,/puɳɖjaː/,a variety of sugarcane,Tadbhava (complex clusters),CDIAL #8259,Attested,8259,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04733,पुण्ड्र,पुंड,पुण्ड्र,पुण्ड्र,पोंडा,/poːɳɖaː/,white; a variety of sugarcane,Tadbhava (complex clusters),CDIAL #8259,Attested,8259,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05237,ब्राह्मण,बम्हण,ब्राह्मण,ब्राह्मण,बामण,/baːmaɳ/,a low Brahman,Tadbhava (complex clusters),CDIAL #9327,Attested,9327,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05238,ब्राह्मण,बम्हण,ब्राह्मण,ब्राह्मण,बांभुर्डा,/baːmbʱurɖaː/,term of reproach for a Brahman,Tadbhava (complex clusters),CDIAL #9327,Attested,9327,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05239,ब्राह्मण,बम्हण,ब्राह्मण,ब्राह्मण,बामुर्डा,/baːmurɖaː/,term of reproach for a Brahman,Tadbhava (complex clusters),CDIAL #9327,Attested,9327,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05240,ब्राह्मण,बम्हण,ब्राह्मण,ब्राह्मण,बाम्ह्णी,/baːmɦɳiː/,"one who has sacred knowledge, Brahman",Tadbhava (complex clusters),CDIAL #9327,Attested,9327,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05081,बन्धति,बंधै,बन्धइ,बन्धइ,बांध्णें,/baːnd̪ʱɳeːm/,"to bind, tie",Tadbhava (complex clusters),CDIAL #9139,Attested,9139,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02602,घूस्स,घूस्स,घूस्स,घूस,घुसा,/ɡʱusaː/,fist,Tadbhava (complex clusters),CDIAL #4498,Attested,4498,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02603,घूस्स,घूस्स,घूस्स,घूस,घुस्सा,/ɡʱussaː/,fist,Tadbhava (regular change),CDIAL #4498,Attested,4498,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08720,दंश,डंस,दम्श,दम्श,डास,/ɖaːs/,mosquito,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-दंश,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05687,मेढ्रसृङ्गी,मेढ्रसृङ्गी,मेढ्रसृङ्गी,मेढ्रसृङ्गी,मेढ्सिंगी,/meːɖʱsiŋɡiː/,"a milky and thorny plant with a fruit like a ram's horn (used medicinally for the eyes), Asclepias geminata (?)",Tadbhava (complex clusters),CDIAL #10309,Attested,10309,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06898,संवलति,संवलिअ,सम्वळइ,सम्वळइ,सावळ्णें,/saːʋaɭɳeːm/,to abate (of disease),Tadbhava (regular change),CDIAL #13016,Attested,13016,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05374,भ्रम,भम,भ्रम,भ्रम,भंवंड,/bʱamʋaɳɖ/,giddiness,Tadbhava (complex clusters),CDIAL #9646,Attested,9646,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08473,भगवत्,भअवत,भअवत,भअवत,भगवा,/bʱaɡaʋaː/,"orange-colored, saffron-coloured",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-भगवत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02691,चत्वारिंसत्,चत्तालीसं,चत्वारिम्सत,चत्वारिम्सत,चाळीस,/tʃaːɭiːs/,40,Tadbhava (complex clusters),CDIAL #4656,Attested,4656,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09640,क्षेत्रफल,क्खेत्रफल,क्खेत्रफळ,खेत्रफळ,क्षेत्रफळ,/kʂeːt̪rapʰaɭ/,"area; extent of a surface, especially when measured or measurable (used of land, buildings, rooms, plots, etc.).",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-क्षेत्रफल,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06261,वर्त्मपानीय,वत्त्मआनीअ,वत्त्मआणीअ,वात्मआणीअ,वातोणी,/ʋaːt̪oːɳiː/,urine,Tadbhava (complex clusters),CDIAL #11368,Attested,11368,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06149,लुल्ल,लुल्ल,लुळ्ळ,लुळ्ळ,लुला,/lulaː/,maimed,Tadbhava (complex clusters),CDIAL #11090,Attested,11090,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02458,गोरक्ष,गोरक्ख,गोरक्ख,गोराख,गोर्खी,/ɡoːrkʰiː/,cowherd,Tadbhava (complex clusters),CDIAL #4310,Attested,4310,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02459,गोरक्ष,गोरक्ख,गोरक्ख,गोराख,गुर्खी,/ɡurkʰiː/,cowherd,Tadbhava (complex clusters),CDIAL #4310,Attested,4310,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02460,गोरक्ष,गोरक्ख,गोरक्ख,गोराख,गुराखी,/ɡuraːkʰiː/,cowherd,Tadbhava (complex clusters),CDIAL #4310,Attested,4310,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02461,गोरक्ष,गोरक्ख,गोरक्ख,गोराख,गुराख्या,/ɡuraːkʰjaː/,cowherd,Tadbhava (complex clusters),CDIAL #4310,Attested,4310,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07183,स्कन्धपट्ट,स्कन्धअट्ट,स्कन्धअट्ट,स्कन्धअट्ट,खान्वटा,/kʰaːnʋaʈaː/,shoulder-joint,Tadbhava (complex clusters),CDIAL #13631,Attested,13631,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07568,मकर,मअर,मअर,मअर,मगर,/maɡar/,crocodile,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-मकर,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08277,मकर,मकर,मकर,मकर,मकर,/makar/,Capricornus,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-मकर,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00462,आखुटति,आहुडै,आखुटइ,आखुटइ,अहड्णी,/aɦaɖɳiː/,brazier's instrument for smoothing down dints in new-made vessels,Tadbhava (regular change),CDIAL #1036,Attested,1036,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00222,अपिच,अविअ,अइच,अइच,बी,/biː/,also,Tadbhava (regular change),CDIAL #486,Attested,486,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08819,साप्ताहिक,साप्ताहिक,साप्ताहिक,साप्ताहिक,साप्ताहिक,/saːpt̪aːɦik/,weekly,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-साप्ताहिक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03719,त्रयःपञ्चासत्,तेवण्णं,त्रअह्पञ्चासत,त्रअह्पञ्चासत,तिर्पन्न,/t̪irpann/,fifty three,Tadbhava (complex clusters),CDIAL #5995,Attested,5995,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01767,कुटी,कुडी,कुटी,कुटी,कुडी,/kuɖiː/,hut,Tadbhava (regular change),CDIAL #3232,Attested,3232,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02743,चाड्ड,चड्ड,चाड्ड,चाड्ड,चाडें,/tʃaːɖeːm/,saucer-shaped vessel forming part of a lampstand,Tadbhava (complex clusters),CDIAL #4739,Attested,4739,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02744,चाड्ड,चड्ड,चाड्ड,चाड्ड,चाढें,/tʃaːɖʱeːm/,saucer-shaped vessel forming part of a lampstand,Tadbhava (complex clusters),CDIAL #4739,Attested,4739,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01269,एकभक्त,एगभत्त,एअभत्त,एअभात,एक्वत,/eːkʋat̪/,a vow to eat only one meal a day,Tadbhava (regular change),CDIAL #2474,Attested,2474,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06872,संप्रसारयति,संपसारग,सम्प्रसारअइ,सम्प्रसारअइ,सांप्सार्णें,/saːmpsaːrɳeːm/,"to gather together regularly, arrange in order",Tadbhava (regular change),CDIAL #12950,Attested,12950,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02577,घिर्,घिर,घिर,घिर,घिंर्टी,/ɡʱimrʈiː/,a whirl,Tadbhava (regular change),CDIAL #4474,Attested,4474,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02578,घिर्,घिर,घिर,घिर,घेर्णें,/ɡʱeːrɳeːm/,to surround,Tadbhava (regular change),CDIAL #4474,Attested,4474,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02579,घिर्,घिर,घिर,घिर,घेर,/ɡʱeːr/,circumference,Tadbhava (regular change),CDIAL #4474,Attested,4474,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02580,घिर्,घिर,घिर,घिर,घेरा,/ɡʱeːraː/,circumference,Tadbhava (regular change),CDIAL #4474,Attested,4474,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02581,घिर्,घिर,घिर,घिर,घेरी,/ɡʱeːriː/,vertigo,Tadbhava (regular change),CDIAL #4474,Attested,4474,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09084,परिपतति,परिवडइ,परिअअइ,परिअअइ,परवडणे,/paraʋaɖaɳeː/,to afford,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-परिपतति,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07926,आत्महत्या,आत्महत्या,आत्महत्या,आत्महत्या,आत्महत्या,/aːt̪maɦat̪jaː/,suicide,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-आत्महत्या,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08107,निरर्थक,निरर्थक,निरर्थक,निरर्थक,निरर्थक,/nirart̪ʰak/,"pointless, meaningless, unprofitable,",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-निरर्थक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02491,ग्रह,गह,ग्रह,ग्रह,गही,/ɡaɦiː/,goldsmith's pincers,Tadbhava (complex clusters),CDIAL #4363,Attested,4363,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07558,ग्रह,ग्रह,ग्रह,ग्रह,ग्रह,/ɡraɦ/,planet,Tatsama (adapted),Wiktionary (Kaikki),Attested,4363,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05298,भाण्ड,भंड,भाण्ड,भाण्ड,भांड,/bʱaːɳɖ/,pot,Tadbhava (complex clusters),CDIAL #9440,Attested,9440,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05299,भाण्ड,भंड,भाण्ड,भाण्ड,भांडें,/bʱaːɳɖeːm/,pot,Tadbhava (complex clusters),CDIAL #9440,Attested,9440,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08497,भाण्ड,भंडअ,भाण्ड,भांडें,भांडे,/bʱaːɳɖeː/,an umbrella term for kitchen utensils.,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,9440,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-01603,कसेरु,कसेरु,कसेरु,कसेरु,कसेरु,/kaseːru/,the grasses Scirpus kysoor and Cyperus tuberosus,Tatsama (adapted),CDIAL #2966,Attested,2966,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01604,कसेरु,कसेरु,कसेरु,कसेरु,कसेड,/kaseːɖ/,the grasses Scirpus kysoor and Cyperus tuberosus,Tadbhava (regular change),CDIAL #2966,Attested,2966,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01605,कसेरु,कसेरु,कसेरु,कसेरु,कसेट,/kaseːʈ/,the grasses Scirpus kysoor and Cyperus tuberosus,Tadbhava (regular change),CDIAL #2966,Attested,2966,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01606,कसेरु,कसेरु,कसेरु,कसेरु,कसई,/kasaiː/,the grasses Scirpus kysoor and Cyperus tuberosus,Tadbhava (regular change),CDIAL #2966,Attested,2966,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08540,शुध्,शुध,शुध,शोधणे,शोधणे,/ʃoːd̪ʱaɳeː/,"to search, look for",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-शुध,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01134,उपस्रान्त,उअस्रान्त,उअस्रान्त,उअस्रान्त,उसंत्णें,/usant̪ɳeːm/,"to rest, pause",Tadbhava (complex clusters),CDIAL #2255,Attested,2255,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08259,उपदेश,उपदेश,उपदेश,उपदेश,उपदेश,/upad̪eːʃ/,"advice, counsel",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-उपदेश,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-07099,सीवन,सीवणा,सीवण,सीवण,सिवण,/siʋaɳ/,seam,Tadbhava (regular change),CDIAL #13443,Attested,13443,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09411,साहचर्य,साहचर्य,साहचर्य,साहचर्य,साहचर्य,/saːɦatʃarj/,"companionship, consociation",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-साहचर्य,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01244,ऋक्ष,अच्छ,ऋक्ख,ऋख,रीस,/riːs/,bear,Tadbhava (complex clusters),CDIAL #2445,Attested,2445,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01245,ऋक्ष,अच्छ,ऋक्ख,ऋख,रींस,/riːms/,bear,Tadbhava (complex clusters),CDIAL #2445,Attested,2445,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07111,सुघट,सुघट,सुघट,सुघट,सुघड,/suɡʱaɖ/,"clever, expert",Tadbhava (regular change),CDIAL #13460,Attested,13460,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07112,सुघट,सुघट,सुघट,सुघट,सुगड,/suɡaɖ/,"clever, expert",Tadbhava (regular change),CDIAL #13460,Attested,13460,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01817,कुब्ज,कुज्ज,कुब्ज,कुब्ज,कोंजा,/koːɲdʒaː/,dwarfish,Tadbhava (complex clusters),CDIAL #3300,Attested,3300,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01818,कुब्ज,कुज्ज,कुब्ज,कुब्ज,कोंझा,/koːɲdʒʱaː/,dwarfish,Tadbhava (complex clusters),CDIAL #3300,Attested,3300,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08897,कुब्ज,कुज्जअ,कुब्ज,खुज,खुजे,/kʰudʒeː/,"short, dwarf",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,3300,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-07876,सम्भव,संभव,सम्भव,संभव,संभव,/sambʱaʋ/,possible,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-सम्भव,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02893,चौड,चोलअ,चौड,चौड,चोळें,/tʃoːɭeːm/,tonsure of a child's head,Tadbhava (regular change),CDIAL #4936,Attested,4936,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02407,गुरगुर,गुरउर,गुरउर,गुरउर,गुर्गर्णें,/ɡurɡarɳeːm/,"to growl, snarl",Tadbhava (regular change),CDIAL #4207,Attested,4207,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02408,गुरगुर,गुरउर,गुरउर,गुरउर,गुरक्णें,/ɡurakɳeːm/,"to growl, snarl",Tadbhava (regular change),CDIAL #4207,Attested,4207,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04890,प्रत्यर,प्रच्चर,प्रच्चर,प्राचर,पाचर,/paːtʃar/,wedge to tighten a post &amp;c.,Tadbhava (complex clusters),CDIAL #8641,Attested,8641,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03595,तारयति,तारेइ,तारअइ,तारअइ,तार्णें,/t̪aːrɳeːm/,to take across,Tadbhava (regular change),CDIAL #5796,Attested,5796,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03230,टङ्ग्,टङ्ग,टङ्ग,टङ्ग,टांग्णें,/ʈaːŋɡɳeːm/,to hang up,Tadbhava (regular change),CDIAL #5436,Attested,5436,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07830,शिला,शिला,शिला,शिला,शिला,/ʃilaː/,"stone, especially a large, flat and hard stone",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-शिला,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04527,परिदधाति,परिहै,परिअधाइ,परिअधाइ,पेह्राव,/peːɦraːʋ/,clothes,Tadbhava (regular change),CDIAL #7835,Attested,7835,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03501,तग्ग्,तग्ग,तग्ग,तग्ग,तग्णें,/t̪aɡɳeːm/,"to last, endure",Tadbhava (regular change),CDIAL #5625,Attested,5625,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07544,ईश्वर,ईश्वर,ईश्वर,ईस्वर,ईश्वर,/iːʃʋar/,"Ishvara, God, the Almighty",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-ईश्वर,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-08740,क्षोदयति,क्खोअअइ,क्खोअअइ,खोअअइ,खोदणे,/kʰoːd̪aɳeː/,to dig,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-क्षोदयति,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08143,राजकन्या,राजकन्या,राजकन्या,राजकन्या,राजकन्या,/raːdʒakanjaː/,a female of royal blood,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-राजकन्या,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03814,दन्तपवन,दंतवण,दन्तअवण,दन्तअवण,दांत्वण,/d̪aːnt̪ʋaɳ/,tooth stick,Tadbhava (regular change),CDIAL #6157,Attested,6157,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07556,धन्यवाद,धन्यवाद,धन्यवाद,धन्यवाद,धन्यवाद,/d̪ʱanjaʋaːd̪/,"thanks, thank you",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-धन्यवाद,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02890,चोद्य,चोज्ज,चोज्ज,चोज,चोज,/tʃoːdʒ/,marvel,Tadbhava (complex clusters),CDIAL #4930,Attested,4930,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02033,क्वथन,कढन,क्वथण,क्वथण,कढण,/kaɖʱaɳ/,"decoction, broth of pulse or grain",Tadbhava (complex clusters),CDIAL #3636,Attested,3636,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09359,मङ्गलसूत्रम्,मङ्गलसूत्र,मङ्गळसूत्र,मङ्गळसूत्र,मंगळसूत्र,/maŋɡaɭasuːt̪r/,Mangalsutra — a traditional black-beaded necklace worn by a married woman as a symbol of marital status,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-मङ्गलसूत्रम,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01678,काल्य,कल्ल,काळ्य,काळ्य,काल,/kaːl/,yesterday,Tadbhava (complex clusters),CDIAL #3104,Attested,3104,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02721,चरु,चरु,चरु,चरु,चर्वी,/tʃarʋiː/,sort of bowl or pan,Tadbhava (regular change),CDIAL #4692,Attested,4692,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06775,स्वसुर,ससुर,स्वसुर,स्वसुर,सास्रा,/saːsraː/,father-in-law,Tadbhava (regular change),CDIAL #12753,Attested,12753,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05756,यवस,जवस,यवस,यवस,जवस,/dʒaʋas/,linseed plant; linseed,Tadbhava (regular change),CDIAL #10436,Attested,10436,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05757,यवस,जवस,यवस,यवस,जव्सी,/dʒaʋsiː/,the flax plant,Tadbhava (regular change),CDIAL #10436,Attested,10436,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04827,प्रखातिका,प्रखाइआ,प्रखाइआ,प्रखाइआ,पाई,/paːiː/,trench round a tent,Tadbhava (complex clusters),CDIAL #8462,Attested,8462,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05372,भोस,भोस,भोस,भोस,भोस्णें,/bʱoːsɳeːm/,to thrust into,Tadbhava (regular change),CDIAL #9635,Attested,9635,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05373,भोस,भोस,भोस,भोस,भोंस्कट,/bʱoːmskaʈ/,gap in wall or fence,Tadbhava (regular change),CDIAL #9635,Attested,9635,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05201,बुन्ध,बुंध,बुन्ध,बुन्ध,बुंध,/bund̪ʱ/,bottom of pot,Tadbhava (complex clusters),CDIAL #9280,Attested,9280,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05202,बुन्ध,बुंध,बुन्ध,बुन्ध,बुंद,/bund̪/,bottom or base of anything,Tadbhava (complex clusters),CDIAL #9280,Attested,9280,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05203,बुन्ध,बुंध,बुन्ध,बुन्ध,बूड,/buːɖ/,bottom,Tadbhava (complex clusters),CDIAL #9280,Attested,9280,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01992,कोष्ठ,कोट्ठ,कोष्ठ,कोष्ठ,कोठी,/koːʈʰiː/,"granary, factory",Tadbhava (complex clusters),CDIAL #3546,Attested,3546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01993,कोष्ठ,कोट्ठ,कोष्ठ,कोष्ठ,कोठ्डी,/koːʈʰɖiː/,room,Tadbhava (complex clusters),CDIAL #3546,Attested,3546,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07626,गणित,गणित,गणित,गणित,गणित,/ɡaɳit̪/,mathematics,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-गणित,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09595,विरूप,विरूप,विरूप,विरूप,विरूप,/ʋiruːp/,"deformed, disfigured, or physically misshapen.",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-विरूप,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07865,वासना,वासना,वासना,वासना,वासना,/ʋaːsanaː/,"lust, sexual desire",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वासना,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02003,क्रिया,किया,क्रिआ,क्रिआ,की,/kiː/,work,Tadbhava (complex clusters),CDIAL #3587,Attested,3587,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02004,क्रिया,किया,क्रिआ,क्रिआ,चाम्हार्की,/tʃaːmɦaːrkiː/,occupation of a tanner,Tadbhava (regular change),CDIAL #3587,Attested,3587,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02005,क्रिया,किया,क्रिआ,क्रिआ,नांगर्की,/naːŋɡarkiː/,ploughing,Tadbhava (regular change),CDIAL #3587,Attested,3587,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07671,क्रिया,क्रिया,क्रिया,क्रिया,क्रिया,/krijaː/,"action, activity, act",Tatsama (adapted),Wiktionary (Kaikki),Attested,3587,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08599,सकाल,सआल,सआळ,सकाळ,सकाळ,/sakaːɭ/,morning,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सकाल,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01232,उष्णालय,उष्णालअ,उष्णाळअ,उष्णाळअ,उन्हाळें,/unɦaːɭeːm/,spring of hot water,Tadbhava (regular change),CDIAL #2396,Attested,2396,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09605,अमावस्या,अमावस्या,अमावस्या,अमावस्या,अमावस्या,/amaːʋasjaː/,new moon,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अमावस्या,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05654,मूत्रयति,मुत्तै,मूत्रअइ,मूत्रअइ,मुत्णें,/mut̪ɳeːm/,urinates,Tadbhava (complex clusters),CDIAL #10238,Attested,10238,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08767,मूत्रयति,मुत्तइ,मूत्रअइ,मूत्रअइ,मुतणे,/mut̪aɳeː/,to urinate,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,10238,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07899,गर्भधारण,गर्भधारण,गर्भधारण,गर्भधारण,गर्भधारण,/ɡarbʱad̪ʱaːraɳ/,conceiving; becoming pregnant,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-गर्भधारण,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02488,ग्रन्थयति,गंथै,ग्रन्थअइ,ग्रन्थअइ,गांथ्णें,/ɡaːnt̪ʰɳeːm/,"to interweave, plait",Tadbhava (complex clusters),CDIAL #4353,Attested,4353,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02489,ग्रन्थयति,गंथै,ग्रन्थअइ,ग्रन्थअइ,गांठ्णें,/ɡaːɳʈʰɳeːm/,to tie,Tadbhava (complex clusters),CDIAL #4353,Attested,4353,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09002,ग्रन्थयति,गंथइ,ग्रन्थअइ,ग्रन्थअइ,गाठणे,/ɡaːʈʰaɳeː/,"to catch up with, reach",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,4353,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08713,परश्वः,परश्व,परश्व,परश्व,परवा,/paraʋaː/,day after tomorrow,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-परश्व,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02531,घण्ट,घण्ट,घण्ट,घण्ट,घांटी,/ɡʱaːɳʈiː/,"throat, adam's apple, larynx",Tadbhava (complex clusters),CDIAL #4420,Attested,4420,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03421,डीर,डीर,डीर,डीर,डीर,/ɖiːr/,new shoot,Tatsama (adapted),CDIAL #5555,Attested,5555,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02234,खोप्प,खोप्प,खोप्प,खोप,खोप्री,/kʰoːpriː/,skull,Tadbhava (regular change),CDIAL #3936,Attested,3936,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02235,खोप्प,खोप्प,खोप्प,खोप,खोब्रें,/kʰoːbreːm/,coconut kernel,Tadbhava (regular change),CDIAL #3936,Attested,3936,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03629,तुण्ड,तुंड,तुण्ड,तुण्ड,तुंड,/t̪uɳɖ/,"beak, trunk, snout; contemptuous term for mouth",Tadbhava (complex clusters),CDIAL #5853,Attested,5853,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03630,तुण्ड,तुंड,तुण्ड,तोंड,तोंड,/t̪oːɳɖ/,mouth,Tadbhava (complex clusters),CDIAL #5853; Wiktionary,Attested,5853,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-03631,तुण्ड,तुंड,तुण्ड,तुण्ड,तोटी,/t̪oːʈiː/,spout,Tadbhava (complex clusters),CDIAL #5853,Attested,5853,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03632,तुण्ड,तुंड,तुण्ड,तुण्ड,थोत्री,/t̪ʰoːt̪riː/,side of cheek,Tadbhava (regular change),CDIAL #5853,Attested,5853,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03633,तुण्ड,तुंड,तुण्ड,तुण्ड,थोद्री,/t̪ʰoːd̪riː/,side of cheek,Tadbhava (regular change),CDIAL #5853,Attested,5853,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01539,कर्तन,कत्तण,कत्तण,कातण,काट्णी,/kaːʈɳiː/,harvest,Tadbhava (regular change),CDIAL #2856,Attested,2856,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05334,भियन्तर,भित्तर,भिअन्तर,भिअन्तर,भितर,/bʱit̪ar/,inside,Tadbhava (complex clusters),CDIAL #9504,Attested,9504,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01078,उपतप्यते,उअअप्यए,उअअप्यए,उअअप्यए,ओप,/oːp/,"mild morning, winter sunshine",Tadbhava (complex clusters),CDIAL #2175,Attested,2175,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01079,उपतप्यते,उअअप्यए,उअअप्यए,उअअप्यए,ओप्ळी,/oːpɭiː/,"mild morning, winter sunshine",Tadbhava (regular change),CDIAL #2175,Attested,2175,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03136,झर्झर,झज्झर,झर्झर,झर्झर,झांज्री,/dʒʱaːɲdʒriː/,cymbals,Tadbhava (regular change),CDIAL #5348,Attested,5348,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09428,स्थाविर,थोर,स्थाविर,थोर,थोर,/t̪ʰoːr/,large,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-स्थाविर,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-05907,रिक्त,रित्त,रित्त,रीत,रिता,/rit̪aː/,empty,Tadbhava (complex clusters),CDIAL #10729,Attested,10729,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08636,रिक्त,रित्त,रित्त,रिकाम,रिकामे,/rikaːmeː/,"empty, void, vacant, hollow",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,10729,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-08666,रिक्त,रित्त,रित्त,रीत,रिते,/rit̪eː/,empty,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,10729,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-03337,ठुट्ठ,ठुंठ,ठुट्ठ,ठूट,ठूटा,/ʈʰuːʈaː/,reduced to a stump,Tadbhava (complex clusters),CDIAL #5506,Attested,5506,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03338,ठुट्ठ,ठुंठ,ठुट्ठ,ठूट,ठुंठण,/ʈʰuɳʈʰaɳ/,stump (of tree or limb),Tadbhava (complex clusters),CDIAL #5506,Attested,5506,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03339,ठुट्ठ,ठुंठ,ठुट्ठ,ठूट,ठोटा,/ʈʰoːʈaː/,reduced to a stump,Tadbhava (complex clusters),CDIAL #5506,Attested,5506,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03340,ठुट्ठ,ठुंठ,ठुट्ठ,ठूट,ठोंट,/ʈʰoːɳʈ/,trunk,Tadbhava (complex clusters),CDIAL #5506,Attested,5506,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03341,ठुट्ठ,ठुंठ,ठुट्ठ,ठूट,ठोंटा,/ʈʰoːɳʈaː/,"armless, legless, fingerless, reduced to a stump",Tadbhava (complex clusters),CDIAL #5506,Attested,5506,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08950,शाटी,साडी,शाटी,शाटी,साडी,/saːɖiː/,sari (traditional dress of women in the Indian Subcontinent),Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-शाटी,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09516,तमालपत्त्र,तमालअत्त्र,तमाळअत्त्र,तमाळआत्र,तमालपत्र,/t̪amaːlapat̪r/,Indian bay leaf,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-तमालपत्त्र,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08228,यः,जो,य,य,जो,/dʒoː/,the relative pronoun:,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-य,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02039,क्षत्र,क्खत्र,क्खत्र,खत्र,खातें,/kʰaːt̪eːm/,"administrative department, subject, account, account book",Tadbhava (complex clusters),CDIAL #3648,Attested,3648,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09035,क्षत्र,क्खत्र,क्खत्र,खातें,खाते,/kʰaːt̪eː/,department,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,3648,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-04851,प्रतिकूल,पडिऊल,प्रइऊळ,प्रइऊळ,पैल,/paɪl/,opposite,Tadbhava (complex clusters),CDIAL #8545,Attested,8545,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04852,प्रतिकूल,पडिऊल,प्रइऊळ,प्रइऊळ,पैला,/paɪlaː/,coming from the other bank,Tadbhava (complex clusters),CDIAL #8545,Attested,8545,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02523,घटीताड,घटीआड,घटीआड,घटीआड,घड्याळ,/ɡʱaɖjaːɭ/,metal plate on which the hours are struck,Tadbhava (regular change),CDIAL #4413,Attested,4413,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02524,घटीताड,घटीआड,घटीआड,घटीआड,घड्याळें,/ɡʱaɖjaːɭeːm/,metal plate on which the hours are struck,Tadbhava (regular change),CDIAL #4413,Attested,4413,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02525,घटीताड,घटीआड,घटीआड,घटीआड,घडाळ,/ɡʱaɖaːɭ/,metal plate on which the hours are struck,Tadbhava (regular change),CDIAL #4413,Attested,4413,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06685,सुण्डा,सुंडा,सुण्डा,सुण्डा,सोंड,/soːɳɖ/,elephant's trunk,Tadbhava (complex clusters),CDIAL #12516,Attested,12516,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02056,क्षीरक,क्खीरअ,क्खीरअ,खीरअ,खिरा,/kʰiraː/,"cucumber, name of a tree",Tadbhava (complex clusters),CDIAL #3697,Attested,3697,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03087,ज्वालयति,जालेइ,ज्वाळअइ,ज्वाळअइ,जाळ्णें,/dʒaːɭɳeːm/,"to burn, annoy",Tadbhava (regular change),CDIAL #5314,Attested,5314,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02360,गालन,गालण,गाळण,गाळण,गाळण,/ɡaːɭaɳ/,a quantity to be sifted or strained,Tadbhava (regular change),CDIAL #4143,Attested,4143,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02361,गालन,गालण,गाळण,गाळण,गाळ्णें,/ɡaːɭɳeːm/,sieve,Tadbhava (regular change),CDIAL #4143,Attested,4143,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02362,गालन,गालण,गाळण,गाळण,गाळ्णी,/ɡaːɭɳiː/,sifting,Tadbhava (regular change),CDIAL #4143,Attested,4143,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07904,नौ,णावा,नौ,नाव,नाव,/naːʋ/,boat,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-नौ,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-04658,पिङ्गल,पिंगल,पिङ्गळ,पिङ्गळ,पिंग्ळा,/piŋɡɭaː/,"tawny, yellowish",Tadbhava (regular change),CDIAL #8148,Attested,8148,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05021,फल,फल,फळ,फळ,फळें,/pʰaɭeːm/,spear-head,Tadbhava (regular change),CDIAL #9052,Attested,9052,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05291,भवति,भवै,भवइ,भवइ,होणें,/ɦoːɳeːm/,may be,Tadbhava (regular change),CDIAL #9416,Attested,9416,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08443,भवति,होइ,भवइ,होणे,होणे,/ɦoːɳeː/,to become,Tadbhava (regular change),Wiktionary (Kaikki),Attested,9416,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-08234,एकक,एकक,एकक,एकक,एकक,/eːkak/,unit (basic modular part),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-एकक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02387,गुण,गुण,गुण,गुण,गुण,/ɡuɳ/,bowstring,Tatsama (adapted),CDIAL #4190,Attested,4190,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08072,गुण,गुण,गुण,गुण,गुणसूत्र,/ɡuɳasuːt̪r/,chromosome,Tadbhava (regular change),Wiktionary (Kaikki),Attested,4190,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09171,अष्टाविंशति,अट्ठावीसइ,अट्ठाविम्शइ,आटाविम्शइ,अठ्ठावीस,/aʈʰʈʰaːʋiːs/,twenty-eight,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-अष्टाविंशति,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00988,उद्घरति,उद्घरइ,उद्घरइ,उद्घरइ,उघळ्णें,/uɡʱaɭɳeːm/,to clear the stale remains of a feed out of a handmill,Tadbhava (regular change),CDIAL #1970,Attested,1970,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04656,पिङ्ग,पिंग,पिङ्ग,पिङ्ग,पिंगा,/piŋɡaː/,"yellowish, tawny",Tadbhava (complex clusters),CDIAL #8147,Attested,8147,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04657,पिङ्ग,पिंग,पिङ्ग,पिङ्ग,पिंगट,/piŋɡaʈ/,"yellowish, tawny",Tadbhava (complex clusters),CDIAL #8147,Attested,8147,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07519,उत्स्फालयति,उप्फालेइ,उत्स्फाळअइ,उत्स्फाळअइ,उफाळ्णें,/upʰaːɭɳeːm/,to winnow,Tadbhava (complex clusters),CDIAL #14313,Attested,14313,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04950,प्राञ्जन,प्राञ्जन,प्राञ्जण,प्राञ्जण,पांजण,/paːɲdʒaɳ/,warp-paste,Tadbhava (complex clusters),CDIAL #8927,Attested,8927,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03730,त्रिंसत्,तीसं,त्रिम्सत,त्रिम्सत,तीस,/t̪iːs/,thirty,Tadbhava (complex clusters),CDIAL #6015,Attested,6015,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04633,पारक्य,परक्क,पारक्य,पारक्य,पर्का,/parkaː/,"other, foreign",Tadbhava (regular change),CDIAL #8102,Attested,8102,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04634,पारक्य,परक्क,पारक्य,पारक्य,पर्खा,/parkʰaː/,"other, foreign",Tadbhava (regular change),CDIAL #8102,Attested,8102,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04635,पारक्य,परक्क,पारक्य,पारक्य,पार्का,/paːrkaː/,"other, foreign",Tadbhava (regular change),CDIAL #8102,Attested,8102,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04636,पारक्य,परक्क,पारक्य,पारक्य,पार्खा,/paːrkʰaː/,"other, foreign",Tadbhava (regular change),CDIAL #8102,Attested,8102,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08810,पारक्य,पारक्क,पारक्य,पारखें,परके,/parakeː/,"foreign, strange, other, alien",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,8102,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-06940,सज्य,सज्ज,सज्य,सज्य,साज,/saːdʒ/,strung (of bow),Tadbhava (complex clusters),CDIAL #13095,Attested,13095,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05360,भेद,भेअ,भेअ,भेअ,भेक,/bʱeːk/,"slice, division",Tadbhava (regular change),CDIAL #9610,Attested,9610,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05361,भेद,भेअ,भेअ,भेअ,भेक्णें,/bʱeːkɳeːm/,"to split, slice",Tadbhava (regular change),CDIAL #9610,Attested,9610,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08357,भेद,भेद,भेद,भेद,भेद,/bʱeːd̪/,"differentiation, discrimination",Tatsama (adapted),Wiktionary (Kaikki),Attested,9610,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08368,मा,मेज्ज,मा,मेजणे,मोजणे,/moːdʒaɳeː/,to count,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-मा,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-05689,मेण्ढरूप,मेण्ढरूअ,मेण्ढरूअ,मेण्ढरूअ,मेंढ्रूं,/meːɳɖʱruːm/,sheep,Tadbhava (regular change),CDIAL #10311,Attested,10311,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03433,डोम्ब,डोंब,डोम्ब,डोम्ब,डोंब,/ɖoːmb/,a low caste of musicians,Tadbhava (complex clusters),CDIAL #5570,Attested,5570,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03434,डोम्ब,डोंब,डोम्ब,डोम्ब,डोम,/ɖoːm/,a low caste of musicians,Tadbhava (complex clusters),CDIAL #5570,Attested,5570,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07779,वेद,वेद,वेद,वेद,वेद,/ʋeːd̪/,"Vedas, the foundational texts of Hinduism",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वेद,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-06441,विस्रमते,विस्समै,वीसवै,विस्रमए,विसव्णें,/ʋisaʋɳeːm/,"to come to a halt, rest",Tadbhava (regular change),CDIAL #11949,Attested,11949,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-03836,दरयति,दरअइ,दरअइ,दरअइ,दराड्णें,/d̪araːɖɳeːm/,"to storm at, threaten",Tadbhava (regular change),CDIAL #6192,Attested,6192,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03837,दरयति,दरअइ,दरअइ,दरअइ,दर्दर्णें,/d̪ard̪arɳeːm/,to froth up,Tadbhava (regular change),CDIAL #6192,Attested,6192,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07878,सहोदर,सहोदर,सहोदर,सहोदर,सहोदर,/saɦoːd̪ar/,"co-uterine, from the same womb",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सहोदर,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08411,उत्तराधिकारी,उत्तराधिकारी,उत्तराधिकारी,उत्तराधिकारी,उत्तराधिकारी,/ut̪t̪araːd̪ʱikaːriː/,"heir, successor, inheritor",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-उत्तराधिकारी,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03541,तरलयति,तरलेइ,तरळअइ,तरळअइ,तरळ्णें,/t̪araɭɳeːm/,to wander wildly (of eyes),Tadbhava (regular change),CDIAL #5704,Attested,5704,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03542,तरलयति,तरलेइ,तरळअइ,तरळअइ,तराळ्णें,/t̪araːɭɳeːm/,to wander wildly (of eyes),Tadbhava (regular change),CDIAL #5704,Attested,5704,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06086,लाङ्गलिका,लाङ्गलिआ,लाङ्गळिआ,लाङ्गळिआ,नांगाळी,/naːŋɡaːɭiː/,a partic. creeper,Tadbhava (complex clusters),CDIAL #11007,Attested,11007,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09504,छेदन,छेदन,छेदन,छेदन,छेदन,/tʃʰeːd̪an/,"cutting, dividing, splitting",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-छेदन,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09565,संतति,सन्तइ,सन्तइ,संतत,संतत,/sant̪at̪/,continuous,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-संतति,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-07786,पार्वती,पार्वती,पार्वती,पार्वती,पार्वती,/paːrʋat̪iː/,Parvati,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-पार्वती,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02822,चीरयति,चीरअइ,चीरअइ,चीरअइ,चिर्णें,/tʃirɳeːm/,"to split, be split",Tadbhava (regular change),CDIAL #4844,Attested,4844,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06888,संमीयते,सम्मीअए,सम्मीअए,सामीअए,सामेणें,/saːmeːɳeːm/,to be contained,Tadbhava (regular change),CDIAL #12981,Attested,12981,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02026,क्लेसित,किलेसिय,क्ळेसिअ,क्ळेसिअ,किळ्सा,/kiɭsaː/,"weakly, sickly",Tadbhava (regular change),CDIAL #3629,Attested,3629,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02027,क्लेसित,किलेसिय,क्ळेसिअ,क्ळेसिअ,किळोसी,/kiɭoːsiː/,"weakly, sickly",Tadbhava (complex clusters),CDIAL #3629,Attested,3629,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08376,नेतृत्व,नेतृत्व,नेतृत्व,नेतृत्व,नेतृत्व,/neːt̪r̩t̪ʋ/,leadership,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-नेतृत्व,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06545,व्यालग्यति,व्यालग्यइ,व्याळग्यइ,व्याळग्यइ,वालग्णें,/ʋaːlaɡɳeːm/,to burn or catch under cooking or heating,Tadbhava (complex clusters),CDIAL #12213,Attested,12213,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01317,ओप्प्,ओप्प,ओप्प,ओप,ओप्णें,/oːpɳeːm/,to be bleached,Tadbhava (regular change),CDIAL #2556,Attested,2556,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01318,ओप्प्,ओप्प,ओप्प,ओप,ओपविणें,/oːpaʋiɳeːm/,to polish,Tadbhava (complex clusters),CDIAL #2556,Attested,2556,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01319,ओप्प्,ओप्प,ओप्प,ओप,ओप,/oːp/,polish,Tadbhava (complex clusters),CDIAL #2556,Attested,2556,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04191,नदी,णई,नई,नई,नही,/naɦiː/,small river,Tadbhava (regular change),CDIAL #6943,Attested,6943,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04192,नदी,णई,नई,नई,नई,/naiː/,small river,Tadbhava (regular change),CDIAL #6943,Attested,6943,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07623,नदी,नदी,नदी,नई,नदी,/nad̪iː/,river,Tatsama (adapted),Wiktionary (Kaikki),Attested,6943,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-03903,दिव,दिव,दिव,दिव,दी,/d̪iː/,a day,Tadbhava (regular change),CDIAL #6331,Attested,6331,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08149,महायान,महायान,महायान,महायान,महायान,/maɦaːjaːn/,Mahayana,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-महायान,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02960,छिल्ल,छिल्लिअ,छिळ्ळ,छिळ्ळ,सिलाण,/silaːɳ/,peelings,Tadbhava (complex clusters),CDIAL #5051,Attested,5051,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02961,छिल्ल,छिल्लिअ,छिळ्ळ,छिळ्ळ,सील,/siːl/,"breach in a river bank, place to make a dam",Tadbhava (complex clusters),CDIAL #5051,Attested,5051,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00476,आचमण,आयमण,आचमण,आचमण,आंच्वण,/aːɲtʃʋaɳ/,sipping water from the palm of the hand,Tadbhava (regular change),CDIAL #1065,Attested,1065,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00477,आचमण,आयमण,आचमण,आचमण,अंच्वण,/aɲtʃʋaɳ/,sipping water from the palm of the hand,Tadbhava (regular change),CDIAL #1065,Attested,1065,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08453,दोषी,दोषी,दोषी,दोषी,दोषी,/d̪oːʂiː/,"guilty, culpable, at fault",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-दोषी,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08433,वाचयति,वाचअइ,वाचअइ,वाचणे,वाचणे,/ʋaːtʃaɳeː/,to read,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-वाचयति,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02949,छित्र्,छित्र,छित्र,छित्र,सितड्णें,/sit̪aɖɳeːm/,"to fall in drops, sprinkle",Tadbhava (complex clusters),CDIAL #5040,Attested,5040,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00831,उत्क्षिप्त,उक्खित्त,उत्क्खित्त,उत्खीत,उंसीत,/umsiːt̪/,repercussion of particles during eating or drinking,Tadbhava (complex clusters),CDIAL #1750,Attested,1750,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08859,सम्पादन,सम्पाअन,सम्पाअण,सम्पाअण,संपादन,/sampaːd̪an/,edit,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सम्पादन,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07857,प्रमुख,प्रमुख,प्रमुख,प्रमुख,प्रमुख,/pramukʰ/,"chief, principal, main",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-प्रमुख,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09471,प्रत्यञ्च्,प्रच्चञ्च,प्रच्चञ्च,प्राचञ्च,प्रत्यंचा,/prat̪jaɲtʃaː/,bowstring,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-प्रत्यञ्च,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00879,उत्पाद,उत्पाअ,उत्पाअ,उत्पाअ,उपायींयेणें,/upaːjiːmjeːɳeːm/,"to stand on the hind legs, to rear",Tadbhava (complex clusters),CDIAL #1823,Attested,1823,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00880,उत्पाद,उत्पाअ,उत्पाअ,उत्पाअ,उपाव्णें,/upaːʋɳeːm/,"to stand on tiptoe, to rear",Tadbhava (regular change),CDIAL #1823,Attested,1823,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00881,उत्पाद,उत्पाअ,उत्पाअ,उत्पाअ,ओपाव्णें,/oːpaːʋɳeːm/,"to stand on tiptoe, to rear",Tadbhava (regular change),CDIAL #1823,Attested,1823,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-007,दन्त,दन्त,दंत,दांत,दात,/d̪aːt̪/,tooth,Tadbhava (regular change),CDIAL #6152 / Plan §3.2,Attested,6152,OIA+MIA+AP+OM+NIA,Attested,Attested,Attested
+COG-03812,दन्त,दंत,दन्त,दन्त,दांत,/d̪aːnt̪/,tooth,Tadbhava (complex clusters),CDIAL #6152,Attested,6152,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02197,खिस्,खिसै,खिस,खिस,खिस्णें,/kʰisɳeːm/,to move aside,Tadbhava (regular change),CDIAL #3888,Attested,3888,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09484,राजमाता,राजमाता,राजमाता,राजमाता,राजमाता,/raːdʒamaːt̪aː/,the title used to refer to a king's mother.,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-राजमाता,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01629,काक्क,काक्क,काक्क,काक,काका,/kaːkaː/,"father's brother, elderly cousin",Tadbhava (complex clusters),CDIAL #2998,Attested,2998,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01630,काक्क,काक्क,काक्क,काक,काकी,/kaːkiː/,his wife,Tadbhava (complex clusters),CDIAL #2998,Attested,2998,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07980,चिन्ता,चिन्ता,चिन्ता,चिन्ता,चिंता,/tʃint̪aː/,"concern, worry",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-चिन्ता,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07036,साधु,साहु,साधु,साधु,साव,/saːʋ/,banker,Tadbhava (regular change),CDIAL #13337,Attested,13337,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07037,साधु,साहु,साधु,साधु,साऊ,/saːuː/,banker,Tadbhava (regular change),CDIAL #13337,Attested,13337,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08022,साधु,साधु,साधु,साधु,साधू,/saːd̪ʱuː/,"monk, ascetic, sadhu",Tatsama (adapted),Wiktionary (Kaikki),Attested,13337,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05139,बिभेति,बिहेइ,बिभेइ,बिभेइ,बिहिणें,/biɦiɳeːm/,to fear,Tadbhava (regular change),CDIAL #9241,Attested,9241,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05140,बिभेति,बिहेइ,बिभेइ,बिभेइ,भिणें,/bʱiɳeːm/,to fear,Tadbhava (regular change),CDIAL #9241,Attested,9241,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05141,बिभेति,बिहेइ,बिभेइ,बिभेइ,भेणें,/bʱeːɳeːm/,to fear,Tadbhava (regular change),CDIAL #9241,Attested,9241,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05142,बिभेति,बिहेइ,बिभेइ,बिभेइ,भिवविणें,/bʱiʋaʋiɳeːm/,to fear,Tadbhava (regular change),CDIAL #9241,Attested,9241,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00647,आलम्ब,आलंब,आळम्ब,आळम्ब,अलंबीं,/alambiːm/,"in a place of unsure support, e.g. at the end of a branch",Tadbhava (complex clusters),CDIAL #1363,Attested,1363,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01962,कोद्रव,कोद्दव,कोद्रव,कोद्रव,कोद्रू,/koːd̪ruː/,the grain separated from the chaff,Tadbhava (regular change),CDIAL #3515,Attested,3515,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00688,आवाप,आवाव,आवाअ,आवाअ,आवा,/aːʋaː/,"handful of rice-plants for transplanting, brinjals or chillies regularly set out in a new bed",Tadbhava (regular change),CDIAL #1428,Attested,1428,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05811,योजयति,जोएइ,योजअइ,योजअइ,जोव्णें,/dʒoːʋɳeːm/,to swarm thickly,Tadbhava (regular change),CDIAL #10531,Attested,10531,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01335,कक्षपट्ट,कच्छट्टी,कक्खअट्ट,काखअट्ट,कसोटा,/kasoːʈaː/,tuck or end of dhoti,Tadbhava (complex clusters),CDIAL #2590,Attested,2590,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08480,मूत्राशय,मूत्राशय,मूत्राशय,मूत्राशय,मूत्राशय,/muːt̪raːʃaj/,urinary bladder,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-मूत्राशय,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05941,रुष्यति,रूसै,रुष्यइ,रुष्यइ,रुस्णें,/rusɳeːm/,to be offended,Tadbhava (regular change),CDIAL #10794,Attested,10794,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08812,रुष्यति,रूसइ,रुष्यइ,रुसणे,रुसणे,/rusaɳeː/,"to sulk, be displeased, offended",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,10794,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-06075,लहरि,लहरी,लहरि,लहरि,लहर,/laɦar/,"wave, caprice",Tadbhava (regular change),CDIAL #10999,Attested,10999,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06436,विस्यापयति,विस्याअअइ,विस्याअअइ,विस्याअअइ,विसाविणें,/ʋisaːʋiɳeːm/,to reduce the temperature of hot water by pouring in cold,Tadbhava (complex clusters),CDIAL #11944,Attested,11944,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06437,विस्यापयति,विस्याअअइ,विस्याअअइ,विस्याअअइ,विसावण,/ʋisaːʋaɳ/,water so poured in,Tadbhava (complex clusters),CDIAL #11944,Attested,11944,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06438,विस्यापयति,विस्याअअइ,विस्याअअइ,विस्याअअइ,विसण,/ʋisaɳ/,water so poured in,Tadbhava (complex clusters),CDIAL #11944,Attested,11944,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06439,विस्यापयति,विस्याअअइ,विस्याअअइ,विस्याअअइ,विसाण,/ʋisaːɳ/,water so poured in,Tadbhava (complex clusters),CDIAL #11944,Attested,11944,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01720,किम्,किं,कि,कि,कीं,/kiːm/,or,Tadbhava (regular change),CDIAL #3164,Attested,3164,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07821,किम्,किं,कि,कीं,की,/kiː/,or,Tadbhava (regular change),Wiktionary (Kaikki),Attested,3164,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-03572,तादृस,तादिस,तैस,ताऋस,तैसा,/t̪aɪsaː/,suchlike,Tadbhava (regular change),CDIAL #5760,Attested,5760,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-03573,तादृस,तादिस,तैस,ताऋस,तसा,/t̪asaː/,suchlike,Tadbhava (regular change),CDIAL #5760,Attested,5760,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-06228,वन्दा,वन्दा,वन्दा,वन्दा,बांद्गूळ,/baːnd̪ɡuːɭ/,Epidendrum tesselatum,Tadbhava (regular change),CDIAL #11272,Attested,11272,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06229,वन्दा,वन्दा,वन्दा,वन्दा,बांड्गूळ,/baːɳɖɡuːɭ/,Epidendrum tesselatum,Tadbhava (regular change),CDIAL #11272,Attested,11272,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06230,वन्दा,वन्दा,वन्दा,वन्दा,बांदागूळ,/baːnd̪aːɡuːɭ/,Epidendrum tesselatum,Tadbhava (complex clusters),CDIAL #11272,Attested,11272,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06231,वन्दा,वन्दा,वन्दा,वन्दा,बांधें,/baːnd̪ʱeːm/,Epidendrum tesselatum,Tadbhava (complex clusters),CDIAL #11272,Attested,11272,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06232,वन्दा,वन्दा,वन्दा,वन्दा,बांधाळें,/baːnd̪ʱaːɭeːm/,Epidendrum tesselatum,Tadbhava (complex clusters),CDIAL #11272,Attested,11272,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09714,सप्तपञ्चाशत्,सत्तअञ्चाशत,सत्तअञ्चाशत,सातअञ्चाशत,सत्तावन्न,/sat̪t̪aːʋann/,fifty-seven,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-सप्तपञ्चाशत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05796,युष्मद्,जुम्ह,तुम्हार,युष्मद,तुह्मी,/t̪uɦmiː/,CDIAL cognate,Tadbhava (regular change),CDIAL #10511,Attested,10511,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-08207,युष्मद्,तुम्हे,युष्मद,तुम्हे,तुम्ही,/t̪umɦiː/,you: mid-level formality and grammatically plural second-person singular personal pronoun,Tadbhava (regular change),Wiktionary (Kaikki),Attested,10511,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-05094,बर्कर,बक्कर,बक्कर,बाकर,बाक्रा,/baːkraː/,goat (in general),Tadbhava (regular change),CDIAL #9153,Attested,9153,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05095,बर्कर,बक्कर,बक्कर,बाकर,बाक्री,/baːkriː/,goat (in general),Tadbhava (regular change),CDIAL #9153,Attested,9153,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06623,सान,साण,साण,साण,साण,/saːɳ/,whetstone,Tadbhava (regular change),CDIAL #12388,Attested,12388,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06624,सान,साण,साण,साण,साणा,/saːɳaː/,whetstone,Tadbhava (regular change),CDIAL #12388,Attested,12388,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06625,सान,साण,साण,साण,सहाण,/saɦaːɳ/,whetstone,Tadbhava (regular change),CDIAL #12388,Attested,12388,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02143,खर्जु,खज्जू,खर्जु,खर्जु,खाज,/kʰaːdʒ/,"itching, scratching, scab",Tadbhava (complex clusters),CDIAL #3827,Attested,3827,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02144,खर्जु,खज्जू,खर्जु,खर्जु,खाद,/kʰaːd̪/,"itching, scratching, scab",Tadbhava (complex clusters),CDIAL #3827,Attested,3827,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02145,खर्जु,खज्जू,खर्जु,खर्जु,खाज्णें,/kʰaːdʒɳeːm/,is itchy,Tadbhava (regular change),CDIAL #3827,Attested,3827,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08698,खर्जु,खर्जु,खर्जु,खर्जु,खाजणे,/kʰaːdʒaɳeː/,to itch,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,3827,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04482,पटोल,पडोल,पटोळ,पटोळ,पडोळ,/paɖoːɭ/,T. dioeca or anguina; its fruit,Tadbhava (regular change),CDIAL #7698,Attested,7698,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04483,पटोल,पडोल,पटोळ,पटोळ,पड्वळ,/paɖʋaɭ/,T. dioeca or anguina; its fruit,Tadbhava (regular change),CDIAL #7698,Attested,7698,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04484,पटोल,पडोल,पटोळ,पटोळ,पर्वर,/parʋar/,T. dioeca,Tadbhava (regular change),CDIAL #7698,Attested,7698,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08898,पटोल,पडोल,पटोळ,पडवळ,पडवळ,/paɖaʋaɭ/,snake gourd,Tadbhava (regular change),Wiktionary (Kaikki),Attested,7698,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02515,ग्रीष्मवाप,ग्रीष्मवाअ,ग्रीष्मवाअ,ग्रीष्मवाअ,गिम्ह्वा,/ɡimɦʋaː/,grain raised in hot season by irrigation,Tadbhava (complex clusters),CDIAL #4393,Attested,4393,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02516,ग्रीष्मवाप,ग्रीष्मवाअ,ग्रीष्मवाअ,ग्रीष्मवाअ,गिम्वा,/ɡimʋaː/,grain raised in hot season by irrigation,Tadbhava (complex clusters),CDIAL #4393,Attested,4393,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07761,भुज,भुज,भुज,भुज,भुज,/bʱudʒ/,an arm,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-भुज,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-00242,अभ्रतल,अभ्रअल,अभ्रअळ,अभ्रअळ,अभेळ,/abʱeːɭ/,sky,Tadbhava (complex clusters),CDIAL #552,Attested,552,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03157,झिङ्गरूप,झिङ्गरूअ,झिङ्गरूअ,झिङ्गरूअ,झिंग्रूं,/dʒʱiŋɡruːm/,small shrimp,Tadbhava (regular change),CDIAL #5386,Attested,5386,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00375,अवस्तेप,अवत्थेअ,अवत्थेअ,अवातेअ,ओथिव्ळा,/oːt̪ʰiʋɭaː/,drippings from a tree after a shower,Tadbhava (regular change),CDIAL #870,Attested,870,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00376,अवस्तेप,अवत्थेअ,अवत्थेअ,अवातेअ,ओथिळा,/oːt̪ʰiɭaː/,drippings from a tree after a shower,Tadbhava (complex clusters),CDIAL #870,Attested,870,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00377,अवस्तेप,अवत्थेअ,अवत्थेअ,अवातेअ,ओथ्ळा,/oːt̪ʰɭaː/,drippings from a tree after a shower,Tadbhava (regular change),CDIAL #870,Attested,870,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01534,कर्णिका,कण्णिआ,कर्णिआ,कर्णिआ,कानी,/kaːniː/,loop of a tie-rope,Tadbhava (complex clusters),CDIAL #2849,Attested,2849,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03163,झीन,झीण,झीण,झीण,झिणा,/dʒʱiɳaː/,rubbed fine,Tadbhava (regular change),CDIAL #5395,Attested,5395,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08099,रुक्मिणी,रुक्मिणी,रुक्मिणी,रुक्मीणी,रुक्मिणी,/rukmiɳiː/,"Rukmini, the first queen of Lord Krishna, an incarnation of Goddess Lakshmi",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-रुक्मिणी,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02260,गञ्जा,गंज,गञ्जा,गञ्जा,गांजा,/ɡaːɲdʒaː/,dried hemp,Tadbhava (complex clusters),CDIAL #3964,Attested,3964,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08642,यमक,यमक,यमक,यमक,यमक,/jamak/,"a figure of speech in which the same word or syllable is repeated in close succession, either with the same or different",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-यमक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01075,उपट्ठिङ्ग,उअट्ठिङ्ग,उअट्ठिङ्ग,उआटिङ्ग,उठिंग्णें,/uʈʰiŋɡɳeːm/,to lean against,Tadbhava (complex clusters),CDIAL #2172,Attested,2172,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01076,उपट्ठिङ्ग,उअट्ठिङ्ग,उअट्ठिङ्ग,उआटिङ्ग,उठंग्णें,/uʈʰaŋɡɳeːm/,to lean against,Tadbhava (complex clusters),CDIAL #2172,Attested,2172,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01077,उपट्ठिङ्ग,उअट्ठिङ्ग,उअट्ठिङ्ग,उआटिङ्ग,उठंगण,/uʈʰaŋɡaɳ/,prop,Tadbhava (complex clusters),CDIAL #2172,Attested,2172,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00388,अवेक्षते,अवेक्खै,अवेक्खए,अवेखए,आइक्णें,/aːikɳeːm/,perceives,Tadbhava (complex clusters),CDIAL #899,Attested,899,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07297,स्पास,स्पास,स्पास,स्पास,फासा,/pʰaːsaː/,"noose, snare",Tadbhava (complex clusters),CDIAL #13813,Attested,13813,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07298,स्पास,स्पास,स्पास,स्पास,फांसा,/pʰaːmsaː/,"noose, snare",Tadbhava (complex clusters),CDIAL #13813,Attested,13813,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07299,स्पास,स्पास,स्पास,स्पास,फासी,/pʰaːsiː/,"noose, snare",Tadbhava (complex clusters),CDIAL #13813,Attested,13813,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07300,स्पास,स्पास,स्पास,स्पास,फांसी,/pʰaːmsiː/,"noose, snare",Tadbhava (complex clusters),CDIAL #13813,Attested,13813,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07301,स्पास,स्पास,स्पास,स्पास,फास,/pʰaːs/,"noose, snare",Tadbhava (complex clusters),CDIAL #13813,Attested,13813,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07302,स्पास,स्पास,स्पास,स्पास,फांस,/pʰaːms/,"noose, snare",Tadbhava (complex clusters),CDIAL #13813,Attested,13813,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04565,पलायन,पलायण,पळाअण,पळाअण,पळण,/paɭaɳ/,general flight,Tadbhava (regular change),CDIAL #7956,Attested,7956,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06660,सिरस्,सिर,सिरस,सिरस,सिर,/sir/,head,Tadbhava (regular change),CDIAL #12452,Attested,12452,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06661,सिरस्,सिर,सिरस,सिरस,सीर,/siːr/,head,Tadbhava (regular change),CDIAL #12452,Attested,12452,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05894,राजपुत्र,रायौत्त,राजउत्र,राउत,राऊत,/raːuːt̪/,cavalier,Tadbhava (complex clusters),CDIAL #10682; Wiktionary,Attested,10682,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09081,राजपुत्र,राजपुत्र,राजपुत्र,राजपुत्र,राजपुत्र,/raːdʒaput̪r/,a prince,Tatsama (adapted),Wiktionary (Kaikki),Attested,10682,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08026,चुम्बन,चुम्बन,चुम्बण,चुम्बण,चुंबन,/tʃumban/,kiss (formal),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-चुम्बन,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08934,निस्तारयति,नित्थारअइ,नित्थारअइ,नीस्तरणे,निस्तरणे,/nist̪araɳeː/,to correct and finish (a task botched or left unfinished by someone else),Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-निस्तारयति,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-04142,धूसर,धूसर,धूसर,धूसर,धूसर,/d̪ʱuːsar/,grey,Tatsama (adapted),CDIAL #6870,Attested,6870,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05891,राजन्,राआ,राजन,राजन,राय,/raːj/,"king, rich man (title of honour added to names of Nāgar Brahmans)",Tadbhava (regular change),CDIAL #10679,Attested,10679,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05892,राजन्,राआ,राजन,राजन,रावो,/raːʋoː/,"king, rich man (title of honour added to names of Nāgar Brahmans)",Tadbhava (regular change),CDIAL #10679,Attested,10679,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08403,राजन्,राजन,राजन,राव,राव,/raːʋ/,a king,Tadbhava (regular change),Wiktionary (Kaikki),Attested,10679,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-09541,सुगन्धि,सुअन्धि,सुअन्धि,सुअन्धि,सुगंधी,/suɡand̪ʱiː/,"fragrant, sweet-smelling",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सुगन्धि,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07196,स्कुन्दते,स्कुन्दए,स्कुन्दए,स्कुन्दए,खुंदळ्णें,/kʰund̪aɭɳeːm/,"to treat roughly, pommel, tread (mortar), shake and toss",Tadbhava (complex clusters),CDIAL #13652,Attested,13652,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07197,स्कुन्दते,स्कुन्दए,स्कुन्दए,स्कुन्दए,खुदळ्णें,/kʰud̪aɭɳeːm/,"to treat roughly, pommel, tread (mortar), shake and toss",Tadbhava (complex clusters),CDIAL #13652,Attested,13652,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05052,फेक्क्,फेक्क,फेक्क,फेक,फेंक्णें,/pʰeːŋkɳeːm/,throw,Tadbhava (regular change),CDIAL #9106,Attested,9106,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05053,फेक्क्,फेक्क,फेक्क,फेक,फेक्णें,/pʰeːkɳeːm/,throw,Tadbhava (regular change),CDIAL #9106,Attested,9106,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08877,संशय,संशय,संशय,संशय,संशय,/samʃaj/,"suspicion, doubt",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-संशय,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04286,निद्रा,णिद्दा,णिंद,नीदा,नीद,/niːd̪/,sleep,Tadbhava (complex clusters),CDIAL #7200; Wiktionary,Attested,7200,OIA+MIA+AP+OM+NIA,Attested,Attested,Attested
+COG-04287,निद्रा,णिद्दा,णिंद,निद्रा,नीज,/niːdʒ/,sleep,Tadbhava (complex clusters),CDIAL #7200,Attested,7200,OIA+MIA+AP+OM(R)+NIA,Attested,Attested,Rule-Derived
+COG-08325,निद्रा,निद्रा,निद्रा,निद्रा,निद्रा,/nid̪raː/,"sleep, drowsiness",Tatsama (adapted),Wiktionary (Kaikki),Attested,7200,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03333,ठीक्क,ठीक्क,ठीक्क,ठीक,ठीक,/ʈʰiːk/,"firm, correct",Tadbhava (complex clusters),CDIAL #5503,Attested,5503,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03334,ठीक्क,ठीक्क,ठीक्क,ठीक,ठिकाण,/ʈʰikaːɳ/,abode,Tadbhava (complex clusters),CDIAL #5503,Attested,5503,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03335,ठीक्क,ठीक्क,ठीक्क,ठीक,ठिकाणा,/ʈʰikaːɳaː/,abode,Tadbhava (complex clusters),CDIAL #5503,Attested,5503,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04069,धव,धव,धव,धव,धाय्टी,/d̪ʱaːjʈiː/,Grislea tomentosa,Tadbhava (regular change),CDIAL #6764,Attested,6764,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04070,धव,धव,धव,धव,धाव्डा,/d̪ʱaːʋɖaː/,Grislea tomentosa,Tadbhava (regular change),CDIAL #6764,Attested,6764,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04071,धव,धव,धव,धव,धाय्री,/d̪ʱaːjriː/,a partic. tree,Tadbhava (regular change),CDIAL #6764,Attested,6764,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05909,रिङ्क्,रिङ्क,रिङ्क,रिङ्क,रेंक्णें,/reːŋkɳeːm/,to grunt,Tadbhava (regular change),CDIAL #10734,Attested,10734,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09467,शावक,छाव,शावअ,छावा,छावा,/tʃʰaːʋaː/,the young of any animal; most commonly used to refer to a lion cub,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-शावक,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-04660,पिच्छाकार,पिच्छाआर,पिच्छाआर,पीसोरा,पिसारा,/pisaːraː/,"feathered end of arrow, feathered state, plumage, feather",Tadbhava (complex clusters),CDIAL #8155; Wiktionary,Attested,8155,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02432,गोट्ट,गोट्ट,गोट्ट,गोट्ट,गोटा,/ɡoːʈaː/,roundish stone,Tadbhava (complex clusters),CDIAL #4271,Attested,4271,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02433,गोट्ट,गोट्ट,गोट्ट,गोट्ट,गोटी,/ɡoːʈiː/,a marble,Tadbhava (complex clusters),CDIAL #4271,Attested,4271,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02434,गोट्ट,गोट्ट,गोट्ट,गोट्ट,गोटुळा,/ɡoːʈuɭaː/,spherical,Tadbhava (complex clusters),CDIAL #4271,Attested,4271,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02435,गोट्ट,गोट्ट,गोट्ट,गोट्ट,गोट,/ɡoːʈ/,"hem of a garment, metal wristlet",Tadbhava (complex clusters),CDIAL #4271,Attested,4271,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01650,कापण,काअण,काअण,काअण,कावण,/kaːʋaɳ/,a hut made of leafy branches,Tadbhava (regular change),CDIAL #3036,Attested,3036,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05339,भुल्ल्,भुल्ल,भुळ्ळ,भुळ्ळ,भुल्णें,/bʱulɳeːm/,"goes astray, errs, forgets",Tadbhava (regular change),CDIAL #9538,Attested,9538,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00160,अनीक,अणिय,अणीअ,अणीअ,अणी,/aɳiː/,"point, spike",Tadbhava (regular change),CDIAL #308,Attested,308,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00161,अनीक,अणिय,अणीअ,अणीअ,आणी,/aːɳiː/,"point, spike",Tadbhava (regular change),CDIAL #308,Attested,308,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07912,पूर्व,पूर्व,पूर्व,पूर्व,पूर्व,/puːrʋ/,eastern,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-पूर्व,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08254,कारक,कारक,कारक,कारक,कारक,/kaːrak/,"causing, leading to",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-कारक,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09180,एकचत्वारिंशत्,एअचत्वारिम्शत,एअचत्वारिम्शत,एअचत्वारिम्शत,एकेचाळीस,/eːkeːtʃaːɭiːs/,forty-one,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-एकचत्वारिंशत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04458,पङ्गुल,पंगुल,पङ्गुळ,पङ्गुळ,पांगूळ,/paːŋɡuːɭ/,lame,Tadbhava (complex clusters),CDIAL #7649,Attested,7649,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04459,पङ्गुल,पंगुल,पङ्गुळ,पङ्गुळ,पांग्ळा,/paːŋɡɭaː/,lame,Tadbhava (regular change),CDIAL #7649,Attested,7649,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04460,पङ्गुल,पंगुल,पङ्गुळ,पङ्गुळ,पेंग्ळा,/peːŋɡɭaː/,"slack, dull",Tadbhava (regular change),CDIAL #7649,Attested,7649,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04083,धान्य,धण्ण,धाण्ण,धाण,धान,/d̪ʱaːn/,growing rice,Tadbhava (complex clusters),CDIAL #6778,Attested,6778,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08112,धान्य,धान्य,धान्य,धान्य,धान्य,/d̪ʱaːnj/,"grain, grains",Tatsama (adapted),Wiktionary (Kaikki),Attested,6778,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02776,चिखल्ल,चिखल्ल,चिखळ्ळ,चीखल,चिखल,/tʃikʰal/,mud,Tadbhava (complex clusters),CDIAL #4784; Wiktionary,Attested,4784,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-03594,तारण,तारण,तारण,तारण,तारण,/t̪aːraɳ/,deposit made against a debt or other agreement,Tatsama (adapted),CDIAL #5795,Attested,5795,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05596,मिलन,मिलण,मिळण,मिळण,मिळण,/miɭaɳ/,meeting,Tadbhava (regular change),CDIAL #10134,Attested,10134,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05215,बुस,बुस,बुस,बुस,भुसे,/bʱuseː/,"drizzle, mist",Tadbhava (regular change),CDIAL #9293a,Attested,9293a,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03953,देवकुल,देवौल,देवउळ,देवउळ,देवळ,/d̪eːʋaɭ/,temple,Tadbhava (regular change),CDIAL #6524,Attested,6524,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-03954,देवकुल,देवौल,देवउळ,देउल,देऊळ,/d̪eːuːɭ/,temple,Tadbhava (regular change),CDIAL #6524; Wiktionary,Attested,6524,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09663,दामिनी,दामिनी,दामिनी,दामिनी,दामिनी,/d̪aːminiː/,lightning,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-दामिनी,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05800,यूथिका,जूही,यूथिआ,यूथिआ,जुई,/dʒuiː/,Jasmimum auriculatum,Tadbhava (regular change),CDIAL #10517,Attested,10517,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09077,नकुल,नकुल,नकुल,नकुल,नकुल,/nakul/,"Nakula, the fourth Pandava",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-नकुल,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-04077,धाग्ग,धरग्ग,धाग्ग,धाग्ग,धागा,/d̪ʱaːɡaː/,thread,Tadbhava (complex clusters),CDIAL #6770,Attested,6770,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00327,अवच्छृन्दति,अवच्छृन्दइ,अवच्छृन्दइ,अवाछृन्दइ,ओसंड्णें,/oːsaɳɖɳeːm/,"to abandon, cast off, throw away; to be shed, to spill, drop, fall",Tadbhava (complex clusters),CDIAL #767,Attested,767,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01452,कपित्थ,कवित्थ,कइत्थ,कविठ,कवठ,/kaʋaʈʰ/,the tree; the fruit,Tadbhava (complex clusters),CDIAL #2749,Attested,2749,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-01453,कपित्थ,कवित्थ,कइत्थ,कविठ,कवंठ,/kaʋaɳʈʰ/,the tree; the fruit,Tadbhava (complex clusters),CDIAL #2749,Attested,2749,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-01454,कपित्थ,कवित्थ,कइत्थ,कविठ,कवंठी,/kaʋaɳʈʰiː/,the tree (the tree Feronia elephantum),Tadbhava (complex clusters),CDIAL #2749,Attested,2749,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-00520,आधापयति,आढवै,आधाअअइ,आधाअअइ,आडत,/aːɖat̪/,"gives, lends",Tadbhava (regular change),CDIAL #1164,Attested,1164,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00521,आधापयति,आढवै,आधाअअइ,आधाअअइ,अडत,/aɖat̪/,CDIAL cognate,Tadbhava (regular change),CDIAL #1164,Attested,1164,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00522,आधापयति,आढवै,आधाअअइ,आधाअअइ,आडत्या,/aːɖat̪jaː/,"gives, lends",Tadbhava (regular change),CDIAL #1164,Attested,1164,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00523,आधापयति,आढवै,आधाअअइ,आधाअअइ,अडत्या,/aɖat̪jaː/,CDIAL cognate,Tadbhava (regular change),CDIAL #1164,Attested,1164,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04409,नीडाति,णिंदिणी,नीडाइ,नीडाइ,निद्णें,/nid̪ɳeːm/,to weed,Tadbhava (regular change),CDIAL #7542,Attested,7542,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04410,नीडाति,णिंदिणी,नीडाइ,नीडाइ,निंद्णें,/nind̪ɳeːm/,to weed,Tadbhava (regular change),CDIAL #7542,Attested,7542,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05036,फाण्ट्,फाण्ट,फाण्ट,फाण्ट,फांटा,/pʰaːɳʈaː/,long divergent piece,Tadbhava (complex clusters),CDIAL #9071,Attested,9071,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08632,कदापि,कआइ,कआइ,कहीं,काही,/kaːɦiː/,"some, a part, a few",Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-कदापि,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-03231,टट्टु,टट्टु,टट्टु,टट्टु,तट्टू,/t̪aʈʈuː/,pony,Tadbhava (regular change),CDIAL #5440,Attested,5440,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03232,टट्टु,टट्टु,टट्टु,टट्टु,तटू,/t̪aʈuː/,pony,Tadbhava (complex clusters),CDIAL #5440,Attested,5440,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03233,टट्टु,टट्टु,टट्टु,टट्टु,तटाणी,/t̪aʈaːɳiː/,pony,Tadbhava (complex clusters),CDIAL #5440,Attested,5440,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04323,निर्गुप्ति,निर्गुत्ति,निर्गुत्ति,निर्गूति,निगूत,/niɡuːt̪/,"keeping carefully, care, heed, aptitude",Tadbhava (complex clusters),CDIAL #7309,Attested,7309,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04398,निष्प्रष्ठ,णिप्पट्ठ,निष्प्रष्ठ,निष्प्रष्ठ,निपट,/nipaʈ/,completely,Tadbhava (complex clusters),CDIAL #7521,Attested,7521,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-06372,विञ्चति,विञ्चइ,विञ्चइ,विञ्चइ,वेंच्णें,/ʋeːɲtʃɳeːm/,"to pick (up, off, out) one by one, gather, select",Tadbhava (regular change),CDIAL #11711,Attested,11711,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06373,विञ्चति,विञ्चइ,विञ्चइ,विञ्चइ,वेच्णें,/ʋeːtʃɳeːm/,"to pick (up, off, out) one by one, gather, select",Tadbhava (regular change),CDIAL #11711,Attested,11711,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01565,कलङ्क,कलंक,कळङ्क,कळङ्क,कळंक,/kaɭaŋk/,verdigris,Tadbhava (complex clusters),CDIAL #2911,Attested,2911,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08525,कलङ्क,कलङ्क,कळङ्क,कळङ्क,कलंक,/kalaŋk/,"stigma, blot",Tatsama (adapted),Wiktionary (Kaikki),Attested,2911,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07516,उत्स्फारयति,उत्स्फारअइ,उत्स्फारअइ,उत्स्फारअइ,उफर्णें,/upʰarɳeːm/,to winnow,Tadbhava (complex clusters),CDIAL #14311,Attested,14311,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00285,अर्धपूरक,अर्धऊरअ,अर्धऊरअ,अर्धऊरअ,अधुरा,/ad̪ʱuraː/,half-done,Tadbhava (complex clusters),CDIAL #664,Attested,664,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-00286,अर्धपूरक,अर्धऊरअ,अर्धऊरअ,अर्धऊरअ,अधोरा,/ad̪ʱoːraː/,half-done,Tadbhava (complex clusters),CDIAL #664,Attested,664,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01828,कुम्भ,कुम्भ,कुम्भ,कुम्भ,खुंभा,/kʰumbʱaː/,a wild tree with thick leaves and bark used for making ropes,Tadbhava (complex clusters),CDIAL #3309,Attested,3309,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01829,कुम्भ,कुम्भ,कुम्भ,कुम्भ,खुंभी,/kʰumbʱiː/,a wild tree with thick leaves and bark used for making ropes,Tadbhava (complex clusters),CDIAL #3309,Attested,3309,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01830,कुम्भ,कुम्भ,कुम्भ,कुम्भ,कुंफळ,/kumpʰaɭ/,its fruit (the tree Careya arborea),Tadbhava (complex clusters),CDIAL #3309,Attested,3309,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07505,होप्प,होप्प,होप्प,होप,होपळ,/ɦoːpaɭ/,"slack, slovenly, disorderly",Tadbhava (complex clusters),CDIAL #14177,Attested,14177,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07506,होप्प,होप्प,होप्प,होप,हुमा,/ɦumaː/,blockhead,Tadbhava (complex clusters),CDIAL #14177,Attested,14177,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07507,होप्प,होप्प,होप्प,होप,हुम्या,/ɦumjaː/,blockhead,Tadbhava (regular change),CDIAL #14177,Attested,14177,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09250,सहनशील,सहनशील,सहनशील,सहनशील,सहनशील,/saɦanaʃiːl/,enduring,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-सहनशील,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06607,सस,सस,सस,सस,ससा,/sasaː/,hare,Tadbhava (regular change),CDIAL #12357,Attested,12357,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08147,एवम्,एव,एव,एवं,एवं,/eːʋam/,and,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-एवम,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-03064,जूर्णपत्त्र,जूर्णअत्त्र,जूर्णअत्त्र,जूर्णआत्र,जुन्वत,/dʒunʋat̪/,mature leaves,Tadbhava (complex clusters),CDIAL #5262,Attested,5262,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03065,जूर्णपत्त्र,जूर्णअत्त्र,जूर्णअत्त्र,जूर्णआत्र,नाग्वल्ली,/naːɡʋalliː/,mature leaves,Tadbhava (complex clusters),CDIAL #5262,Attested,5262,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03327,ठिङ्ग,ठिङ्ग,ठिङ्ग,ठिङ्ग,ठेंग्या,/ʈʰeːŋɡjaː/,dwarfish,Tadbhava (regular change),CDIAL #5501,Attested,5501,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03328,ठिङ्ग,ठिङ्ग,ठिङ्ग,ठिङ्ग,ठेंग्णा,/ʈʰeːŋɡɳaː/,dwarfish,Tadbhava (regular change),CDIAL #5501,Attested,5501,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02415,गूढ,गूढ,गूढ,गूढ,गुळें,/ɡuɭeːm/,"riddle, inhabitants of a village in flight from marauders",Tadbhava (regular change),CDIAL #4223,Attested,4223,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02416,गूढ,गूढ,गूढ,गूढ,गुढें,/ɡuɖʱeːm/,"riddle, inhabitants of a village in flight from marauders",Tadbhava (regular change),CDIAL #4223,Attested,4223,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02417,गूढ,गूढ,गूढ,गूढ,गूढ,/ɡuːɖʱ/,riddle,Tatsama (adapted),CDIAL #4223,Attested,4223,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01891,कूडयति,कुलुक्किय,कूडअइ,कूडअइ,कोळप्णें,/koːɭapɳeːm/,to be scorched,Tadbhava (regular change),CDIAL #3399,Attested,3399,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01892,कूडयति,कुलुक्किय,कूडअइ,कूडअइ,कोळंज्णें,/koːɭaɲdʒɳeːm/,"to burn, consume",Tadbhava (regular change),CDIAL #3399,Attested,3399,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01893,कूडयति,कुलुक्किय,कूडअइ,कूडअइ,कोळंगा,/koːɭaŋɡaː/,live coal,Tadbhava (regular change),CDIAL #3399,Attested,3399,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01894,कूडयति,कुलुक्किय,कूडअइ,कूडअइ,कोळ्सा,/koːɭsaː/,charcoal,Tadbhava (regular change),CDIAL #3399,Attested,3399,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-01895,कूडयति,कुलुक्किय,कूडअइ,कूडअइ,कोळ्सी,/koːɭsiː/,charred portion of wick,Tadbhava (regular change),CDIAL #3399,Attested,3399,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09113,कूडयति,कुलुंचइ,कूडअइ,कोळीसा,कोळसा,/koːɭasaː/,"coal, charcoal",Tadbhava (regular change),Wiktionary (Kaikki),Attested,3399,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02614,घोली,घोली,घोळी,घोळी,घोळ,/ɡʱoːɭ/,"purslain, Portulaca oleracea",Tadbhava (regular change),CDIAL #4527,Attested,4527,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-06558,सटति,सडै,सटइ,सटइ,सड्णें,/saɖɳeːm/,to rot,Tadbhava (regular change),CDIAL #12268,Attested,12268,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04719,पुक्कार्,पुक्करेइ,पुक्कार,पूकार,पुकार्णें,/pukaːrɳeːm/,shout,Tadbhava (regular change),CDIAL #8246,Attested,8246,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04720,पुक्कार्,पुक्करेइ,पुक्कार,पूकार,पुकारा,/pukaːraː/,shout,Tadbhava (complex clusters),CDIAL #8246,Attested,8246,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02463,गोरूप,गोरूव,गोरूअ,गोरूअ,गुरूं,/ɡuruːm/,"cow, bullock, buffalo, black cattle",Tadbhava (regular change),CDIAL #4313,Attested,4313,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02464,गोरूप,गोरूव,गोरूअ,गोरूअ,गुरें,/ɡureːm/,"cow, bullock, buffalo, black cattle",Tadbhava (regular change),CDIAL #4313,Attested,4313,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07672,गोरूप,गोरूअ,गोरूअ,गुरुं,गुरू,/ɡuruː/,cattle,Tadbhava (regular change),Wiktionary (Kaikki),Attested,4313,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-01977,कोय,कोय,कोय,कोय,कोय,/koːj/,mango stone,Tatsama (adapted),CDIAL #3525,Attested,3525,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01978,कोय,कोअ,कोअ,कोअ,कोयंडा,/koːjaɳɖaː/,mango stone,Tadbhava (regular change),CDIAL #3525,Attested,3525,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-01979,कोय,कोअ,कोअ,कोअ,कोयाळ,/koːjaːɭ/,having a fully formed kernel (of a mango),Tadbhava (regular change),CDIAL #3525,Attested,3525,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-05302,भाति,भाइ,भाइ,भाइ,भाव्णें,/bʱaːʋɳeːm/,to like,Tadbhava (regular change),CDIAL #9445,Attested,9445,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09187,अष्टाचत्वारिंशत्,अट्ठाचत्वारिम्शत,अट्ठाचत्वारिम्शत,आटाचत्वारिम्शत,अठ्ठेचाळीस,/aʈʰʈʰeːtʃaːɭiːs/,forty-eight,Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-अष्टाचत्वारिंशत,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09488,अष्टाचत्वारिंशत्,अट्ठतालीस,अट्ठाचत्वारिम्शत,अठेताळीस,अठ्ठेताळीस,/aʈʰʈʰeːt̪aːɭiːs/,"obsolete form of अठ्ठेचाळीस (aṭhṭhecāḷīs, “forty-eight”)",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,WIKT-अष्टाचत्वारिंशत,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-02502,ग्रामस्थ,ग्रामस्थ,ग्रामस्थ,ग्रामस्थ,गाव्ठा,/ɡaːʋʈʰaː/,rustic,Tadbhava (complex clusters),CDIAL #4373,Attested,4373,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-02079,क्षेप,खेव,क्खेअ,खेअ,खेंव,/kʰeːmʋ/,rowing,Tadbhava (complex clusters),CDIAL #3738,Attested,3738,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-02080,क्षेप,खेव,क्खेअ,खेअ,खेंवा,/kʰeːmʋaː/,rowing,Tadbhava (complex clusters),CDIAL #3738,Attested,3738,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09256,क्षेप,क्षेप,क्षेप,क्षेप,क्षेप,/kʂeːp/,"throwing, flinging, casting",Tatsama (adapted),Wiktionary (Kaikki),Attested,3738,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-09608,क्षेप,क्खेअ,क्खेअ,खेप,खेप,/kʰeːp/,"a trip, journey, or round made for a particular purpose.",Tadbhava (complex clusters),Wiktionary (Kaikki),Attested,3738,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-02250,खोलि,खोलि,खोळि,खोळि,खोळ,/kʰoːɭ/,"pillowcase, mattress cover",Tadbhava (regular change),CDIAL #3944,Attested,3944,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04844,प्रज्झर,प्रज्झर,प्रज्झर,पाझर,पाझर,/paːdʒʱar/,"gentle trickle, oozing",Tadbhava (complex clusters),CDIAL #8511; Wiktionary,Attested,8511,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-05156,बुक्क,बुक्क,बुक्क,बूक,बुका,/bukaː/,a partic. fragrant powder,Tadbhava (complex clusters),CDIAL #9264,Attested,9264,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-05157,बुक्क,बुक्क,बुक्क,बूक,बुक्टी,/bukʈiː/,powder,Tadbhava (regular change),CDIAL #9264,Attested,9264,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-00767,उच्चल्यति,उच्चल्लै,उच्चळ्यइ,ऊचळ्यइ,उचल्णें,/utʃalɳeːm/,"to rise, shoot up",Tadbhava (complex clusters),CDIAL #1642,Attested,1642,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04804,पोत्ती,पोत्ती,पोत्ती,पोती,पोत,/poːt̪/,glass bead,Tadbhava (complex clusters),CDIAL #8403,Attested,8403,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-08097,रावण,रावण,रावण,रावण,रावण,/raːʋaɳ/,"Ravana, the king of the Rakshasas and the primary antagonist of the Ramayana.",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-रावण,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-04541,परिवाह,परिवाह,परिवाह,परिवाह,पर्वा,/parʋaː/,water-channel,Tadbhava (regular change),CDIAL #7878,Attested,7878,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-04542,परिवाह,परिवाह,परिवाह,परिवाह,पर्ह्या,/parɦjaː/,"streamlet, brook",Tadbhava (regular change),CDIAL #7878,Attested,7878,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09513,अक्षरशः,अक्षरशः,अक्षरशः,अक्षरशः,अक्षरशः,/akʂaraʃ/,literally (a general intensifier or dramatiser),Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-अक्षरश,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-08409,बोध,बोध,बोध,बोध,बोध,/boːd̪ʱ/,understanding,Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-बोध,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-04752,पूर,पूर,पूर,पूर,पुरा,/puraː/,filling; flood,Tadbhava (regular change),CDIAL #8330,Attested,8330,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-07788,पूर,पूर,पूर,पूर,पूर,/puːr/,flood,Tatsama (adapted),Wiktionary (Kaikki),Attested,8330,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-03031,जार,जार,जार,जार,जार,/dʒaːr/,paramour,Tatsama (adapted),CDIAL #5206,Attested,5206,OIA+MIA+AP(R)+OM(R)+NIA,Attested,Rule-Derived,Rule-Derived
+COG-09761,परब्रह्मन्,परब्रह्मन,परब्रह्मन,परब्रह्मन,परब्रह्म,/parabraɦm/,"Para Brahman; the unconditioned, formless nature of the Supreme Being; the Absolute",Tatsama (adapted),Wiktionary (Kaikki),Attested,WIKT-परब्रह्मन,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived
+COG-07695,गो,गो,गो,गाए,गाय,/ɡaːj/,cow,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-गो,OIA+MIA(R)+AP(R)+OM+NIA,Rule-Derived,Rule-Derived,Attested
+COG-08662,गो,गवत्त,गो,गवत,गवत,/ɡaʋat̪/,grass,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-गो,OIA+MIA+AP(R)+OM+NIA,Attested,Rule-Derived,Attested
+COG-09607,गो,गो,गो,गो,गंगावन,/ɡaŋɡaːʋan/,the black hair of the tails of the cows of Tartary.,Tadbhava (regular change),Wiktionary (Kaikki),Attested,WIKT-गो,OIA+MIA(R)+AP(R)+OM(R)+NIA,Rule-Derived,Rule-Derived,Rule-Derived

@@ -1,0 +1,53 @@
+{
+  "total_rows": 9762,
+  "unique_pairs": 9762,
+  "unique_roots": 5701,
+  "seed": 42,
+  "splits": {
+    "train": {
+      "rows": 7810,
+      "roots": 4540
+    },
+    "val": {
+      "rows": 977,
+      "roots": 591
+    },
+    "test": {
+      "rows": 975,
+      "roots": 570
+    }
+  },
+  "root_leakage": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "strata": {
+    "Tadbhava (regular change)": 4314,
+    "Tadbhava (complex clusters)": 3924,
+    "Tatsama (adapted)": 1522,
+    "Deshya / substrate": 2
+  },
+  "stage_coverage": {
+    "sanskrit_attested": 9762,
+    "prakrit_attested": 9762,
+    "apabhramsha_attested": 9762,
+    "old_marathi_attested": 9762,
+    "modern_marathi_attested": 9762
+  },
+  "stage_status_counts": {
+    "OIA+MIA+AP+OM+NIA": 36,
+    "OIA+MIA+AP(R)+OM(R)+NIA": 4915,
+    "OIA+MIA(R)+AP(R)+OM(R)+NIA": 3549,
+    "OIA+MIA+AP(R)+OM+NIA": 639,
+    "OIA+MIA+AP+OM(R)+NIA": 112,
+    "OIA+MIA(R)+AP(R)+OM+NIA": 501,
+    "OIA+MIA(R)+AP+OM+NIA": 4,
+    "OIA+MIA(R)+AP+OM(R)+NIA": 6
+  },
+  "validation_counts": {
+    "Attested": 9762
+  },
+  "validation_errors": {},
+  "sample_issues": []
+}

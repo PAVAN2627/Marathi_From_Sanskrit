@@ -24,6 +24,15 @@ import {
 import { getLexicalEntries } from '@/services/api';
 import type { LexicalEntry } from '@/lib/types';
 
+function countAttestedStages(e: LexicalEntry): number {
+  return (
+    2 +
+    (e.prakritSource === 'Rule-Derived' ? 0 : 1) +
+    (e.apabhramshaSource === 'Rule-Derived' ? 0 : 1) +
+    (e.oldMarathiSource === 'Rule-Derived' ? 0 : 1)
+  );
+}
+
 export default function LexicalDatasetPage() {
   const [entries, setEntries] = useState<LexicalEntry[]>([]);
   const [filtered, setFiltered] = useState<LexicalEntry[]>([]);
@@ -58,7 +67,12 @@ export default function LexicalDatasetPage() {
       result = result.filter((e) => e.stratum === sourceFilter);
     }
     if (validationFilter !== 'all') {
-      result = result.filter((e) => e.validation === validationFilter);
+      if (validationFilter === 'has-rule') {
+        result = result.filter((e) => countAttestedStages(e) < 5);
+      } else {
+        const target = Number(validationFilter);
+        result = result.filter((e) => countAttestedStages(e) === target);
+      }
     }
     setFiltered(result);
     setPage(1);
@@ -131,13 +145,15 @@ export default function LexicalDatasetPage() {
             </Select>
             <Select value={validationFilter} onValueChange={setValidationFilter}>
               <SelectTrigger>
-                <SelectValue placeholder="Filter by validation" />
+                <SelectValue placeholder="Filter by stage coverage" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">All Validation</SelectItem>
-                <SelectItem value="Attested">Attested</SelectItem>
-                <SelectItem value="Rule-Derived">Rule-Derived</SelectItem>
-                <SelectItem value="Model-Predicted">Model-Predicted</SelectItem>
+                <SelectItem value="all">All Stage Coverage</SelectItem>
+                <SelectItem value="5">5/5 Attested (Full)</SelectItem>
+                <SelectItem value="4">4/5 Attested</SelectItem>
+                <SelectItem value="3">3/5 Attested</SelectItem>
+                <SelectItem value="2">2/5 Attested (Pair Only)</SelectItem>
+                <SelectItem value="has-rule">Has Rule-Derived Stages</SelectItem>
               </SelectContent>
             </Select>
             <Button onClick={handleExport} variant="outline" className="gap-2">
@@ -167,11 +183,21 @@ export default function LexicalDatasetPage() {
       {/* Table */}
       <Card>
         <CardContent className="pt-2">
-          <div className="flex items-center justify-between mb-3 px-1">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
             <span className="text-sm text-muted-foreground">
               {filtered.length} of {entries.length} entries
             </span>
-            <span className="provenance-badge">CDIAL &amp; Bloch Corpus</span>
+            <div className="flex items-center gap-3 text-[11px] text-muted-foreground">
+              <span className="inline-flex items-center gap-1">
+                <span className="inline-block h-2 w-2 rounded-full bg-emerald-500" />
+                Attested (Dictionary)
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <span className="inline-flex items-center justify-center rounded border border-amber-500/60 px-1 text-[9px] font-medium text-amber-600 dark:text-amber-400">R</span>
+                Rule-Derived (FST R1–R5)
+              </span>
+              <span className="provenance-badge">CDIAL &amp; Wiktionary</span>
+            </div>
           </div>
           <div className="overflow-x-auto">
             <Table>
@@ -197,29 +223,51 @@ export default function LexicalDatasetPage() {
                     </TableCell>
                   </TableRow>
                 ) : (
-                  paged.map((entry) => (
+                  paged.map((entry) => {
+                    const attestedCount = countAttestedStages(entry);
+                    const renderStage = (word: string, src?: string | null) => {
+                      const isRule = src === 'Rule-Derived';
+                      return (
+                        <div className="inline-flex items-center gap-1">
+                          <span>{word}</span>
+                          {isRule ? (
+                            <span
+                              title="Rule-Derived via FST (R1–R5)"
+                              className="inline-flex items-center justify-center rounded border border-amber-500/60 px-1 text-[9px] font-medium text-amber-600 dark:text-amber-400"
+                            >
+                              R
+                            </span>
+                          ) : (
+                            <span
+                              title="Attested in dictionary"
+                              className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500"
+                            />
+                          )}
+                        </div>
+                      );
+                    };
+                    return (
                     <TableRow key={entry.id} className="hover:bg-muted/50">
                       <TableCell className="mono text-xs">{entry.id}</TableCell>
                       <TableCell className="devanagari font-medium">{entry.sanskrit}</TableCell>
-                      <TableCell className="devanagari text-muted-foreground">{entry.prakrit}</TableCell>
-                      <TableCell className="devanagari text-muted-foreground">{entry.apabhramsha}</TableCell>
-                      <TableCell className="devanagari text-muted-foreground">{entry.oldMarathi}</TableCell>
+                      <TableCell className="devanagari text-muted-foreground">{renderStage(entry.prakrit, entry.prakritSource)}</TableCell>
+                      <TableCell className="devanagari text-muted-foreground">{renderStage(entry.apabhramsha, entry.apabhramshaSource)}</TableCell>
+                      <TableCell className="devanagari text-muted-foreground">{renderStage(entry.oldMarathi, entry.oldMarathiSource)}</TableCell>
                       <TableCell className="devanagari font-medium">{entry.modernMarathi}</TableCell>
                       <TableCell className="mono text-xs text-muted-foreground">{entry.ipa}</TableCell>
                       <TableCell className="text-xs">{entry.meaning}</TableCell>
                       <TableCell>
                         <Badge
-                          variant={
-                            entry.validation === 'Attested' ? 'default' :
-                            entry.validation === 'Rule-Derived' ? 'outline' : 'secondary'
-                          }
-                          className="text-[10px]"
+                          variant={attestedCount === 5 ? 'default' : 'outline'}
+                          className="text-[10px] whitespace-nowrap"
+                          title={`${attestedCount} of 5 stages attested in dictionaries; remaining stages are FST Rule-Derived`}
                         >
-                          {entry.validation}
+                          {attestedCount === 5 ? 'Attested (5/5)' : `${attestedCount}/5 Attested`}
                         </Badge>
                       </TableCell>
                     </TableRow>
-                  ))
+                    );
+                  })
                 )}
               </TableBody>
             </Table>
