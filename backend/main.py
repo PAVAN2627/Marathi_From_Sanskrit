@@ -5,11 +5,11 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from .app.corpus import (
-    BENCHMARK_MODELS,
     COGNATE_CORPUS,
     FORMAL_RULES,
     HISTORICAL_STAGES,
     SEMANTIC_PAYLOAD,
+    get_benchmark_models,
     get_live_analytics,
 )
 from .app.mod06_auditor import reconstruct_word
@@ -90,7 +90,7 @@ def api_semantic_drift():
 
 @_fastapi_app.get("/api/v1/benchmark", response_model=List[ModelEvaluation])
 def api_benchmark():
-    return BENCHMARK_MODELS
+    return get_benchmark_models()
 
 
 @_fastapi_app.get("/api/v1/analytics", response_model=AnalyticsPayload)

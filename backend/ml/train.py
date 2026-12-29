@@ -5,7 +5,10 @@ Usage:
   python -m backend.ml.train --epochs 30 --batch-size 16
 """
 import argparse
+import json
+import time
 from pathlib import Path
+from typing import Dict, List
 import torch
 from torch.utils.data import DataLoader
 
@@ -50,9 +53,12 @@ def train(
 
     CKPT_DIR.mkdir(parents=True, exist_ok=True)
     ckpt_path = CKPT_DIR / "hybrid_transformer.pt"
+    metrics_path = CKPT_DIR / "metrics.json"
     best_val_cer = float("inf")
+    training_convergence: List[Dict[str, float]] = []
 
     for epoch in range(1, epochs + 1):
+        t0 = time.time()
         model.train()
         epoch_loss = 0.0
         for src_ids, tgt_in, tgt_out, m_rule in train_loader:
@@ -82,6 +88,17 @@ def train(
         scheduler.step()
         avg_loss = epoch_loss / max(len(train_loader), 1)
         val_metrics = evaluate_model(model, val_ds.samples, vocab, device)
+        elapsed = round(time.time() - t0, 1)
+
+        training_convergence.append(
+            {
+                "epoch": epoch,
+                "loss": round(avg_loss, 4),
+                "valCer": val_metrics["cer"],
+                "valPed": val_metrics["ped"],
+                "valChrf": val_metrics["chrf_plus_plus"],
+            }
+        )
 
         if val_metrics["cer"] <= best_val_cer:
             best_val_cer = val_metrics["cer"]
@@ -96,7 +113,7 @@ def train(
 
         if epoch == 1 or epoch % max(1, epochs // 5) == 0 or epoch == epochs:
             print(
-                f"Epoch {epoch:03d}/{epochs:03d} | Loss: {avg_loss:.4f} | "
+                f"Epoch {epoch:03d}/{epochs:03d} ({elapsed}s) | Loss: {avg_loss:.4f} | "
                 f"Val CER: {val_metrics['cer']}% | Val PED: {val_metrics['ped']} | "
                 f"chrF++: {val_metrics['chrf_plus_plus']}"
             )
@@ -104,8 +121,30 @@ def train(
     ckpt = torch.load(ckpt_path, map_location=device, weights_only=True)
     model.load_state_dict(ckpt["model_state"])
     test_metrics = evaluate_model(model, test_ds.samples, vocab, device)
+
+    payload = {
+        "model": "Proposed Full Hybrid Framework",
+        "device": str(device),
+        "epochs": epochs,
+        "batch_size": batch_size,
+        "lr": lr,
+        "alpha": alpha,
+        "beta": beta,
+        "seed": seed,
+        "best_val_cer": best_val_cer,
+        "splits": {
+            "train": len(train_ds),
+            "val": len(val_ds),
+            "test": len(test_ds),
+        },
+        "test_metrics": test_metrics,
+        "training_convergence": training_convergence,
+    }
+    metrics_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+
     print(f"\nSaved best checkpoint -> {ckpt_path}")
-    print(f"Test Set Results -> {test_metrics}")
+    print(f"Saved metrics JSON    -> {metrics_path}")
+    print(f"Test Set Results      -> {test_metrics}")
 
 
 def main() -> None:

@@ -26,6 +26,9 @@ class LexicalEntry(BaseModel):
     stratum: str
     source: str
     validation: ProvenanceStatus
+    prakritSource: Optional[ProvenanceStatus] = None
+    apabhramshaSource: Optional[ProvenanceStatus] = None
+    oldMarathiSource: Optional[ProvenanceStatus] = None
 
 
 class TransformationRule(BaseModel):

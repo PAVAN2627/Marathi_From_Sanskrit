@@ -1,7 +1,10 @@
 """MOD-06: Live Derivation Auditor combining MOD-01, MOD-02, and trained PyTorch MOD-03/04/05."""
 from pathlib import Path
 from typing import List, Optional, Tuple
-import torch
+try:
+    import torch
+except ImportError:
+    torch = None  # type: ignore[assignment]
 
 from .corpus import COGNATE_BY_SANSKRIT, SEMANTIC_ANALYSES
 from .mod01_phonetics import (
@@ -32,7 +35,7 @@ def _get_neural_model():
     global _NEURAL_CACHE
     if _NEURAL_CACHE is not None:
         return _NEURAL_CACHE
-    if not CKPT_PATH.exists():
+    if torch is None or not CKPT_PATH.exists():
         return None
     try:
         from backend.ml.model import HybridDiachronicTransformer
