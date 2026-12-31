@@ -39,9 +39,18 @@ import {
   PolarAngleAxis,
   ResponsiveContainer,
 } from 'recharts';
-import { reconstructWord, getTransformationRules } from '@/services/api';
+import { Textarea } from '@/components/ui/textarea';
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '@/components/ui/table';
+import { reconstructWord, reconstructParagraph, getTransformationRules } from '@/services/api';
 import dynamic from 'next/dynamic';
-import type { ReconstructionResult, TransformationRule } from '@/lib/types';
+import type { ReconstructionResult, ParagraphResult, TransformationRule } from '@/lib/types';
 import { cn } from '@/lib/utils';
 
 const TransformationGraph = dynamic(
@@ -58,7 +67,11 @@ const loadingMessages = [
 ];
 
 export default function ReconstructionPage() {
+  const [inputMode, setInputMode] = useState<'word' | 'paragraph'>('word');
   const [inputWord, setInputWord] = useState('हस्त');
+  const [paragraphText, setParagraphText] = useState('हस्तः फलम् च पानीयम् पश्यति ।');
+  const [useLlm, setUseLlm] = useState(true);
+  const [paragraphResult, setParagraphResult] = useState<ParagraphResult | null>(null);
   const [sourceLang, setSourceLang] = useState('Sanskrit');
   const [targetLang, setTargetLang] = useState('Modern Marathi');
   const [mode, setMode] = useState<'forward' | 'reverse'>('forward');
@@ -85,12 +98,31 @@ export default function ReconstructionPage() {
   }, [loading]);
 
   const handleAnalyze = async () => {
+    setError(null);
+    setResult(null);
+    setParagraphResult(null);
+    if (inputMode === 'paragraph') {
+      if (!paragraphText.trim()) {
+        setError('Please enter a Sanskrit sentence or paragraph.');
+        return;
+      }
+      setLoading(true);
+      try {
+        const res = await reconstructParagraph(paragraphText, useLlm);
+        if (res) setParagraphResult(res);
+        else setError('Could not parse Devanagari Sanskrit words from this paragraph.');
+      } catch (err) {
+        setError(err instanceof Error ? err.message : 'An error occurred during paragraph reconstruction.');
+      } finally {
+        setLoading(false);
+      }
+      return;
+    }
+
     if (!inputWord.trim()) {
       setError('Please enter a Sanskrit or historical word form.');
       return;
     }
-    setError(null);
-    setResult(null);
     setLoading(true);
     try {
       const res = await reconstructWord(inputWord, mode);
@@ -139,8 +171,46 @@ export default function ReconstructionPage() {
 
       {/* Input Panel */}
       <Card>
-        <CardContent className="pt-6">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_auto_auto_auto_auto] gap-3 items-end">
+        <CardContent className="pt-6 space-y-4">
+          <div className="flex items-center justify-between flex-wrap gap-2">
+            <div className="inline-flex rounded-lg border border-border p-1 bg-muted/40">
+              <button
+                type="button"
+                onClick={() => { setInputMode('word'); setError(null); }}
+                className={cn(
+                  'px-3 py-1.5 text-xs font-medium rounded-md transition-colors',
+                  inputMode === 'word' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground'
+                )}
+              >
+                Word Mode
+              </button>
+              <button
+                type="button"
+                onClick={() => { setInputMode('paragraph'); setError(null); }}
+                className={cn(
+                  'px-3 py-1.5 text-xs font-medium rounded-md transition-colors',
+                  inputMode === 'paragraph' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground'
+                )}
+              >
+                Paragraph Mode + Ollama
+              </button>
+            </div>
+            {inputMode === 'paragraph' && (
+              <label className="flex items-center gap-2 text-xs text-muted-foreground cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={useLlm}
+                  onChange={(e) => setUseLlm(e.target.checked)}
+                  className="rounded border-border"
+                />
+                Polish Marathi sentence with local Ollama (qwen2.5:7b)
+              </label>
+            )}
+          </div>
+
+          {inputMode === 'word' ? (
+            <>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_auto_auto_auto_auto] gap-3 items-end">
             <div className="space-y-2 sm:col-span-2 lg:col-span-1">
               <label className="text-sm font-medium text-foreground">Enter Sanskrit / Historical Form</label>
               <Input
@@ -213,6 +283,28 @@ export default function ReconstructionPage() {
             <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('पूर्वम्')}>पूर्वम्</code>,{' '}
             <code className="devanagari cursor-pointer hover:text-primary" onClick={() => setInputWord('सत्यम्')}>सत्यम्</code>
           </div>
+            </>
+          ) : (
+            <div className="space-y-3">
+              <label className="text-sm font-medium text-foreground">Enter Sanskrit Sentence / Paragraph (Devanagari)</label>
+              <Textarea
+                value={paragraphText}
+                onChange={(e) => setParagraphText(e.target.value)}
+                rows={3}
+                placeholder="हस्तः फलम् च पानीयम् पश्यति ।"
+                className="devanagari text-base"
+              />
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <span className="text-xs text-muted-foreground">
+                  Reconstructs every word into Prakrit, Apabhramsha, Old Marathi &amp; Modern Marathi, then refines fluency via Ollama.
+                </span>
+                <Button onClick={handleAnalyze} disabled={loading} size="lg">
+                  {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Search className="h-4 w-4" />}
+                  Reconstruct Paragraph
+                </Button>
+              </div>
+            </div>
+          )}
         </CardContent>
       </Card>
 
@@ -253,6 +345,85 @@ export default function ReconstructionPage() {
             </div>
           </CardContent>
         </Card>
+      )}
+
+      {/* Paragraph Results */}
+      {paragraphResult && !loading && !error && (
+        <div className="space-y-6 animate-fade-in-up">
+          <Card className="border-primary/20 bg-gradient-to-br from-card to-secondary/20">
+            <CardHeader>
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <CardTitle className="flex items-center gap-2">
+                  <CheckCircle2 className="h-5 w-5 text-green-600" />
+                  Fluent Modern Marathi Output
+                </CardTitle>
+                <Badge className="bg-emerald-100 text-emerald-800 border-emerald-200">
+                  {paragraphResult.llmUsed ? `Ollama (${paragraphResult.llmModel})` : 'Literal FST Output'}
+                </Badge>
+              </div>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <div className="rounded-xl border border-border bg-card p-4">
+                <div className="text-xs text-muted-foreground uppercase tracking-wide mb-1">Natural Modern Marathi</div>
+                <div className="devanagari text-2xl font-semibold text-primary">{paragraphResult.fluentMarathiParagraph}</div>
+              </div>
+              <div className="grid md:grid-cols-2 gap-3 text-sm">
+                <div className="rounded-lg bg-secondary/40 p-3">
+                  <div className="text-[10px] text-muted-foreground uppercase mb-1">Maharashtri Prakrit</div>
+                  <div className="devanagari text-base">{paragraphResult.prakritParagraph}</div>
+                </div>
+                <div className="rounded-lg bg-secondary/40 p-3">
+                  <div className="text-[10px] text-muted-foreground uppercase mb-1">Apabhramsha</div>
+                  <div className="devanagari text-base">{paragraphResult.apabhramshaParagraph}</div>
+                </div>
+                <div className="rounded-lg bg-secondary/40 p-3">
+                  <div className="text-[10px] text-muted-foreground uppercase mb-1">Old Marathi</div>
+                  <div className="devanagari text-base">{paragraphResult.oldMarathiParagraph}</div>
+                </div>
+                <div className="rounded-lg bg-secondary/40 p-3">
+                  <div className="text-[10px] text-muted-foreground uppercase mb-1">Word-by-Word Modern Marathi</div>
+                  <div className="devanagari text-base">{paragraphResult.literalMarathiParagraph}</div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="text-base">Word-by-Word Historical Derivation</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="overflow-x-auto">
+                <Table>
+                  <TableHeader>
+                    <TableRow>
+                      <TableHead>Sanskrit</TableHead>
+                      <TableHead>Prakrit</TableHead>
+                      <TableHead>Apabhramsha</TableHead>
+                      <TableHead>Old Marathi</TableHead>
+                      <TableHead>Modern Marathi</TableHead>
+                      <TableHead>Rules</TableHead>
+                      <TableHead>Provenance</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {paragraphResult.words.map((w, idx) => (
+                      <TableRow key={idx}>
+                        <TableCell className="devanagari font-medium">{w.sanskrit}</TableCell>
+                        <TableCell className="devanagari">{w.prakrit}</TableCell>
+                        <TableCell className="devanagari">{w.apabhramsha}</TableCell>
+                        <TableCell className="devanagari">{w.oldMarathi}</TableCell>
+                        <TableCell className="devanagari font-semibold text-primary">{w.modernMarathi}</TableCell>
+                        <TableCell className="mono text-xs">{w.rulesFired.join(', ') || '—'}</TableCell>
+                        <TableCell><Badge variant="outline" className="text-[10px]">{w.provenance}</Badge></TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
       )}
 
       {/* Results */}

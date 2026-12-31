@@ -35,11 +35,13 @@ export default function LexicalDatasetPage() {
   const pageSize = 50;
 
   useEffect(() => {
-    getLexicalEntries().then((data) => {
-      setEntries(data);
-      setFiltered(data);
-      setLoading(false);
-    });
+    getLexicalEntries()
+      .then((data) => {
+        setEntries(data);
+        setFiltered(data);
+        setLoading(false);
+      })
+      .catch(() => setLoading(false));
   }, []);
 
   useEffect(() => {

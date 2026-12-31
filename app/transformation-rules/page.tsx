@@ -43,11 +43,13 @@ export default function TransformationRulesPage() {
   const [sheetOpen, setSheetOpen] = useState(false);
 
   useEffect(() => {
-    getTransformationRules().then((data) => {
-      setRules(data);
-      setFiltered(data);
-      setLoading(false);
-    });
+    getTransformationRules()
+      .then((data) => {
+        setRules(data);
+        setFiltered(data);
+        setLoading(false);
+      })
+      .catch(() => setLoading(false));
   }, []);
 
   useEffect(() => {

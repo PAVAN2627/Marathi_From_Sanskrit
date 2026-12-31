@@ -12,12 +12,14 @@ from .app.corpus import (
     SEMANTIC_PAYLOAD,
     get_live_analytics,
 )
-from .app.mod06_auditor import reconstruct_word
+from .app.mod06_auditor import reconstruct_paragraph, reconstruct_word
 from .app.schemas import (
     AnalyticsPayload,
     HistoricalStageInfo,
     LexicalEntry,
     ModelEvaluation,
+    ParagraphRequest,
+    ParagraphResult,
     ReconstructionRequest,
     ReconstructionResult,
     SemanticDashboardPayload,
@@ -64,6 +66,17 @@ def api_reconstruct(req: ReconstructionRequest):
         raise HTTPException(
             status_code=400,
             detail="Please provide a valid Devanagari Sanskrit word.",
+        )
+    return result
+
+
+@_fastapi_app.post("/api/v1/reconstruct-paragraph", response_model=ParagraphResult)
+def api_reconstruct_paragraph(req: ParagraphRequest):
+    result = reconstruct_paragraph(req.text, use_llm=req.useLlm)
+    if not result:
+        raise HTTPException(
+            status_code=400,
+            detail="Please provide a valid Devanagari Sanskrit sentence or paragraph.",
         )
     return result
 

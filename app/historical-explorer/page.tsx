@@ -23,10 +23,12 @@ export default function HistoricalExplorerPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    getHistoricalStages().then((data) => {
-      setStages(data);
-      setLoading(false);
-    });
+    getHistoricalStages()
+      .then((data) => {
+        setStages(data);
+        setLoading(false);
+      })
+      .catch(() => setLoading(false));
   }, []);
 
   if (loading) {

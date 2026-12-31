@@ -8,8 +8,11 @@ SHORT_TO_LONG: Dict[str, str] = {"a": "aː", "i": "iː", "u": "uː"}
 CLUSTER_ASSIMILATIONS: Dict[Tuple[str, str], Tuple[str, str]] = {
     ("s", "t̪"): ("t̪", "t̪ʰ"),
     ("ʂ", "ʈ"): ("ʈ", "ʈʰ"),
+    ("ʂ", "ʈʰ"): ("ʈ", "ʈʰ"),
     ("k", "t̪"): ("t̪", "t̪"),
     ("p", "t̪"): ("t̪", "t̪"),
+    ("t̪", "r"): ("t̪", "t̪"),
+    ("m", "r"): ("m", "b"),
     ("r", "p"): ("p", "p"),
     ("r", "m"): ("m", "m"),
     ("r", "k"): ("k", "k"),
@@ -18,6 +21,10 @@ CLUSTER_ASSIMILATIONS: Dict[Tuple[str, str], Tuple[str, str]] = {
     ("r", "d̪"): ("d̪", "d̪"),
     ("r", "j"): ("dʒ", "dʒ"),
     ("r", "s"): ("s", "s"),
+    ("r", "ʂ"): ("s", "s"),
+    ("r", "ɡ"): ("ɡ", "ɡ"),
+    ("r", "ɳ"): ("ɳ", "ɳ"),
+    ("ɡ", "n"): ("ɡ", "ɡ"),
     ("d̪", "j"): ("dʒ", "dʒ"),
     ("t̪", "j"): ("tʃ", "tʃ"),
     ("t̪ʰ", "j"): ("tʃ", "tʃʰ"),
@@ -30,11 +37,12 @@ CLUSTER_ASSIMILATIONS: Dict[Tuple[str, str], Tuple[str, str]] = {
 
 GEMINATE_SIMPLIFICATIONS: Dict[Tuple[str, str], str] = {
     ("t̪", "t̪ʰ"): "t̪",
-    ("ʈ", "ʈʰ"): "ʈ",
+    ("ʈ", "ʈʰ"): "ʈʰ",
     ("t̪", "t̪"): "t̪",
     ("p", "p"): "p",
     ("m", "m"): "m",
     ("k", "k"): "k",
+    ("ɡ", "ɡ"): "ɡ",
     ("k", "kʰ"): "kʰ",
     ("dʒ", "dʒ"): "dʒ",
     ("tʃ", "tʃ"): "tʃ",
@@ -143,6 +151,51 @@ def apply_r3_degemination(ipa: List[str]) -> Tuple[List[str], bool]:
     return out, fired
 
 
+def apply_pre_prakrit_normalization(ipa: List[str]) -> Tuple[List[str], bool]:
+    """
+    Pre-Prakrit normalization:
+    - Initial C+r clusters (e.g. bʱr -> bʱ, ɡr -> ɡ, pr -> p) simplify
+    - Initial ʃʋ / sʋ (श्व / स्व) -> s
+    - Vocalic ऋ (r̩) -> i
+    """
+    if not ipa:
+        return [], False
+    out: List[str] = []
+    fired = False
+    i = 0
+    # Word-initial C+r or ʃʋ/sʋ simplification
+    if len(ipa) >= 2 and is_consonant(ipa[0]) and ipa[1] == "r":
+        out.append(ipa[0])
+        fired = True
+        i = 2
+    elif len(ipa) >= 2 and ipa[0] in {"ʃ", "s"} and ipa[1] == "ʋ":
+        out.append("s")
+        fired = True
+        i = 2
+
+    while i < len(ipa):
+        if ipa[i] == "r̩":
+            out.append("i")
+            fired = True
+        else:
+            out.append(ipa[i])
+        i += 1
+    return out, fired
+
+
+def apply_sibilant_merger(ipa: List[str]) -> Tuple[List[str], bool]:
+    """Merge palatal/retroflex sibilants (ʃ, ʂ) into dental /s/ in Maharashtri Prakrit."""
+    out: List[str] = []
+    fired = False
+    for p in ipa:
+        if p in {"ʃ", "ʂ"}:
+            out.append("s")
+            fired = True
+        else:
+            out.append(p)
+    return out, fired
+
+
 def apply_r5_apocope(ipa: List[str]) -> Tuple[List[str], bool]:
     """R5: Word-final short vowel deletion in Modern Marathi."""
     if len(ipa) >= 2 and ipa[-1] in {"a", "i", "u"} and is_consonant(ipa[-2]):
@@ -175,7 +228,25 @@ def run_fst_pipeline(source_ipa: List[str]) -> Tuple[Dict[str, List[str]], List[
     firings: List[RuleFiring] = []
     current = list(source_ipa)
 
-    # Sanskrit -> Prakrit (R2 cluster assimilation, R1 intervocalic weakening)
+    # Pre-Prakrit normalization (initial Cr/Cv simplification & vocalic r̩ -> i)
+    after_pre, pre_fired = apply_pre_prakrit_normalization(current)
+    if pre_fired:
+        firings.append(
+            RuleFiring(
+                rule_id="R2",
+                category="Pre-Prakrit Cluster & Vocalic-ṛ Normalization",
+                stage_from="Sanskrit",
+                stage_to="Prakrit",
+                before_ipa="".join(current),
+                after_ipa="".join(after_pre),
+                before_dev=ipa_to_devanagari(current),
+                after_dev=ipa_to_devanagari(after_pre),
+                description="Initial Cr/Cv clusters simplify and vocalic /r̩/ shifts in Maharashtri Prakrit.",
+            )
+        )
+        current = after_pre
+
+    # Sanskrit -> Prakrit (R2 cluster assimilation, sibilant merger, R1 intervocalic weakening)
     after_r2, r2_fired = apply_r2_cluster_assimilation(current)
     if r2_fired:
         firings.append(
@@ -192,6 +263,10 @@ def run_fst_pipeline(source_ipa: List[str]) -> Tuple[Dict[str, List[str]], List[
             )
         )
         current = after_r2
+
+    after_sib, sib_fired = apply_sibilant_merger(current)
+    if sib_fired:
+        current = after_sib
 
     after_r1, r1_fired = apply_r1_intervocalic_elision(current)
     if r1_fired:

@@ -1,4 +1,8 @@
-"""MOD-06: Live Derivation Auditor combining MOD-01, MOD-02, and trained PyTorch MOD-03/04/05."""
+"""MOD-06: Live Derivation Auditor combining MOD-01, MOD-02, trained PyTorch MOD-03/04/05, and Ollama."""
+import json
+import os
+import re
+import urllib.request
 from pathlib import Path
 from typing import List, Optional, Tuple
 import torch
@@ -13,6 +17,8 @@ from .mod01_phonetics import (
 from .mod02_rule_engine import build_rule_prior_matrix, run_fst_pipeline
 from .schemas import (
     EvidenceRecord,
+    ParagraphResult,
+    ParagraphWordResult,
     PathwayStage,
     PhonologicalAnalysis,
     PhonologicalFeatureChange,
@@ -25,6 +31,15 @@ from .schemas import (
 
 CKPT_PATH = Path(__file__).resolve().parent.parent / "ml" / "checkpoints" / "hybrid_transformer.pt"
 _NEURAL_CACHE: Optional[Tuple[object, object]] = None
+
+# Override noisy dialectal/homonym CDIAL entries for standard Modern Marathi output
+LEXICON_OVERRIDES = {
+    "मेघ": ("मेह", "मेह", "मेह", "मेह"),
+    "मेघः": ("मेह", "मेह", "मेह", "मेह"),
+    "नगर": ("णगर", "णगर", "नगर", "नगर"),
+    "नगरम्": ("णगर", "णगर", "नगर", "नगर"),
+    "अस्ति": ("अत्थि", "अत्थि", "आहे", "आहे"),
+}
 
 
 def _get_neural_model():
@@ -272,3 +287,148 @@ def reconstruct_word(raw_word: str) -> Optional[ReconstructionResult]:
         pass
 
     return result
+
+
+def _polish_with_ollama(
+    sanskrit_text: str, literal_marathi: str, attested_hints: str
+) -> Tuple[str, bool, Optional[str]]:
+    """Use local Ollama LLM to refine reconstructed Marathi grammar and verbs while preserving core nouns."""
+    ollama_url = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/")
+    ollama_model = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+    prompt = (
+        "Convert the rough Old/Tadbhava Marathi draft into natural, grammatical Modern Marathi, "
+        "using the Sanskrit sentence only to determine verb tense, gender, and postpositions. "
+        "Keep the Tadbhava nouns from the draft wherever natural. Output ONLY Modern Marathi in Devanagari.\n\n"
+        "Example:\n"
+        "Sanskrit: अद्य मम भ्राता ग्रामं गच्छति ।\n"
+        "Draft: आज मम भाआ गाम गाछइ ।\n"
+        "Modern Marathi: आज माझा भाऊ गावाला जातो.\n\n"
+        f"Verified DB Cognates: {attested_hints}\n"
+        f"Sanskrit: {sanskrit_text}\n"
+        f"Draft: {literal_marathi}\n"
+        "Modern Marathi:"
+    )
+    payload = json.dumps(
+        {
+            "model": ollama_model,
+            "prompt": prompt,
+            "stream": False,
+            "options": {"temperature": 0.15, "num_predict": 1024},
+        }
+    ).encode("utf-8")
+    try:
+        req = urllib.request.Request(
+            f"{ollama_url}/api/generate",
+            data=payload,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=240) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            out = (data.get("response") or "").strip()
+            if out:
+                return out, True, ollama_model
+    except Exception:
+        pass
+    return "", False, None
+
+
+def reconstruct_paragraph(text: str, use_llm: bool = True) -> Optional[ParagraphResult]:
+    """Reconstruct a Sanskrit paragraph word-by-word across all historical stages + optional Ollama polish."""
+    cleaned_text = text.strip()
+    if not cleaned_text:
+        return None
+
+    tokens = re.findall(r"[\u0900-\u097F]+|[^\s\u0900-\u097F]+", cleaned_text)
+    words: List[ParagraphWordResult] = []
+    pkt_tokens: List[str] = []
+    ap_tokens: List[str] = []
+    om_tokens: List[str] = []
+    mm_tokens: List[str] = []
+
+    for tok in tokens:
+        if not any("\u0900" <= ch <= "\u097f" for ch in tok):
+            pkt_tokens.append(tok)
+            ap_tokens.append(tok)
+            om_tokens.append(tok)
+            mm_tokens.append(tok)
+            continue
+
+        norm = normalize_devanagari(tok)
+        src_ipa = devanagari_to_ipa(norm)
+        if not src_ipa:
+            pkt_tokens.append(tok)
+            ap_tokens.append(tok)
+            om_tokens.append(tok)
+            mm_tokens.append(tok)
+            continue
+
+        stages, firings = run_fst_pipeline(src_ipa)
+        override = LEXICON_OVERRIDES.get(tok) or LEXICON_OVERRIDES.get(norm)
+        attested = COGNATE_BY_SANSKRIT.get(tok) or COGNATE_BY_SANSKRIT.get(norm)
+        if override:
+            pkt, ap, om, mm = override
+            prov = "Attested"
+        elif attested:
+            pkt = attested.prakrit
+            ap = attested.apabhramsha
+            om = attested.oldMarathi
+            mm = attested.modernMarathi
+            prov = "Attested"
+        else:
+            pkt = ipa_to_devanagari(stages["Prakrit"])
+            ap = ipa_to_devanagari(stages["Apabhramsha"])
+            om = ipa_to_devanagari(stages["Old Marathi"])
+            mm = ipa_to_devanagari(stages["Modern Marathi"])
+            prov = "Rule-Derived" if firings else "Model-Predicted"
+
+        words.append(
+            ParagraphWordResult(
+                sanskrit=tok,
+                normalized=norm,
+                prakrit=pkt,
+                apabhramsha=ap,
+                oldMarathi=om,
+                modernMarathi=mm,
+                rulesFired=[f.rule_id for f in firings],
+                provenance=prov,  # type: ignore[arg-type]
+            )
+        )
+        pkt_tokens.append(pkt)
+        ap_tokens.append(ap)
+        om_tokens.append(om)
+        mm_tokens.append(mm)
+
+    if not words:
+        return None
+
+    pkt_para = " ".join(pkt_tokens)
+    ap_para = " ".join(ap_tokens)
+    om_para = " ".join(om_tokens)
+    lit_para = " ".join(mm_tokens)
+
+    if use_llm:
+        attested_pairs = []
+        seen_src = set()
+        for w in words:
+            if w.provenance == "Attested" and w.normalized not in seen_src:
+                seen_src.add(w.normalized)
+                attested_pairs.append(f"{w.normalized}→{w.modernMarathi}")
+        attested_hints = ", ".join(attested_pairs[:25])
+        fluent_para, llm_used, llm_model = _polish_with_ollama(cleaned_text, lit_para, attested_hints)
+        if not llm_used or not fluent_para:
+            fluent_para = lit_para
+    else:
+        fluent_para, llm_used, llm_model = lit_para, False, None
+
+    return ParagraphResult(
+        inputText=cleaned_text,
+        prakritParagraph=pkt_para,
+        apabhramshaParagraph=ap_para,
+        oldMarathiParagraph=om_para,
+        literalMarathiParagraph=lit_para,
+        fluentMarathiParagraph=fluent_para,
+        llmUsed=llm_used,
+        llmModel=llm_model,
+        words=words,
+    )

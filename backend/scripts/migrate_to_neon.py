@@ -41,6 +41,15 @@ def migrate() -> None:
     ]
 
     with SessionLocal() as session:
+        # Remove any stale rows no longer in cognates.csv so Neon stays 1:1 with CSV
+        valid_ids = {r["id"] for r in records}
+        existing_ids = {row[0] for row in session.query(CognateRecord.id).all()}
+        stale_ids = list(existing_ids - valid_ids)
+        for i in range(0, len(stale_ids), 500):
+            session.query(CognateRecord).filter(CognateRecord.id.in_(stale_ids[i : i + 500])).delete(
+                synchronize_session=False
+            )
+
         # Batch upsert in chunks of 500
         for i in range(0, len(records), 500):
             chunk = records[i : i + 500]

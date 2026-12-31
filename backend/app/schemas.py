@@ -159,3 +159,31 @@ class HistoricalStageInfo(BaseModel):
     phonological: str
     morphological: str
     source: str
+
+
+class ParagraphRequest(BaseModel):
+    text: str
+    useLlm: bool = True
+
+
+class ParagraphWordResult(BaseModel):
+    sanskrit: str
+    normalized: str
+    prakrit: str
+    apabhramsha: str
+    oldMarathi: str
+    modernMarathi: str
+    rulesFired: List[str]
+    provenance: ProvenanceStatus
+
+
+class ParagraphResult(BaseModel):
+    inputText: str
+    prakritParagraph: str
+    apabhramshaParagraph: str
+    oldMarathiParagraph: str
+    literalMarathiParagraph: str
+    fluentMarathiParagraph: str
+    llmUsed: bool
+    llmModel: Optional[str] = None
+    words: List[ParagraphWordResult]

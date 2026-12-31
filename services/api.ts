@@ -1,5 +1,6 @@
 import type {
   ReconstructionResult,
+  ParagraphResult,
   LexicalEntry,
   TransformationRule,
   SemanticDashboardPayload,
@@ -11,14 +12,14 @@ import type {
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:8000';
 const getCache = new Map<string, unknown>();
 
-async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
+async function fetchJson<T>(path: string, init?: RequestInit, timeoutMs = 8000): Promise<T> {
   const isGet = !init?.method || init.method === 'GET';
   if (isGet && getCache.has(path)) {
     return getCache.get(path) as T;
   }
 
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 8000);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
 
   try {
     const res = await fetch(`${API_BASE}${path}`, {
@@ -60,6 +61,22 @@ export async function reconstructWord(
   });
 }
 
+export async function reconstructParagraph(
+  text: string,
+  useLlm = true
+): Promise<ParagraphResult | null> {
+  const trimmed = text.trim();
+  if (!trimmed) return null;
+  return fetchJson<ParagraphResult>(
+    '/api/v1/reconstruct-paragraph',
+    {
+      method: 'POST',
+      body: JSON.stringify({ text: trimmed, useLlm }),
+    },
+    245000
+  );
+}
+
 export async function getLexicalEntries(): Promise<LexicalEntry[]> {
   return fetchJson<LexicalEntry[]>('/api/v1/dataset');
 }
@@ -86,6 +103,7 @@ export async function getAnalyticsDashboard(): Promise<AnalyticsPayload> {
 
 export const api = {
   reconstructWord,
+  reconstructParagraph,
   getLexicalEntries,
   getTransformationRules,
   getSemanticDashboard,

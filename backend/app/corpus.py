@@ -320,12 +320,19 @@ SEMANTIC_PAYLOAD = SemanticDashboardPayload(
 )
 
 
-def get_live_analytics() -> AnalyticsPayload:
-    """Compute real-time FST evaluation metrics dynamically from cognates.csv."""
+_ANALYTICS_CACHE: AnalyticsPayload | None = None
+
+
+def get_live_analytics(force_refresh: bool = False) -> AnalyticsPayload:
+    """Compute and cache FST evaluation metrics dynamically from the loaded cognate corpus."""
+    global _ANALYTICS_CACHE
+    if _ANALYTICS_CACHE is not None and not force_refresh:
+        return _ANALYTICS_CACHE
+
     from .mod01_phonetics import compute_phonetic_edit_distance, devanagari_to_ipa, ipa_to_devanagari
     from .mod02_rule_engine import run_fst_pipeline
 
-    entries = load_cognates()
+    entries = load_cognates() if force_refresh else COGNATE_CORPUS
     total = len(entries)
     exact = 0
     total_cer = 0.0
@@ -385,11 +392,11 @@ def get_live_analytics() -> AnalyticsPayload:
         for rule_id, count in rule_counts.items()
     ]
 
-    return AnalyticsPayload(
+    _ANALYTICS_CACHE = AnalyticsPayload(
         metrics=[
-            AnalyticsMetric(label="CSV Cognates", value=total, unit="", description="Loaded from backend/data/cognates.csv"),
+            AnalyticsMetric(label="CSV Cognates", value=total, unit="", description="Loaded from Neon PostgreSQL / cognates.csv"),
             AnalyticsMetric(label="FST Exact Match", value=exact_pct, unit="%", description=f"{exact}/{total} exact via R1–R5"),
-            AnalyticsMetric(label="Live FST CER", value=avg_cer, unit="%", description="Computed on CSV corpus"),
+            AnalyticsMetric(label="Live FST CER", value=avg_cer, unit="%", description="Computed on cognate corpus"),
             AnalyticsMetric(label="Live FST PED", value=avg_ped, unit="", description="24D articulatory edit distance"),
             AnalyticsMetric(label="Sound Laws", value=len(FORMAL_RULES), unit="", description="Executable FST rules (R1–R5)"),
             AnalyticsMetric(label="Strata Count", value=len(stratum_stats), unit="", description="Distinct lexical strata"),
@@ -399,3 +406,4 @@ def get_live_analytics() -> AnalyticsPayload:
         ruleContribution=rule_contrib,
         trainingConvergence=[],
     )
+    return _ANALYTICS_CACHE

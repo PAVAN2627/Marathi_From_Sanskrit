@@ -58,10 +58,10 @@ This project implements an **Explainable Hybrid Artificial Intelligence Framewor
 | :--- | :--- | :--- | :---: |
 | **MOD-01** | Normalizer & IPA Tokenizer | Unicode NFC, ZWJ removal, anusvara resolution, G2P, 24D PanPhon vectors ($e(x_i) = W_p[e_{\text{cat}} \parallel f_{\text{panphon}}] + P_i$) | Implemented |
 | **MOD-02** | FST Rule Engine | Executable sound laws **R1–R5**, Prakrit/Apabhraṃśa hypotheses, soft log-prior matrix $M_{\text{rule}}$ | Implemented |
-| **MOD-03** | Transformer Encoder | 4-layer bidirectional encoder ($d_{\text{model}}=256$, $d_{\text{ff}}=1024$, 8 heads, dropout $0.15$) | Planned (Training) |
-| **MOD-04** | Rule-Guided Decoder | 4-layer autoregressive decoder with cross-attention biased by $\gamma M_{\text{rule}}$ | Planned (Training) |
-| **MOD-05** | Semantic Projector | Dual-encoder fastText/IndicCorp projections with InfoNCE contrastive loss ($\beta = 0.2$) | Planned (Training) |
-| **MOD-06** | Derivation Auditor | Aligns fired rules with output phonemes, synthesizes Marathi Devanagari, tags provenance | Implemented |
+| **MOD-03** | Transformer Encoder | 4-layer bidirectional encoder ($d_{\text{model}}=256$, $d_{\text{ff}}=1024$, 8 heads, dropout $0.15$) | Trained (5,310 pairs) |
+| **MOD-04** | Rule-Guided Decoder | 4-layer autoregressive decoder with cross-attention biased by $\gamma M_{\text{rule}}$ | Trained (5,310 pairs) |
+| **MOD-05** | Semantic Projector | Dual-encoder fastText/IndicCorp projections with InfoNCE contrastive loss ($\beta = 0.2$) | Trained (5,310 pairs) |
+| **MOD-06** | Derivation Auditor | Aligns fired rules with output phonemes, synthesizes Marathi Devanagari, tags provenance, + Ollama Paragraph Mode | Implemented |
 
 ### Historical Sound Laws (`R1`–`R5`)
 1. **R1 — Intervocalic Stop Weakening & Elision**: $V C_{\text{stop}} V \to V \emptyset V$ (*kāka* → *kāa*; *pānīya* → *pāṇia*).
@@ -101,16 +101,43 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{CE}} + 0.3\,\mathcal{L}_{\text
 
 ---
 
-## 5. Implementation Checklist & Progress Tracker (~45% Done)
+## 5. Implementation Checklist & Progress Tracker (~80% Done)
 
-### Completed (Frontend + Deterministic Backend Core)
+### Completed (Frontend, FastAPI + Neon DB, 5,310-Pair Training & Ollama)
 - [x] **Clean Frontend & Mock Removal**: Removed all `data/mock*.ts` files, `"Mock"`/`"Simulated"` badges, and unused pages (`/about`, `/architecture`).
-- [x] **FastAPI Backend (`MOD-01`, `MOD-02`, `MOD-06`)**: Live Unicode NFC normalizer, Devanagari↔IPA G2P, 24D PanPhon feature vectors, executable FST rules (`R1`–`R5`), $M_{\text{rule}}$ prior matrix, and provenance-tagged derivation traces.
-- [x] **Full-Stack Integration**: Wired Next.js `services/api.ts` and live Dashboard to FastAPI with `.env` files, `.gitignore`, `Dockerfile`, and `README.md`.
-- [x] **Viva & Report Alignment**: Created `Viva_External_QnA.txt` (26 Q&As) and verified TypeScript (`tsc --noEmit`) + Python core modules.
+- [x] **FastAPI Backend (`MOD-01`, `MOD-02`, `MOD-06`)**: Live Unicode NFC normalizer, Devanagari↔IPA G2P, 24D PanPhon feature vectors, executable FST rules (`R1`–`R5` + Pre-Prakrit `Cr`/`Cv`/`ऋ`/sibilant/cluster rules), $M_{\text{rule}}$ prior matrix, and cached `/api/v1/analytics`.
+- [x] **Neon PostgreSQL + CDIAL Corpus (5,310 Pairs)**: Imported 5,310 real Sanskrit–Marathi pairs via `backend/scripts/import_cdial.py`, migrated to Neon PostgreSQL (`cognates` & `reconstruction_logs`), and enabled CSV fallback.
+- [x] **PyTorch Neural Pipeline (`MOD-03`, `MOD-04`, `MOD-05`)**: Trained 40 epochs on 10,856 clean pairs (`Train: 8,684 / Val: 1,085 / Test: 1,087` → Loss `2.5687 → 0.3997`, Best Val CER `41.74%`, Test CER `41.05%`, PED `0.14`, P-BLEU `43.38`, chrF++ `29.22`) and integrated `hybrid_transformer.pt` into `MOD-06`.
+- [x] **Paragraph Mode + Local Ollama (`qwen2.5:7b`)**: Added `/api/v1/reconstruct-paragraph` with word-by-word historical stages + 1-shot DB-grounded Ollama fluency refinement.
+- [x] **Viva & Report Alignment**: Created `Viva_External_QnA.txt` (26 Q&As) and `Technical_Architecture_And_Flow.txt`.
 
-### Remaining (Dataset Scaling, Neural Training & BE Report Completion)
-- [ ] **Phase A — Full 12,500-Pair Dataset Pipeline**: Curate, normalize, and store the complete 12,500-pair CDIAL/Bloch/Molesworth corpus (plus a root-family-disjoint test split per IEEE Section VII).
-- [ ] **Phase B — PyTorch Neural Training (`MOD-03`, `MOD-04`, `MOD-05`)**: Train the 4-layer Rule-Constrained Transformer, InfoNCE semantic projector, and all 4 baseline/ablation models; compute live test CER, PED, P-BLEU, and chrF++.
-- [ ] **Phase C — Integrate Trained Checkpoint into FastAPI**: Load the trained PyTorch model in `/api/v1/reconstruct` alongside `MOD-02` for true hybrid neural + FST inference.
-- [ ] **Phase D — Complete BE Project Report (Ch. 6 & Ch. 7)**: Execute and log all 39 test cases (`15` Unit, `12` Integration, `12` System/UAT) in Chapter 6, insert live system screenshots/outputs in Chapter 7, and finalize Acknowledgement, TOC, and Abbreviations.
+---
+
+## 6. Remaining Plan: Dataset Expansion & Improvements Needed
+
+### 6.1 Dataset Expansion (5,310 → 10,856 Clean Pairs — Completed)
+- [x] **Merged V2 + Curated Corpus**: Combined all **9,762** rows from `Marathi_Sanskrit_Dataset_v2` (CDIAL + Wiktionary-attested intermediate forms) with **1,094** unique non-overlapping CDIAL Tadbhava & Core Tatsama pairs (`फल`, `प्रेम`, `संस्कृति`, `परम्परा`, `संकल्प`, `वेद`, `जय`, etc., excluding noisy Aksharantar English loanwords) into [`backend/data/cognates.csv`](file:///d:/Final%20Year%20Project/project/backend/data/cognates.csv) (**10,856** unique pairs, `0` duplicates):
+  - `Tadbhava (complex clusters)`: **4,737**
+  - `Tadbhava (regular change)`: **4,571**
+  - `Tatsama (adapted)`: **1,546**
+  - `Deshya / substrate`: **2**
+- [x] **CDIAL Data Cleaning & Neon Sync**: Filtered noisy homonym/infinitive entries (`मेघ→महुडा`, `नगर→नेरी`, `अस्ति→आह्णें`) and synced all **10,856** rows 1:1 to Neon PostgreSQL via `backend.scripts.migrate_to_neon`.
+
+### 6.2 Linguistic & Pipeline Improvements Needed
+1. **Tatsama vs. Tadbhava Stratum Gate (`MOD-02` / `MOD-06`)**:
+   - Add a pre-FST classifier/heuristic so learned Tatsama compounds (`स्वसंवेद्या`, `प्रतिपाद्या`, `आत्मरूपा`) bypass destructive Tadbhava `R1`–`R5` rules.
+2. **Classical Sanskrit vs. Old Marathi Input Detector**:
+   - Detect Old Marathi inflectional markers (e.g., `-जी`, `-आ` vocative/dative in *Dnyaneshwari* verses) and warn or route appropriately instead of treating Old Marathi as Classical Sanskrit.
+3. **Sanskrit Verb Lemmatizer / Participle Mapper**:
+   - Map finite Sanskrit present-tense verbs (`गच्छति`, `पतति`, `पिबति`, `चलन्ति`) to their participial/verbal stems before FST reconstruction.
+4. **Retrain PyTorch Model & Run Full Ablation Suite**:
+   - Retrain `backend.ml.train` on the expanded **12,500-pair** corpus (including a root-family-disjoint test split) to reduce Test CER toward the IEEE Table IV target (`6.12%`).
+   - Run all baseline/ablation models (`Rule FST`, `BiLSTM`, `Vanilla Transformer`, `No Semantic`, `No Rule Bias`) and wire live computed metrics into `/model-comparison`.
+
+### 6.3 Deployment, Git & BE Report Completion
+- [ ] **Git Commit & Push**: Commit and push all pending Neon, checkpoint, Paragraph Mode, FST, and UI caching updates to GitHub (`main`).
+- [ ] **Optional Faster Local LLM**: Pull `qwen2.5:3b` (`ollama pull qwen2.5:3b`) for 3–4× faster CPU paragraph refinement, or run frontend in production mode (`npm run build; npm run start`) for instant page switching.
+- [ ] **Complete BE Project Report (`BE_Project_Sem_I_Report_Template (AutoRecovered).docx`)**:
+  - **Chapter 6 (Testing)**: Fill and sign off all 39 test cases (`15` Unit, `12` Integration, `12` System/UAT).
+  - **Chapter 7 (Results)**: Insert live UI screenshots, 5,310→12,500 Neon dataset stats, and actual PyTorch training/evaluation tables.
+  - **Front Matter**: Finalize Acknowledgement, TOC, and Abbreviations.
